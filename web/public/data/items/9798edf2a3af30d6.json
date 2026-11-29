@@ -1,0 +1,29 @@
+{
+  "id": "9798edf2a3af30d6",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/telecom-research-backlog-solutions/",
+  "title": "Telecom Research Backlog: How To Triage And Clear It",
+  "titleZh": "Listen Labs 如何分诊并清理电信研究积压",
+  "summaryZh": "Listen Labs 提出用决策绑定分诊、退役过期请求和自动化研究周期清理电信研究积压，其平台将招募、AI 主持访谈、分析与交付压缩到 24 小时内。Research Library 可在数秒内用自然语言查询历史研究并返回带来源答案，Pulse 把 churn 追踪、NPS 变化转为持续研究。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "洞察库/ResearchOps",
+    "招募/样本",
+    "定性分析"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-11-29T05:05:38+00:00",
+  "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

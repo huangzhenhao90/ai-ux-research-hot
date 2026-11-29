@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 116,
+  "count": 118,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2018,6 +2018,35 @@
       "relation": null
     },
     {
+      "id": "67eb78a506e52979",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-feedback-cpg-product-ideas/",
+      "title": "How to Get Customer Feedback on New CPG Product Ideas",
+      "titleZh": "Listen Labs 如何帮 CPG 团队获取新产品创意的客户反馈",
+      "summaryZh": "Listen Labs 给出五阶段 CPG 概念验证流程，用 AI 主持访谈覆盖 50M+ 验证受访者网络、45+ 国家和 120+ 种语言，获取新产品创意反馈。该流程可在 24 小时内交付结果，而非 4–6 周，并已被 Procter & Gamble、Nestlé 等 CPG 企业使用。五阶段依次为概念筛选、原型与配方测试、家庭试用、价格与包装测试、上市前需求测试。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:01:09+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "fbe2f91435ed6177",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2266,6 +2295,34 @@
       "itemType": null,
       "publishedAt": "2026-11-05T17:13:34+00:00",
       "discoveredAt": "2026-11-05T19:42:20.545393+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "0bb6791631f1a2b9",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/financial-services-consumer-research-guide/",
+      "title": "Financial Services Consumer Research: A 2026 Guide",
+      "titleZh": "Listen Labs：2026 金融服务消费者研究指南",
+      "summaryZh": "Listen Labs 的 2026 指南称，其 AI 主持访谈与自动化分析可将金融服务消费者研究从 4–6 周压缩到 24 小时内。平台可从 45+ 国家招募，支持 120+ 语言；指南梳理定量、定性、行为与混合方法。MX 2026 年调查 1,035 名美国成年人发现，70% 背负债务，仅 32% 信任 AI 管理财务。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:01:14+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

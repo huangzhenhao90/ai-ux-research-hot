@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 98,
+  "count": 100,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -1404,6 +1404,34 @@
       "relation": null
     },
     {
+      "id": "9798edf2a3af30d6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/telecom-research-backlog-solutions/",
+      "title": "Telecom Research Backlog: How To Triage And Clear It",
+      "titleZh": "Listen Labs 如何分诊并清理电信研究积压",
+      "summaryZh": "Listen Labs 提出用决策绑定分诊、退役过期请求和自动化研究周期清理电信研究积压，其平台将招募、AI 主持访谈、分析与交付压缩到 24 小时内。Research Library 可在数秒内用自然语言查询历史研究并返回带来源答案，Pulse 把 churn 追踪、NPS 变化转为持续研究。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "洞察库/ResearchOps",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:05:38+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "ef0f2f9c6ade5305",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1948,6 +1976,33 @@
       "itemType": null,
       "publishedAt": "2026-10-21T05:02:59+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "5985f898f6121783",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/consumer-research-travel-brands-guide/",
+      "title": "How to Run Consumer Research for Travel Brands",
+      "titleZh": "Listen Labs 如何开展旅游品牌消费者研究",
+      "summaryZh": "Listen Labs 可端到端开展旅游品牌消费者研究，24 小时内返回结果，成本约为传统研究的三分之一。平台从 50M+ 网络中招募 45+ 国家的验证受访者，并以 120+ 语言运行 AI 主持访谈。其方法覆盖预订与发现、品牌健康与忠诚度、细分和旅行后体验四类研究。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:05:32+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

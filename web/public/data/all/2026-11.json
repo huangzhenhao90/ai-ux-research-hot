@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "count": 266,
+  "count": 272,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2443,6 +2443,33 @@
       "relation": null
     },
     {
+      "id": "6ac568861db52457",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/conduct-food-beverage-market-research/",
+      "title": "How To Conduct Food & Beverage Customer Research",
+      "titleZh": "Listen Labs 如何开展食品饮料客户研究",
+      "summaryZh": "Listen Labs 在食品饮料客户研究指南中建议，从具体决策、买家类型和渠道出发，再用 USDA ERS、BLS、Circana 等二手数据确定市场背景。其 AI 主持访谈可在 24 小时内完成数百场访谈，传统定性研究则需 4–6 周。流程还包含一对一访谈、口味测试和情境陪同购物，并覆盖从招募到分析交付。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:05:27+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "a30884de79a042e2",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2466,6 +2493,31 @@
       "itemType": null,
       "publishedAt": "2026-11-27T05:03:10+00:00",
       "discoveredAt": "2026-11-27T13:32:07.884827+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "0aa8edf1da9bbb65",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "Journal of Mixed Methods Research",
+      "venue": "Journal of Mixed Methods Research",
+      "tier": "T2",
+      "url": "https://doi.org/10.1177/15586898261511849",
+      "title": "大规模质性量化（MSQQ）：通过AI辅助分析扩展质性解读的混合方法整合框架",
+      "titleZh": "大规模质性量化（MSQQ）：通过 AI 辅助分析扩展质性解读的混合方法整合框架",
+      "summaryZh": "MSQQ 混合方法框架被提出，用编码本构建、模型指令、验证编码、统计变量化及案例回溯等可审计环节，连接 AI 辅助质性编码与统计分析。它纳入人工验证、可靠性评估、错误分析与聚合规则，以回应大规模语料定性编码难量化、AI 结果缺乏独立效度的问题。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "转写/编码"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-11-26T16:00:00+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -3362,6 +3414,34 @@
       "relation": null
     },
     {
+      "id": "9798edf2a3af30d6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/telecom-research-backlog-solutions/",
+      "title": "Telecom Research Backlog: How To Triage And Clear It",
+      "titleZh": "Listen Labs 如何分诊并清理电信研究积压",
+      "summaryZh": "Listen Labs 提出用决策绑定分诊、退役过期请求和自动化研究周期清理电信研究积压，其平台将招募、AI 主持访谈、分析与交付压缩到 24 小时内。Research Library 可在数秒内用自然语言查询历史研究并返回带来源答案，Pulse 把 churn 追踪、NPS 变化转为持续研究。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "洞察库/ResearchOps",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:05:38+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "5d964cfb887684a4",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3965,6 +4045,35 @@
       "relation": null
     },
     {
+      "id": "67eb78a506e52979",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-feedback-cpg-product-ideas/",
+      "title": "How to Get Customer Feedback on New CPG Product Ideas",
+      "titleZh": "Listen Labs 如何帮 CPG 团队获取新产品创意的客户反馈",
+      "summaryZh": "Listen Labs 给出五阶段 CPG 概念验证流程，用 AI 主持访谈覆盖 50M+ 验证受访者网络、45+ 国家和 120+ 种语言，获取新产品创意反馈。该流程可在 24 小时内交付结果，而非 4–6 周，并已被 Procter & Gamble、Nestlé 等 CPG 企业使用。五阶段依次为概念筛选、原型与配方测试、家庭试用、价格与包装测试、上市前需求测试。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:01:09+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "6e544391b39bb671",
       "sourceId": "nngroup",
       "sourceName": "Nielsen Norman Group",
@@ -4477,6 +4586,34 @@
       "relation": null
     },
     {
+      "id": "0bb6791631f1a2b9",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/financial-services-consumer-research-guide/",
+      "title": "Financial Services Consumer Research: A 2026 Guide",
+      "titleZh": "Listen Labs：2026 金融服务消费者研究指南",
+      "summaryZh": "Listen Labs 的 2026 指南称，其 AI 主持访谈与自动化分析可将金融服务消费者研究从 4–6 周压缩到 24 小时内。平台可从 45+ 国家招募，支持 120+ 语言；指南梳理定量、定性、行为与混合方法。MX 2026 年调查 1,035 名美国成年人发现，70% 背负债务，仅 32% 信任 AI 管理财务。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:01:14+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "7784b5075833e34e",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -4865,6 +5002,33 @@
       "itemType": null,
       "publishedAt": "2026-11-07T05:01:08+00:00",
       "discoveredAt": "2026-11-07T14:44:00.123322+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "5985f898f6121783",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/consumer-research-travel-brands-guide/",
+      "title": "How to Run Consumer Research for Travel Brands",
+      "titleZh": "Listen Labs 如何开展旅游品牌消费者研究",
+      "summaryZh": "Listen Labs 可端到端开展旅游品牌消费者研究，24 小时内返回结果，成本约为传统研究的三分之一。平台从 50M+ 网络中招募 45+ 国家的验证受访者，并以 120+ 语言运行 AI 主持访谈。其方法覆盖预订与发现、品牌健康与忠诚度、细分和旅行后体验四类研究。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-29T05:05:32+00:00",
+      "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

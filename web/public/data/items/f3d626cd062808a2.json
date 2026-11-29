@@ -1,0 +1,35 @@
+{
+  "id": "f3d626cd062808a2",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2611.29805v1",
+  "title": "潜在倾向画像：异质且可靠的LLM调查模拟",
+  "titleZh": "潜在倾向画像：异质且可靠的LLM调查模拟",
+  "summaryZh": "针对LLM人格模拟调查公众时相关性过强、稳定性不足的问题，研究比较三类模型与三项美国调查，发现无关议题相关性和党派解释力显著高于真人，常见随机化补救反而降低重测信度。研究提出的潜在倾向人格以稳定的政治参与、价值优先及党派偏差校准答案，在六组模型与调查组合中取得更佳可靠性与相关性拟合，但仍未达到真人样本误差水平。",
+  "reason": "通过三类模型与三项美国调查的对照，读者可了解LLM模拟受访者在相关性、重测信度上的偏差及校准思路。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "问卷/定量"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-11-21T16:00:00+00:00",
+  "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+  "status": "duplicate",
+  "dupOf": "ccc7fa36869f8cdb",
+  "relation": "same",
+  "related": [
+    {
+      "id": "ccc7fa36869f8cdb",
+      "title": "What UX Tasks Will AI Be Able to Do, and When?",
+      "titleZh": "Jakob Nielsen 复核 2025 年 AI 用研预测并给出 2026 至 2030 年时间表",
+      "sourceName": "Jakob Nielsen on UX",
+      "url": "https://jakobnielsenphd.substack.com/p/ai-ux-progress-rate",
+      "publishedAt": "2026-11-25T12:21:07+00:00"
+    }
+  ]
+}

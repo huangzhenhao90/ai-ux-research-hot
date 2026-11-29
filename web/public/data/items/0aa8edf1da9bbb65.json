@@ -1,0 +1,26 @@
+{
+  "id": "0aa8edf1da9bbb65",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "Journal of Mixed Methods Research",
+  "venue": "Journal of Mixed Methods Research",
+  "tier": "T2",
+  "url": "https://doi.org/10.1177/15586898261511849",
+  "title": "大规模质性量化（MSQQ）：通过AI辅助分析扩展质性解读的混合方法整合框架",
+  "titleZh": "大规模质性量化（MSQQ）：通过 AI 辅助分析扩展质性解读的混合方法整合框架",
+  "summaryZh": "MSQQ 混合方法框架被提出，用编码本构建、模型指令、验证编码、统计变量化及案例回溯等可审计环节，连接 AI 辅助质性编码与统计分析。它纳入人工验证、可靠性评估、错误分析与聚合规则，以回应大规模语料定性编码难量化、AI 结果缺乏独立效度的问题。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "转写/编码"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-11-26T16:00:00+00:00",
+  "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -24,5 +24,14 @@
   "status": "selected",
   "dupOf": null,
   "relation": "followup",
-  "related": []
+  "related": [
+    {
+      "id": "f3d626cd062808a2",
+      "title": "潜在倾向画像：异质且可靠的LLM调查模拟",
+      "titleZh": "潜在倾向画像：异质且可靠的LLM调查模拟",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.29805v1",
+      "publishedAt": "2026-11-21T16:00:00+00:00"
+    }
+  ]
 }
