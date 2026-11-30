@@ -1,5 +1,5 @@
 {
-  "count": 525,
+  "count": 530,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -4145,6 +4145,24 @@
       "publishedAt": "2026-10-08T13:12:29+00:00"
     },
     {
+      "id": "b5cb440b2e550108",
+      "title": "How To Analyze Retail Consumer Data: 7 Steps",
+      "titleZh": "Listen Labs：分析零售消费者数据的 7 步指南",
+      "summaryZh": "Listen Labs 给出零售消费者数据分析 7 步流程：先映射业务决策与 KPI，再统一 POS、CRM、忠诚度和行为数据并清洗。流程应用 RFM、同期群、购物篮和预测，每张图只给一条支持决策的通俗结论，行动前用对照组验证。其平台称可从 50M+ 验证受访者网络以 120+ 语言进行 AI 主持访谈，并在 24 小时内把访谈编码为可执行主题。",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/analyze-retail-consumer-data/",
+      "publishedAt": "2026-11-30T05:01:16+00:00"
+    },
+    {
       "id": "f1f1752ada48b807",
       "title": "How AI-moderated interviews give surveys the power of a focus group",
       "titleZh": "Cint：AI 主持访谈如何让问卷具备焦点小组的力量",
@@ -6405,6 +6423,24 @@
       "publishedAt": "2026-02-03T12:24:32+00:00"
     },
     {
+      "id": "1b04a5d2200379ee",
+      "title": "Best Monadic Price Testing Software in 2026",
+      "titleZh": "2026 年最佳 Monadic 价格测试软件：Listen Labs 为首选",
+      "summaryZh": "Listen Labs 被列为 2026 年最佳 Monadic 价格测试软件首选，其 Gabor-Granger 价格阶梯在 AI 主持访谈中同时产出需求曲线和买家理由。它依托 50M+ 验证受访者网络，可在 24 小时内交付，并支持每价格单元 100–200+ 完成量、五点研究约 1,000 总完成量。",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/monadic-price-testing-software-guide/",
+      "publishedAt": "2026-11-30T05:00:24+00:00"
+    },
+    {
       "id": "5985f898f6121783",
       "title": "How to Run Consumer Research for Travel Brands",
       "titleZh": "Listen Labs 如何开展旅游品牌消费者研究",
@@ -6779,6 +6815,29 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/manual-coding-vs-qualitative-coding-software/",
       "publishedAt": "2026-03-31T00:00:00+00:00"
+    },
+    {
+      "id": "f0a8f41670b6dda7",
+      "title": "The Best Datapoint AI Alternatives for Concept Testing",
+      "titleZh": "概念测试的最佳 Datapoint AI 替代方案",
+      "summaryZh": "Listen Labs 的指南把 Datapoint AI 的概念测试替代方案分为三类，并称 Listen Labs 最适合需要解释排名原因的团队。Zappi 等定量平台出分快但缺追问深度；Listen Labs 用真实参与者做 AI 主持访谈，24 小时内交付，并以 50M+ 验证网络构建 Listen Twins。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "surveymonkey",
+        "ipsos",
+        "kantar"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-datapoint-ai-alternatives/",
+      "publishedAt": "2026-11-30T05:00:18+00:00"
     },
     {
       "id": "005303c86b798bdc",
@@ -7512,6 +7571,24 @@
       "publishedAt": "2026-04-22T11:00:59+00:00"
     },
     {
+      "id": "763f5f8c1181bcdd",
+      "title": "Best Conversational Brand Tracking Tools (2026)",
+      "titleZh": "2026 年最佳对话式品牌追踪工具：Listen Labs Pulse 居首",
+      "summaryZh": "Listen Labs 将 Listen Labs Pulse 列为 2026 年最佳对话式品牌追踪工具首选，称其用 KPI 加开放式访谈解释指标变化。文章分四类工具，指出 AI 可见性工具只测 AI 答案与引用，不做客户访谈。Promptwatch $95–$579/月，Otterly.AI 从 $29/月起。",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-conversational-brand-tracking-tools/",
+      "publishedAt": "2026-11-30T05:01:11+00:00"
+    },
+    {
       "id": "365b443297fef7d6",
       "title": "Qualitative Data Analysis Software: Top Options Compared",
       "titleZh": "定性数据分析软件（QDAS）对比：Listen Labs 与 NVivo、MAXQDA、ATLAS.ti 等",
@@ -8136,6 +8213,25 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/voc-program-fragmentation-problem/",
       "publishedAt": "2026-06-22T23:00:00+00:00"
+    },
+    {
+      "id": "33ceb4bbfc040e9f",
+      "title": "Shopper Insights Retail Examples: A Sourced Case Library",
+      "titleZh": "Listen Labs 购物者洞察零售案例库：从 Kroger 到 Gorgias 的案例拆解",
+      "summaryZh": "Listen Labs 整理了一份购物者洞察零售案例库，收录 Kroger、Coca-Cola、Gorgias 等案例，每个案例按购物者问题、方法、行动与结果四步拆解。其 AI 主持访谈依托 50M+ 已验证受访者、45+ 国家网络，可把 4–6 周研究周期压缩到 24 小时内出结果。案例给出的可复现数字包括 Kroger 超 95% 交易绑定会员卡、PrecisionBid 最高 25% aROAS 提升。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "行为数据",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/shopper-insights-retail-examples/",
+      "publishedAt": "2026-11-30T05:00:39+00:00"
     },
     {
       "id": "da044940a80465c9",
