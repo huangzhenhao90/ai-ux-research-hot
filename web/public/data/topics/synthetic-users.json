@@ -3,7 +3,7 @@
   "name": "合成用户",
   "group": "field",
   "definition": "合成受访者、虚拟用户与数字孪生在研究中的用法与效度争论。",
-  "count": 105,
+  "count": 106,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -365,6 +365,31 @@
       "itemType": "opinion_analysis",
       "publishedAt": "2026-10-27T11:13:03+00:00",
       "discoveredAt": "2026-10-27T14:04:13.481977+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "c60ac6e5eded514d",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2611.35882v1",
+      "title": "超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者",
+      "titleZh": "超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者",
+      "summaryZh": "一项研究冻结指令模型，改用软前缀和低秩适配器注入大五人格，并从选项概率生成李克特回答，以检验合成受访者的心理测量效度。作者称合成群体的人格因子结构与人类高度一致，还能恢复未见过量表上的既有相关模式。",
+      "reason": "论文用软前缀与低秩适配器注入大五人格，为合成受访者的心理测量效度提供了一套可复用的检验思路。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-11-25T16:00:00+00:00",
+      "discoveredAt": "2026-11-30T20:53:49.388037+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -862,7 +887,7 @@
       "itemType": "research_paper",
       "publishedAt": "2026-11-26T05:00:00+00:00",
       "discoveredAt": "2026-11-26T13:36:40.094764+00:00",
-      "status": "selected",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },

@@ -3,7 +3,7 @@
   "name": "行业报告",
   "group": "genre",
   "definition": "调研公司报告、行业协会规范与市场结构变化。",
-  "count": 24,
+  "count": 25,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -558,6 +558,31 @@
       "itemType": null,
       "publishedAt": "2022-04-07T06:05:32+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "04f8166826df4227",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/keys-ipsos-webinar-series",
+      "title": "KEYS: an Ipsos webinar series",
+      "titleZh": "Ipsos KEYS 网络研讨会系列开放注册",
+      "summaryZh": "Ipsos 开放 KEYS 网络研讨会系列注册，参与者可参加后续场次获取专家洞察，并访问往期演示资料库。",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "discoveredAt": "2026-11-30T20:53:49.388037+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

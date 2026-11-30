@@ -1,0 +1,28 @@
+{
+  "id": "e162aef8d73446cb",
+  "sourceId": "frontiers-cs",
+  "sourceName": "Frontiers in Computer Science",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://www.frontiersin.org/articles/10.3389/fcomp.2026.1881285",
+  "title": "Supporting communication skills in youth through digital applications: a user experience study focused on body language",
+  "titleZh": "土耳其语青少年沟通技能 App 的 UX 研究：聚焦身体语言与任务可用性",
+  "summaryZh": "一款土耳其语沟通技能 App 的 UX 研究显示，14 名传播学本科生完成 12 项可用性任务，仅 3 项达 100%、4 项低于 70%。最低为后台音频播放（21%，95% CI 7–48）和照片分析提交、照片被拒后恢复（均 36%），后两者是该应用唯一的个性化反馈机制。13 人访谈经 MAXQDA 主题分析得出六个主题、30 个子代码，12 人提及身体语言内容。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "可用性测试",
+    "定性分析",
+    "学术 HCI",
+    "转写/编码"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-11-30T00:00:00+00:00",
+  "discoveredAt": "2026-11-30T20:53:49.388037+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -1,5 +1,5 @@
 {
-  "count": 530,
+  "count": 535,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -525,6 +525,22 @@
       "sourceName": "UX Collective",
       "url": "https://uxdesign.cc/going-nowhere-fast-7436dd29c54f?source=rss----138adf9c44c---4",
       "publishedAt": "2026-10-27T11:13:03+00:00"
+    },
+    {
+      "id": "c60ac6e5eded514d",
+      "title": "超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者",
+      "titleZh": "超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者",
+      "summaryZh": "一项研究冻结指令模型，改用软前缀和低秩适配器注入大五人格，并从选项概率生成李克特回答，以检验合成受访者的心理测量效度。作者称合成群体的人格因子结构与人类高度一致，还能恢复未见过量表上的既有相关模式。",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.35882v1",
+      "publishedAt": "2026-11-25T16:00:00+00:00"
     },
     {
       "id": "e9b4f62a38c35c8e",
@@ -4352,6 +4368,20 @@
       "publishedAt": "2025-09-09T00:00:00+00:00"
     },
     {
+      "id": "d23c6c247e49e277",
+      "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+      "titleZh": "Continuous Discovery Habits 读书会第12、13章：管理发现循环与展示工作",
+      "summaryZh": "Product Talk 发布 Continuous Discovery Habits 五周年读书会第12、13章导读，聚焦管理发现循环与展示工作，预计阅读约35分钟。导读配套个人与团队讨论题及练习，引导产品团队在发现偏离直线时回溯或转向，并用机会解决方案树等可视化材料让利益相关者参与共创。",
+      "tags": [
+        "方法/实践"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "Product Talk（Teresa Torres）",
+      "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+      "publishedAt": "2026-11-30T14:00:00+00:00"
+    },
+    {
       "id": "5cffe1af728b99a8",
       "title": "CPG Concept Testing: Validate Your Product Idea Fast",
       "titleZh": "Listen Labs 的 CPG 概念测试指南：用 10 天冲刺快速验证产品概念",
@@ -7589,6 +7619,24 @@
       "publishedAt": "2026-11-30T05:01:11+00:00"
     },
     {
+      "id": "e162aef8d73446cb",
+      "title": "Supporting communication skills in youth through digital applications: a user experience study focused on body language",
+      "titleZh": "土耳其语青少年沟通技能 App 的 UX 研究：聚焦身体语言与任务可用性",
+      "summaryZh": "一款土耳其语沟通技能 App 的 UX 研究显示，14 名传播学本科生完成 12 项可用性任务，仅 3 项达 100%、4 项低于 70%。最低为后台音频播放（21%，95% CI 7–48）和照片分析提交、照片被拒后恢复（均 36%），后两者是该应用唯一的个性化反馈机制。13 人访谈经 MAXQDA 主题分析得出六个主题、30 个子代码，12 人提及身体语言内容。",
+      "tags": [
+        "论文/研究",
+        "可用性测试",
+        "定性分析",
+        "学术 HCI",
+        "转写/编码"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "Frontiers in Computer Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/fcomp.2026.1881285",
+      "publishedAt": "2026-11-30T00:00:00+00:00"
+    },
+    {
       "id": "365b443297fef7d6",
       "title": "Qualitative Data Analysis Software: Top Options Compared",
       "titleZh": "定性数据分析软件（QDAS）对比：Listen Labs 与 NVivo、MAXQDA、ATLAS.ti 等",
@@ -7822,6 +7870,23 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "215ffd263980b30b",
+      "title": "What AI is doing to us, How to write skills, Are we building better things",
+      "titleZh": "UX Collective 周报：AI 正在如何影响我们、如何编写 agent skills、我们是否真的在造更好的东西",
+      "summaryZh": "UX Collective 本周精选聚焦 AI 正在如何影响我们、如何编写 agent skills，以及我们是否真的在造更好的东西。Optimal 主持的赞助直播将于 12 月 7 日 3 PM EST 演示把 Claude、ChatGPT 或 Gemini 接入真实研究库，并带进 Figma。无法参加者可注册获取回放。",
+      "tags": [
+        "观点/讨论",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "optimal-workshop"
+      ],
+      "category": "opinion",
+      "sourceName": "UX Collective",
+      "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-11-30T13:57:47+00:00"
     },
     {
       "id": "194b51ff150a666d",
@@ -9101,6 +9166,22 @@
       "sourceName": "Ipsos",
       "url": "https://www.ipsos.com/en/context-advantage-winning-moments-matter",
       "publishedAt": "2026-11-10T08:50:30+00:00"
+    },
+    {
+      "id": "04f8166826df4227",
+      "title": "KEYS: an Ipsos webinar series",
+      "titleZh": "Ipsos KEYS 网络研讨会系列开放注册",
+      "summaryZh": "Ipsos 开放 KEYS 网络研讨会系列注册，参与者可参加后续场次获取专家洞察，并访问往期演示资料库。",
+      "tags": [
+        "行业动态"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": "industry",
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/keys-ipsos-webinar-series",
+      "publishedAt": "2026-11-30T08:00:00+00:00"
     },
     {
       "id": "902a29357d7a4104",

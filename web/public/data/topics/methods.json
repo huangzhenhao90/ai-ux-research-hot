@@ -3,7 +3,7 @@
   "name": "方法",
   "group": "genre",
   "definition": "能照着做的研究流程、模板与质检办法。",
-  "count": 206,
+  "count": 207,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -2831,6 +2831,29 @@
       "itemType": null,
       "publishedAt": "2026-10-23T05:01:46+00:00",
       "discoveredAt": "2026-10-23T09:09:32.171281+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d23c6c247e49e277",
+      "sourceId": "producttalk",
+      "sourceName": "Product Talk（Teresa Torres）",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+      "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+      "titleZh": "Continuous Discovery Habits 读书会第12、13章：管理发现循环与展示工作",
+      "summaryZh": "Product Talk 发布 Continuous Discovery Habits 五周年读书会第12、13章导读，聚焦管理发现循环与展示工作，预计阅读约35分钟。导读配套个人与团队讨论题及练习，引导产品团队在发现偏离直线时回溯或转向，并用机会解决方案树等可视化材料让利益相关者参与共创。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-11-30T14:00:00+00:00",
+      "discoveredAt": "2026-11-30T20:53:49.388037+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -5,7 +5,7 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:42:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:53:49 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
     <item>
@@ -18,12 +18,12 @@
       <category>methods</category>
     </item>
     <item>
-      <title>论文提出从调查报告生成 AI 角色对话的端到端流水线</title>
-      <link>https://arxiv.org/abs/2611.33736</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.33736</guid>
-      <pubDate>Thu, 26 Nov 2026 05:00:00 GMT</pubDate>
-      <description>论文提出一套端到端 AI 角色对话流水线，由 LLM 依据全国调查问卷报告撰写人物背景，再由现成 LLM 在无需微调的情况下扮演该角色，并对背景与对话的可信度打分。作者将其用于 30 个韩国独居老人角色，由三个 LLM 评审比较八个模拟器 LLM，选出 GPT-5.5 后再交由 30 位服务该人群的专家评估。专家认为背景和对话大体真实，最常指出角色比其背景设定更有能力，且专家评分与 LLM 评审之间的一致性无法确立；流水线、角色与对话已发布。</description>
-      <category>arXiv cs.HC</category>
+      <title>超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者</title>
+      <link>https://arxiv.org/abs/2611.35882v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.35882v1</guid>
+      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+      <description>一项研究冻结指令模型，改用软前缀和低秩适配器注入大五人格，并从选项概率生成李克特回答，以检验合成受访者的心理测量效度。作者称合成群体的人格因子结构与人类高度一致，还能恢复未见过量表上的既有相关模式。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
       <category>research</category>
     </item>
     <item>
