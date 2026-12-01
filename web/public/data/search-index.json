@@ -1,5 +1,5 @@
 {
-  "count": 535,
+  "count": 545,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1753,6 +1753,24 @@
       "publishedAt": "2026-03-27T01:00:00+00:00"
     },
     {
+      "id": "20fc3a8502bdcf4b",
+      "title": "AI Customer Research for Solo Founders: A Step-by-Step Guide",
+      "titleZh": "Listen Labs 面向独立创始人的 AI 客户研究分步指南",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 发布分步指南，说明没有研究团队时如何把工单、通话记录、评论等真实客户信号交给 AI 处理。流程包括先收集原始材料再写提示词、用三段提示词做主题抽取与客户语言库、对所有竞品套用同一份清单做拆解，以及按五项协议逐条审查，其中要求每条引文核对原文、重跑提示词测稳定性并统计支撑每个结论的提及人数。文中引用 Inflection AI 的合成受访者与真人回答相差约 22 个百分点、Gracenote/Nielsen 测试 2,600 个影视标题时模型对其中 506 个编造了元数据，作为审查步骤的依据。",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/ai-customer-research-without-team/",
+      "publishedAt": "2026-12-01T05:06:54+00:00"
+    },
+    {
       "id": "18868cd8851f03b7",
       "title": "Usability Is Not Loyalty: Why Product Teams Need Customer Research, Not Just User Research",
       "titleZh": "可用性不等于忠诚：产品团队为何需要客户研究，而不只是用户研究",
@@ -1837,6 +1855,20 @@
       "sourceName": "arXiv cs.HC",
       "url": "https://arxiv.org/abs/2610.28929",
       "publishedAt": "2026-10-27T04:00:00+00:00"
+    },
+    {
+      "id": "9d346b4459670577",
+      "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+      "titleZh": "JIM-Studie 2025 媒体素养图表分析：颜色、对比度与“少障碍”标准",
+      "summaryZh": "作者按 WCAG 2.2 公式复测 JIM-Studie 2025 中 1.200 名 12-19 岁德国青少年的媒体使用图表，发现多张图对比度不达标。“研究工具使用”图白字对比度为 1.98:1 至 7.44:1，除深绿柱外均低于 4.5:1 文本最低要求；堆叠柱也难以直观显示 ChatGPT 使用率从 22% 升至 43% 的年龄变化。",
+      "tags": [
+        "方法/实践"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "UX Collective",
+      "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-12-01T11:50:45+00:00"
     },
     {
       "id": "bad31994bad0bf76",
@@ -3778,6 +3810,24 @@
       "publishedAt": "2024-10-22T14:00:58+00:00"
     },
     {
+      "id": "22e5fba1333dd8db",
+      "title": "AI Consumer Insights Platform Pricing: What to Expect",
+      "titleZh": "Listen Labs：AI 消费者洞察平台定价由哪五部分构成",
+      "summaryZh": "Listen Labs 解析 AI 消费者洞察平台定价：采用订阅加按参与者消耗 credits 的模式，成本分为平台访问、招募、激励、主持和分析五部分。招募与激励常占研究总预算的 40–65%，Listen Labs 不公开价目，按研究量、受众难度和需求经 demo 报价；超过 100 人的公司走 demo 和试点，小公司可直接自助使用。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/ai-consumer-insights-platform-pricing/",
+      "publishedAt": "2026-12-01T05:06:48+00:00"
+    },
+    {
       "id": "198bc8d9fb6738b0",
       "title": "Travel Concept Validation: Prove Demand and Move Fast",
       "titleZh": "Listen Labs：旅游概念验证如何证明真实需求并快速推进",
@@ -3974,6 +4024,25 @@
       "sourceName": "SurveyCTO",
       "url": "https://www.surveycto.com/press-releases/hipaa-compliance/",
       "publishedAt": "2026-03-03T20:43:47+00:00"
+    },
+    {
+      "id": "70c809d6fbd492c6",
+      "title": "Usability Testing in a Sprint: A Complete Schedule",
+      "titleZh": "Listen Labs：Sprint 内可用性测试的完整日程",
+      "summaryZh": "Listen Labs 给出 Sprint 内可用性测试的完整排期：以 AI 主持访谈让 50–100+ 名参与者在 24 小时内完成测试并交付发现。其 50M+ 验证样本网络覆盖 45+ 国家和 120+ 语言，Research Agent 可在不到一分钟生成关键发现、主题和亮点片段。流程适配 1 周、2 周和 4 周 Sprint，并把带严重性标签的发现送入 backlog。",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "招募/样本",
+        "Agent"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/usability-testing-sprint-cycles/",
+      "publishedAt": "2026-12-01T05:06:27+00:00"
     },
     {
       "id": "1175cc452883d900",
@@ -4996,6 +5065,22 @@
       "publishedAt": "2026-08-24T07:29:35+00:00"
     },
     {
+      "id": "2f3fd0fb557862ce",
+      "title": "Applying a Mixed Methods Proof-of-Concept Clinical Vignette-Based Survey Development Model to Evaluate Equitable Clinical Decision-Making in Medications for Opioid Use Disorder Prescribing",
+      "titleZh": "混合方法概念验证：应用 ViViD 模型开发临床情境问卷评估阿片类药物使用障碍处方公平决策",
+      "summaryZh": "一项混合方法概念验证研究应用 ViViD（Validity in Vignette Development）模型开发临床情境问卷，以评估阿片类药物使用障碍处方中的公平临床决策。临床情境问卷能以较低成本评估临床决策，但现有开发指导仍有限。ViViD 模型是文章强调的方法学新贡献。",
+      "tags": [
+        "论文/研究",
+        "方法/实践",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "Journal of Mixed Methods Research",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/15586898261512052?ai=2b4&mi=ehikzz&af=R",
+      "publishedAt": "2026-11-30T01:41:43+00:00"
+    },
+    {
       "id": "baec63fbf6830c43",
       "title": "“But, where do you really come from?”: Colonialism, Coloniality and Decolonising Approaches in Research",
       "titleZh": "“你究竟来自哪里？”：研究中的殖民主义、殖民性与去殖民化路径",
@@ -5671,6 +5756,25 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/comparing-best-software-for-thematic-analysis/",
       "publishedAt": "2025-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "b07e86192e528756",
+      "title": "How To Run Self-Serve AI Qualitative Research",
+      "titleZh": "Listen Labs 如何开展自助式 AI 定性研究",
+      "summaryZh": "Listen Labs 展示了自助式 AI 定性研究全流程，称从研究设计到交付可在 24 小时内完成。平台使用 50M+ 验证受访者网络和 AI 主持访谈，通过追问让回答长度达到平均的 3 倍，并用 Research Library 保留来源追溯。文章还区分了 AI 执行平台与 Dovetail、Marvin 等分析库工具。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/self-serve-ai-qualitative-research/",
+      "publishedAt": "2026-12-01T05:06:35+00:00"
     },
     {
       "id": "1dc31c1dfa070fbc",
@@ -6845,6 +6949,23 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/manual-coding-vs-qualitative-coding-software/",
       "publishedAt": "2026-03-31T00:00:00+00:00"
+    },
+    {
+      "id": "5f44a420e0ac7482",
+      "title": "Ipsos releases the 2026 edition of the Ipsos CX Year in Review",
+      "titleZh": "发布 2026 版《 CX Year in Review》",
+      "summaryZh": "发布 2026 版《 CX Year in Review》，围绕“2026 年什么塑造了客户体验”展开年度回顾",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": "industry",
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/cx-thought-leadership-year-in-review-2026",
+      "publishedAt": "2026-12-01T13:30:46+00:00"
     },
     {
       "id": "f0a8f41670b6dda7",
@@ -8224,6 +8345,23 @@
       "publishedAt": "2026-10-28T23:23:05+00:00"
     },
     {
+      "id": "55c53529f9f55413",
+      "title": "Ipsos Year in Review 2026",
+      "titleZh": "2026 年度回顾",
+      "summaryZh": "2026 年度回顾聚焦塑造 2026 年的事件、趋势与消费者行为。内容以年度回顾方式梳理事件、趋势与消费者行为",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": "industry",
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/ipsos-year-in-review-2026",
+      "publishedAt": "2026-12-01T08:52:31+00:00"
+    },
+    {
       "id": "fd40c9f209173903",
       "title": "The Best User Experience Testing Software in 2026",
       "titleZh": "Listen Labs 盘点 2026 年最佳用户体验测试软件",
@@ -8460,6 +8598,24 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2025.2596752?af=R",
       "publishedAt": "2025-12-11T07:43:15+00:00"
+    },
+    {
+      "id": "57a8001e54664d4e",
+      "title": "Consumer Interview Platforms for CPG Retail: Compared",
+      "titleZh": "CPG 零售消费者访谈平台对比：Listen Labs、Pogo、Nailbiter 与 Opinions",
+      "summaryZh": "Listen Labs 在自家发布的 CPG 零售消费者访谈平台对比中，被列为端到端 AI 主持访谈的首选，宣称研究周期可从 4–6 周压缩到 24 小时内。其 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，并通过每人每月最多参与 3 项研究来剔除职业受访者。Pogo 依托 3M+ 美国一手样本库做 SKU 级购买验证访谈，Nailbiter 与 Opinions 则只覆盖门店视频观察和拦截访问，不含规模化 AI 主持访谈。",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-cpg-retail-interview-platforms/",
+      "publishedAt": "2026-12-01T05:06:42+00:00"
     },
     {
       "id": "b9e607bcb726f20f",
@@ -8816,6 +8972,22 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/how-top-brands-collect-customer-intelligence/",
       "publishedAt": "2025-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "97454fa080ee0200",
+      "title": "Ipsos Update – December 2026",
+      "titleZh": "Ipsos Update：2026 年 12 月",
+      "summaryZh": "Ipsos 的 2026 年 12 月期 Ipsos Update 聚焦安全、零售等关键议题，汇总其全球团队的最新研究与思考。",
+      "tags": [
+        "行业动态"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": "industry",
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/ipsos-update-december-2026",
+      "publishedAt": "2026-12-01T13:38:43+00:00"
     },
     {
       "id": "dbac17bad21a5c3e",

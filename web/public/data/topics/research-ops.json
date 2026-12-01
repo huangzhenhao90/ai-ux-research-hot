@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 101,
+  "count": 104,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -1005,6 +1005,33 @@
       "relation": null
     },
     {
+      "id": "22e5fba1333dd8db",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-consumer-insights-platform-pricing/",
+      "title": "AI Consumer Insights Platform Pricing: What to Expect",
+      "titleZh": "Listen Labs：AI 消费者洞察平台定价由哪五部分构成",
+      "summaryZh": "Listen Labs 解析 AI 消费者洞察平台定价：采用订阅加按参与者消耗 credits 的模式，成本分为平台访问、招募、激励、主持和分析五部分。招募与激励常占研究总预算的 40–65%，Listen Labs 不公开价目，按研究量、受众难度和需求经 demo 报价；超过 100 人的公司走 demo 和试点，小公司可直接自助使用。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T05:06:48+00:00",
+      "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "5e7eee6baa3cb693",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1110,6 +1137,34 @@
       "itemType": null,
       "publishedAt": "2026-10-28T04:00:00+00:00",
       "discoveredAt": "2026-10-28T04:28:31.660351+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "70c809d6fbd492c6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/usability-testing-sprint-cycles/",
+      "title": "Usability Testing in a Sprint: A Complete Schedule",
+      "titleZh": "Listen Labs：Sprint 内可用性测试的完整日程",
+      "summaryZh": "Listen Labs 给出 Sprint 内可用性测试的完整排期：以 AI 主持访谈让 50–100+ 名参与者在 24 小时内完成测试并交付发现。其 50M+ 验证样本网络覆盖 45+ 国家和 120+ 语言，Research Agent 可在不到一分钟生成关键发现、主题和亮点片段。流程适配 1 周、2 周和 4 周 Sprint，并把带严重性标签的发现送入 backlog。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "招募/样本",
+        "Agent"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T05:06:27+00:00",
+      "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -1657,6 +1712,34 @@
       "itemType": null,
       "publishedAt": "2026-10-30T05:12:03+00:00",
       "discoveredAt": "2026-10-30T14:53:27.331676+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "b07e86192e528756",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/self-serve-ai-qualitative-research/",
+      "title": "How To Run Self-Serve AI Qualitative Research",
+      "titleZh": "Listen Labs 如何开展自助式 AI 定性研究",
+      "summaryZh": "Listen Labs 展示了自助式 AI 定性研究全流程，称从研究设计到交付可在 24 小时内完成。平台使用 50M+ 验证受访者网络和 AI 主持访谈，通过追问让回答长度达到平均的 3 倍，并用 Research Library 保留来源追溯。文章还区分了 AI 执行平台与 Dovetail、Marvin 等分析库工具。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T05:06:35+00:00",
+      "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

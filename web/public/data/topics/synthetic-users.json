@@ -3,7 +3,7 @@
   "name": "合成用户",
   "group": "field",
   "definition": "合成受访者、虚拟用户与数字孪生在研究中的用法与效度争论。",
-  "count": 106,
+  "count": 107,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2856,6 +2856,33 @@
       "itemType": null,
       "publishedAt": "2026-11-22T05:05:05+00:00",
       "discoveredAt": "2026-11-22T15:59:14.419469+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "57a8001e54664d4e",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-cpg-retail-interview-platforms/",
+      "title": "Consumer Interview Platforms for CPG Retail: Compared",
+      "titleZh": "CPG 零售消费者访谈平台对比：Listen Labs、Pogo、Nailbiter 与 Opinions",
+      "summaryZh": "Listen Labs 在自家发布的 CPG 零售消费者访谈平台对比中，被列为端到端 AI 主持访谈的首选，宣称研究周期可从 4–6 周压缩到 24 小时内。其 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，并通过每人每月最多参与 3 项研究来剔除职业受访者。Pogo 依托 3M+ 美国一手样本库做 SKU 级购买验证访谈，Nailbiter 与 Opinions 则只覆盖门店视频观察和拦截访问，不含规模化 AI 主持访谈。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T05:06:42+00:00",
+      "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

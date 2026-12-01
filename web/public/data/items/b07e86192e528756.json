@@ -1,0 +1,29 @@
+{
+  "id": "b07e86192e528756",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/self-serve-ai-qualitative-research/",
+  "title": "How To Run Self-Serve AI Qualitative Research",
+  "titleZh": "Listen Labs 如何开展自助式 AI 定性研究",
+  "summaryZh": "Listen Labs 展示了自助式 AI 定性研究全流程，称从研究设计到交付可在 24 小时内完成。平台使用 50M+ 验证受访者网络和 AI 主持访谈，通过追问让回答长度达到平均的 3 倍，并用 Research Library 保留来源追溯。文章还区分了 AI 执行平台与 Dovetail、Marvin 等分析库工具。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "定性分析",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-01T05:06:35+00:00",
+  "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

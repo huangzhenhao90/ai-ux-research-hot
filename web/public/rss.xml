@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:53:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:45:35 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 面向独立创始人的 AI 客户研究分步指南</title>
+      <link>https://listenlabs.com/articles/ai-customer-research-without-team/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/ai-customer-research-without-team/</guid>
+      <pubDate>Tue, 01 Dec 2026 05:06:54 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 发布分步指南，说明没有研究团队时如何把工单、通话记录、评论等真实客户信号交给 AI 处理。流程包括先收集原始材料再写提示词、用三段提示词做主题抽取与客户语言库、对所有竞品套用同一份清单做拆解，以及按五项协议逐条审查，其中要求每条引文核对原文、重跑提示词测稳定性并统计支撑每个结论的提及人数。文中引用 Inflection AI 的合成受访者与真人回答相差约 22 个百分点、Gracenote/Nielsen 测试 2,600 个影视标题时模型对其中 506 个编造了元数据，作为审查步骤的依据。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>Listen Labs 如何用客户研究快速验证创业想法</title>
       <link>https://listenlabs.com/articles/validate-startup-idea-market-research/</link>
@@ -448,15 +457,6 @@
       <description>Listen Labs 增长负责人 Anish Rao 撰文，介绍概念测试中难触达受众的招募方法；该方法按低发生率、被把关、不信任、时间稀缺、缺席样本库五类成因分别匹配招募渠道。文中建议用行为甄别题、开放式验证题和虚构品牌排雷题筛掉职业答题者，并对时间稀缺人群按机会成本设分层激励、超额招募 20–30%。文章还称其 50M+ 验证样本网络与 Quality Guard 可在 24 小时内完成研究，并给出 45 分钟高管访谈 $150–$400、专家网络 24–72 小时安排等参照。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>Ipsos 任命 Mitch Barns 为美洲区董事长兼 CEO</title>
-      <link>https://www.ipsos.com/en/ipsos-appoints-mitch-barns-chairman-and-ceo-americas-0</link>
-      <guid isPermaLink="true">https://www.ipsos.com/en/ipsos-appoints-mitch-barns-chairman-and-ceo-americas-0</guid>
-      <pubDate>Thu, 29 Oct 2026 17:03:12 GMT</pubDate>
-      <description>Ipsos 宣布任命 Mitch Barns 为美洲区董事长兼 CEO，自 2026 年 11 月 2 日起生效。他将担任 Ipsos 美国 CEO，并负责统筹 Ipsos 在加拿大和拉美地区的业务。任命消息于 2026 年 10 月 29 日在巴黎发布。</description>
-      <category>Ipsos</category>
-      <category>industry</category>
     </item>
   </channel>
 </rss>

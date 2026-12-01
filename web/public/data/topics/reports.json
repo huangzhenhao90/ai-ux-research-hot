@@ -3,7 +3,7 @@
   "name": "行业报告",
   "group": "genre",
   "definition": "调研公司报告、行业协会规范与市场结构变化。",
-  "count": 25,
+  "count": 28,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -242,6 +242,32 @@
       "relation": null
     },
     {
+      "id": "5f44a420e0ac7482",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/cx-thought-leadership-year-in-review-2026",
+      "title": "Ipsos releases the 2026 edition of the Ipsos CX Year in Review",
+      "titleZh": "发布 2026 版《 CX Year in Review》",
+      "summaryZh": "发布 2026 版《 CX Year in Review》，围绕“2026 年什么塑造了客户体验”展开年度回顾",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T13:30:46+00:00",
+      "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "26ef0bcc2be574c8",
       "sourceId": "surveycto",
       "sourceName": "SurveyCTO",
@@ -321,6 +347,32 @@
       "itemType": null,
       "publishedAt": "2026-10-21T05:03:24+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "55c53529f9f55413",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/ipsos-year-in-review-2026",
+      "title": "Ipsos Year in Review 2026",
+      "titleZh": "2026 年度回顾",
+      "summaryZh": "2026 年度回顾聚焦塑造 2026 年的事件、趋势与消费者行为。内容以年度回顾方式梳理事件、趋势与消费者行为",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T08:52:31+00:00",
+      "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -454,6 +506,31 @@
       "itemType": null,
       "publishedAt": "2026-11-12T15:32:16+00:00",
       "discoveredAt": "2026-11-12T16:38:15.630649+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "97454fa080ee0200",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/ipsos-update-december-2026",
+      "title": "Ipsos Update – December 2026",
+      "titleZh": "Ipsos Update：2026 年 12 月",
+      "summaryZh": "Ipsos 的 2026 年 12 月期 Ipsos Update 聚焦安全、零售等关键议题，汇总其全球团队的最新研究与思考。",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T13:38:43+00:00",
+      "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

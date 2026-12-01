@@ -1,0 +1,26 @@
+{
+  "id": "97454fa080ee0200",
+  "sourceId": "ipsos",
+  "sourceName": "Ipsos",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.ipsos.com/en/ipsos-update-december-2026",
+  "title": "Ipsos Update – December 2026",
+  "titleZh": "Ipsos Update：2026 年 12 月",
+  "summaryZh": "Ipsos 的 2026 年 12 月期 Ipsos Update 聚焦安全、零售等关键议题，汇总其全球团队的最新研究与思考。",
+  "reason": null,
+  "category": "industry",
+  "tags": [
+    "行业动态"
+  ],
+  "entities": [
+    "ipsos"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-01T13:38:43+00:00",
+  "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

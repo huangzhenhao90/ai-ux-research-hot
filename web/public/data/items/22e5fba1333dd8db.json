@@ -1,0 +1,28 @@
+{
+  "id": "22e5fba1333dd8db",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/ai-consumer-insights-platform-pricing/",
+  "title": "AI Consumer Insights Platform Pricing: What to Expect",
+  "titleZh": "Listen Labs：AI 消费者洞察平台定价由哪五部分构成",
+  "summaryZh": "Listen Labs 解析 AI 消费者洞察平台定价：采用订阅加按参与者消耗 credits 的模式，成本分为平台访问、招募、激励、主持和分析五部分。招募与激励常占研究总预算的 40–65%，Listen Labs 不公开价目，按研究量、受众难度和需求经 demo 报价；超过 100 人的公司走 demo 和试点，小公司可直接自助使用。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-01T05:06:48+00:00",
+  "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

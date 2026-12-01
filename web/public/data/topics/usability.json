@@ -3,7 +3,7 @@
   "name": "可用性测试",
   "group": "field",
   "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-  "count": 33,
+  "count": 34,
   "items": [
     {
       "id": "ccc7fa36869f8cdb",
@@ -486,6 +486,34 @@
       "itemType": null,
       "publishedAt": "2026-10-21T00:00:00+00:00",
       "discoveredAt": "2026-10-22T02:48:12.603494+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "70c809d6fbd492c6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/usability-testing-sprint-cycles/",
+      "title": "Usability Testing in a Sprint: A Complete Schedule",
+      "titleZh": "Listen Labs：Sprint 内可用性测试的完整日程",
+      "summaryZh": "Listen Labs 给出 Sprint 内可用性测试的完整排期：以 AI 主持访谈让 50–100+ 名参与者在 24 小时内完成测试并交付发现。其 50M+ 验证样本网络覆盖 45+ 国家和 120+ 语言，Research Agent 可在不到一分钟生成关键发现、主题和亮点片段。流程适配 1 周、2 周和 4 周 Sprint，并把带严重性标签的发现送入 backlog。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "招募/样本",
+        "Agent"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T05:06:27+00:00",
+      "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -1,0 +1,27 @@
+{
+  "id": "55c53529f9f55413",
+  "sourceId": "ipsos",
+  "sourceName": "Ipsos",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.ipsos.com/en/ipsos-year-in-review-2026",
+  "title": "Ipsos Year in Review 2026",
+  "titleZh": "2026 年度回顾",
+  "summaryZh": "2026 年度回顾聚焦塑造 2026 年的事件、趋势与消费者行为。内容以年度回顾方式梳理事件、趋势与消费者行为",
+  "reason": null,
+  "category": "industry",
+  "tags": [
+    "行业报告",
+    "市场研究"
+  ],
+  "entities": [
+    "ipsos"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-01T08:52:31+00:00",
+  "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
