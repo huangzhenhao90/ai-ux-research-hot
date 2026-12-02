@@ -1,0 +1,26 @@
+{
+  "id": "fbf56cc9c0e6b75a",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2611.29765v1",
+  "title": "Sánchez, Feijóo, or Abascal? Speaker Attribution and Ideological Congruence in LLM Personas Reading Posts on X of the Leaders of the Three Main Parties of the 29N General Election in Spain",
+  "titleZh": "桑切斯、费约还是阿瓦斯卡尔？西班牙 29N 大选三大党领袖 X 帖子的说话者归因与 LLM 角色意识形态一致性",
+  "summaryZh": "研究以 791 个价值取值的 LLM 角色作为合成受众，对西班牙三大党领袖在 X 发布的 1,075 条帖子开展说话者归因实验。相同文本一旦标注作者均会降低支持，且方向符合角色意识形态：左翼角色偏袒桑切斯、右翼角色偏袒费约，阿瓦斯卡尔署名惩罚最强。腐败帖在所有署名下均受罚，领袖顺序与民调一致。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "文本分析/VOC"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-11-21T16:00:00+00:00",
+  "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

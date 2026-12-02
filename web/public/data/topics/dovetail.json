@@ -3,7 +3,7 @@
   "name": "Dovetail",
   "group": "company",
   "definition": "Dovetail 的洞察库与研究分析产品更新，以及其对研究流程自动化的做法。",
-  "count": 39,
+  "count": 40,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -1116,6 +1116,32 @@
       "itemType": null,
       "publishedAt": "2026-11-16T05:04:20+00:00",
       "discoveredAt": "2026-11-16T18:00:18.388128+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "2727f7ee2bb63def",
+      "sourceId": "dovetail-blog",
+      "sourceName": "Dovetail Blog",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://dovetail.com/blog/ai-for-product-leaders-2026-report/",
+      "title": "Faster isn’t better: inside AI for Product Leaders 2026 report",
+      "titleZh": "解读 AI for Product Leaders 2026 报告：更快不等于更好",
+      "summaryZh": "解读《AI for Product Leaders 2026》报告：AI 虽为产品团队节省时间，却未必帮助他们判断该构建什么。报告可在 博客下载",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业报告",
+        "Dovetail"
+      ],
+      "entities": [
+        "dovetail"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T12:00:00+00:00",
+      "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

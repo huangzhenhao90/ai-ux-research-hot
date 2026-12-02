@@ -1,5 +1,5 @@
 {
-  "count": 545,
+  "count": 551,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -16,6 +16,24 @@
       "sourceName": "MeasuringU（Jeff Sauro）",
       "url": "https://measuringu.com/pew-research-finds-the-same-problem-we-did-with-digital-twins/?utm_source=rss&utm_medium=rss&utm_campaign=pew-research-finds-the-same-problem-we-did-with-digital-twins",
       "publishedAt": "2026-11-11T13:44:15+00:00"
+    },
+    {
+      "id": "f6814bcb7610bc7b",
+      "title": "YouGov’s Digital Twins vs. Ours: Different Metrics, Same Problem",
+      "titleZh": "MeasuringU 对比 YouGov 数字孪生：不同指标暴露同样问题",
+      "summaryZh": "MeasuringU 对 YouGov 数字孪生白皮书的 90% 一分以内准确率提出质疑，认为该指标会因评分分布集中而高估合成受访者。YouGov 用 OriginalVoices 为 1,008 名经过身份验证的高活跃样本库成员构建数字孪生，报告带评分数据的孪生在 122 个留出实体上 90% 落在一分以内，完全一致为 58%。MeasuringU 指出，五点量表随机作答已有 52% 落在一分以内，恒定猜测可达到 91%，并用 YouGov 的评分规则复核自有数据。",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "问卷/定量",
+        "市场研究",
+        "可用性测试"
+      ],
+      "entities": [],
+      "category": "opinion",
+      "sourceName": "MeasuringU（Jeff Sauro）",
+      "url": "https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/?utm_source=rss&utm_medium=rss&utm_campaign=yougov-digital-twins-same-metrics-same-problem",
+      "publishedAt": "2026-12-01T22:15:28+00:00"
     },
     {
       "id": "efc712223f56320e",
@@ -885,6 +903,23 @@
       "sourceName": "arXiv",
       "url": "https://arxiv.org/abs/2610.29645v1",
       "publishedAt": "2026-10-20T16:00:00+00:00"
+    },
+    {
+      "id": "52b275a99e1163db",
+      "title": "一致性并非忠实性：将VLM角色作为合成视觉受众进行审计",
+      "titleZh": "一致性并非忠实性：将 VLM 角色作为合成视觉受众进行审计",
+      "summaryZh": "论文用真实评审者面板审计经人格化的 VLM 合成视觉受众，检验其与人评的一致是否等于忠实。Qwen2-VL 经统一校准后对照片和绘画评分，研究发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向。评论属性仍可从评论中解码，但这一做法未改善图像编辑效果。",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "多模态",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.38245v1",
+      "publishedAt": "2026-11-26T16:00:00+00:00"
     },
     {
       "id": "48c9e720164ce250",
@@ -3223,6 +3258,22 @@
       "publishedAt": "2026-10-21T00:00:00+00:00"
     },
     {
+      "id": "fbf56cc9c0e6b75a",
+      "title": "Sánchez, Feijóo, or Abascal? Speaker Attribution and Ideological Congruence in LLM Personas Reading Posts on X of the Leaders of the Three Main Parties of the 29N General Election in Spain",
+      "titleZh": "桑切斯、费约还是阿瓦斯卡尔？西班牙 29N 大选三大党领袖 X 帖子的说话者归因与 LLM 角色意识形态一致性",
+      "summaryZh": "研究以 791 个价值取值的 LLM 角色作为合成受众，对西班牙三大党领袖在 X 发布的 1,075 条帖子开展说话者归因实验。相同文本一旦标注作者均会降低支持，且方向符合角色意识形态：左翼角色偏袒桑切斯、右翼角色偏袒费约，阿瓦斯卡尔署名惩罚最强。腐败帖在所有署名下均受罚，领袖顺序与民调一致。",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "文本分析/VOC"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.29765v1",
+      "publishedAt": "2026-11-21T16:00:00+00:00"
+    },
+    {
       "id": "957f9b37af1d1818",
       "title": "AI Moderated Interviews for Retail Brands at Scale",
       "titleZh": "Listen Labs：零售品牌如何规模化开展 AI 主持访谈",
@@ -4652,6 +4703,24 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/ultimate-guide-comparing-qualitative-coding-software/",
       "publishedAt": "2025-12-16T00:00:00+00:00"
+    },
+    {
+      "id": "5721575169a3fe84",
+      "title": "November 2026: Global consumer confidence remains muted",
+      "titleZh": "Ipsos 2026年11月全球消费者信心指数：消费者信心依然低迷",
+      "summaryZh": "Ipsos 2026年11月全球消费者信心指数显示，全球消费者信心依然低迷，拉丁美洲和亚太地区消费者情绪下降。",
+      "tags": [
+        "行业报告",
+        "市场研究",
+        "Ipsos"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": "industry",
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/ipsos-consumer-confidence-november-2026",
+      "publishedAt": "2026-12-01T15:11:40+00:00"
     },
     {
       "id": "d55bf58905e6861c",
@@ -8270,6 +8339,23 @@
       "publishedAt": "2026-04-28T00:00:00+00:00"
     },
     {
+      "id": "9eed75ba6c355abc",
+      "title": "5 Cannes Lions Trends That Deserve Your 2027 Budget: Session Recap",
+      "titleZh": "quantilope 复盘 Cannes Lions 五大趋势：哪些值得纳入 2027 预算",
+      "summaryZh": "quantilope 在 Greenbook 网络研讨会上复盘 6 月 Cannes Lions 上反复出现的五大趋势，并给出 2027 预算取舍建议。据其元分析，Mental Availability 可解释约 70% 的销售方差，Planted 借此跑出 7 倍于品类的增长。未提示情况下仅 0.4% 的消费者把品牌使命列为购买理由，AI 智能体则须用真实消费者洞察来“教”。",
+      "tags": [
+        "观点/讨论",
+        "市场研究"
+      ],
+      "entities": [
+        "quantilope"
+      ],
+      "category": "opinion",
+      "sourceName": "quantilope",
+      "url": "https://www.quantilope.com/resources/five-cannes-lions-trends-that-deserve-your-budget-session-recap",
+      "publishedAt": "2026-12-01T18:56:10+00:00"
+    },
+    {
       "id": "9b50fb7526339239",
       "title": "Best AI Tools for Accelerating UX Research in 2026",
       "titleZh": "2026 年加速 UX 研究的最佳 AI 工具：Listen Labs 与 Dovetail 等对比",
@@ -9338,6 +9424,23 @@
       "sourceName": "Ipsos",
       "url": "https://www.ipsos.com/en/context-advantage-winning-moments-matter",
       "publishedAt": "2026-11-10T08:50:30+00:00"
+    },
+    {
+      "id": "2727f7ee2bb63def",
+      "title": "Faster isn’t better: inside AI for Product Leaders 2026 report",
+      "titleZh": "解读 AI for Product Leaders 2026 报告：更快不等于更好",
+      "summaryZh": "解读《AI for Product Leaders 2026》报告：AI 虽为产品团队节省时间，却未必帮助他们判断该构建什么。报告可在 博客下载",
+      "tags": [
+        "行业报告",
+        "Dovetail"
+      ],
+      "entities": [
+        "dovetail"
+      ],
+      "category": "industry",
+      "sourceName": "Dovetail Blog",
+      "url": "https://dovetail.com/blog/ai-for-product-leaders-2026-report/",
+      "publishedAt": "2026-12-02T12:00:00+00:00"
     },
     {
       "id": "04f8166826df4227",

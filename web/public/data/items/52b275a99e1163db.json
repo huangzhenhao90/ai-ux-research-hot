@@ -1,0 +1,27 @@
+{
+  "id": "52b275a99e1163db",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2611.38245v1",
+  "title": "一致性并非忠实性：将VLM角色作为合成视觉受众进行审计",
+  "titleZh": "一致性并非忠实性：将 VLM 角色作为合成视觉受众进行审计",
+  "summaryZh": "论文用真实评审者面板审计经人格化的 VLM 合成视觉受众，检验其与人评的一致是否等于忠实。Qwen2-VL 经统一校准后对照片和绘画评分，研究发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向。评论属性仍可从评论中解码，但这一做法未改善图像编辑效果。",
+  "reason": "论文用真实评审者面板审计 VLM 合成视觉受众，指出评分一致性可能来自校准与群体偏差，为判断合成用户能否替代人评提供参照。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "多模态",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-11-26T16:00:00+00:00",
+  "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "same",
+  "related": []
+}

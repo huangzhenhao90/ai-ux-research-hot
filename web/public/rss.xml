@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:45:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:38:05 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>MeasuringU 对比 YouGov 数字孪生：不同指标暴露同样问题</title>
+      <link>https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=yougov-digital-twins-same-metrics-same-problem</link>
+      <guid isPermaLink="true">https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=yougov-digital-twins-same-metrics-same-problem</guid>
+      <pubDate>Tue, 01 Dec 2026 22:15:28 GMT</pubDate>
+      <description>MeasuringU 对 YouGov 数字孪生白皮书的 90% 一分以内准确率提出质疑，认为该指标会因评分分布集中而高估合成受访者。YouGov 用 OriginalVoices 为 1,008 名经过身份验证的高活跃样本库成员构建数字孪生，报告带评分数据的孪生在 122 个留出实体上 90% 落在一分以内，完全一致为 58%。MeasuringU 指出，五点量表随机作答已有 52% 落在一分以内，恒定猜测可达到 91%，并用 YouGov 的评分规则复核自有数据。</description>
+      <category>MeasuringU（Jeff Sauro）</category>
+      <category>opinion</category>
+    </item>
     <item>
       <title>Listen Labs 面向独立创始人的 AI 客户研究分步指南</title>
       <link>https://listenlabs.com/articles/ai-customer-research-without-team/</link>
@@ -25,6 +34,15 @@
       <description>Listen Labs 增长负责人 Anish Rao 撰文给出一套用客户研究快速验证创业想法的三步流程：先按“错了会怎样”排序假设，再用品类规模与竞品扫描排除弱想法，最后招募网络之外的陌生人做只问过去行为的访谈。文中附可复制的访谈脚本，并引用 Hennink 与 Kaiser 的研究指出编码饱和常见于 9–17 场访谈、意义饱和需 16–24 场。Listen Labs 称其平台可将传统 6–8 周验证周期压缩到 24 小时内。</description>
       <category>Listen Labs</category>
       <category>methods</category>
+    </item>
+    <item>
+      <title>一致性并非忠实性：将 VLM 角色作为合成视觉受众进行审计</title>
+      <link>https://arxiv.org/abs/2611.38245v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.38245v1</guid>
+      <pubDate>Thu, 26 Nov 2026 16:00:00 GMT</pubDate>
+      <description>论文用真实评审者面板审计经人格化的 VLM 合成视觉受众，检验其与人评的一致是否等于忠实。Qwen2-VL 经统一校准后对照片和绘画评分，研究发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向。评论属性仍可从评论中解码，但这一做法未改善图像编辑效果。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
+      <category>research</category>
     </item>
     <item>
       <title>超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者</title>
@@ -439,24 +457,6 @@
       <description>研究提出从既往人类实验数据中提取行为特征，为语言模型生成行为档案并筛选可预测特征，再用新参与者和新设计验证其对分布外人类行为的模拟。公共品、议价和金钱请求实验显示，单一有效特征优于无档案或使用通用人格，特征过多没有额外收益，跨博弈迁移有时反而降低准确性。</description>
       <category>ur-ai-papers（用户与交互 AI 论文库）</category>
       <category>research</category>
-    </item>
-    <item>
-      <title>面向不同研究目标的开放式问卷问题示例</title>
-      <link>https://www.strella.io/blog/open-ended-questions-for-surveys-examples</link>
-      <guid isPermaLink="true">https://www.strella.io/blog/open-ended-questions-for-surveys-examples</guid>
-      <pubDate>Fri, 30 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Strella 博客发布一篇开放式问卷问题示例文章，按不同研究目标整理提问示例。文章以示例形式呈现，供设计开放式问题时对照参考。</description>
-      <category>Strella Blog</category>
-      <category>methods</category>
-    </item>
-    <item>
-      <title>Listen Labs 如何为概念测试招募难触达受众</title>
-      <link>https://listenlabs.com/articles/recruit-hard-to-reach-audiences/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/recruit-hard-to-reach-audiences/</guid>
-      <pubDate>Fri, 30 Oct 2026 05:11:50 GMT</pubDate>
-      <description>Listen Labs 增长负责人 Anish Rao 撰文，介绍概念测试中难触达受众的招募方法；该方法按低发生率、被把关、不信任、时间稀缺、缺席样本库五类成因分别匹配招募渠道。文中建议用行为甄别题、开放式验证题和虚构品牌排雷题筛掉职业答题者，并对时间稀缺人群按机会成本设分层激励、超额招募 20–30%。文章还称其 50M+ 验证样本网络与 Quality Guard 可在 24 小时内完成研究，并给出 45 分钟高管访谈 $150–$400、专家网络 24–72 小时安排等参照。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,52 @@
+{
+  "id": "a4b6f6b0ee45a1aa",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2611.38608v1",
+  "title": "面向真实干预的合成参与者：微调LLM增强行为随机对照试验的局限",
+  "titleZh": "研究：微调 LLM 模拟疫苗接种 RCT 参与者难复现留出样本处理效应",
+  "summaryZh": "一项研究用 GPT-4o 及四种开源模型模拟加纳、瑞典疫苗接种实验参与者，检验 LLM 能否预判并提升 RCT 效果。模型经试点微调后可恢复总体接种率，却复现试点而非留出样本的处理效应；仅瑞典问卷态度数据能改善个体预测，精度最高提升 15%。",
+  "reason": "研究用真实疫苗接种 RCT 检验五个模型模拟参与者的边界，并给出微调后仍难以迁移处理效应的具体证据。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "问卷/定量",
+    "行为数据"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-11-27T16:00:00+00:00",
+  "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
+  "status": "duplicate",
+  "dupOf": "93548b478442cbb2",
+  "relation": "same",
+  "related": [
+    {
+      "id": "17023437d308f61e",
+      "title": "Can Your AI Twin Meet People for You? It Can Hold a Conversation. But What Does It Need to Judge Like You?",
+      "titleZh": "研究用 710 人对话训练 LLM 数字分身，在 5,680 次模拟会面中测试偏好判断",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.28692v1",
+      "publishedAt": "2026-11-20T16:00:00+00:00"
+    },
+    {
+      "id": "93548b478442cbb2",
+      "title": "AI Persona Dialogue Pipeline; From Survey Report to Conversational Personas, Evaluated by LLMs and Experts",
+      "titleZh": "论文提出从调查报告生成 AI 角色对话的端到端流水线",
+      "sourceName": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2611.33736",
+      "publishedAt": "2026-11-26T05:00:00+00:00"
+    },
+    {
+      "id": "1456693a87f2636b",
+      "title": "PersonaFactory：基于合成人格库的风格化用户提示增强",
+      "titleZh": "PersonaFactory 基于 74 万余个结构化画像增强合成用户提示",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34785v1",
+      "publishedAt": "2026-11-24T16:00:00+00:00"
+    }
+  ]
+}

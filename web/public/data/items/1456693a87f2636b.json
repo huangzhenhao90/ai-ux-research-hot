@@ -23,6 +23,22 @@
   "relation": "same",
   "related": [
     {
+      "id": "a4b6f6b0ee45a1aa",
+      "title": "面向真实干预的合成参与者：微调LLM增强行为随机对照试验的局限",
+      "titleZh": "研究：微调 LLM 模拟疫苗接种 RCT 参与者难复现留出样本处理效应",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.38608v1",
+      "publishedAt": "2026-11-27T16:00:00+00:00"
+    },
+    {
+      "id": "17023437d308f61e",
+      "title": "Can Your AI Twin Meet People for You? It Can Hold a Conversation. But What Does It Need to Judge Like You?",
+      "titleZh": "研究用 710 人对话训练 LLM 数字分身，在 5,680 次模拟会面中测试偏好判断",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2611.28692v1",
+      "publishedAt": "2026-11-20T16:00:00+00:00"
+    },
+    {
       "id": "93548b478442cbb2",
       "title": "AI Persona Dialogue Pipeline; From Survey Report to Conversational Personas, Evaluated by LLMs and Experts",
       "titleZh": "论文提出从调查报告生成 AI 角色对话的端到端流水线",

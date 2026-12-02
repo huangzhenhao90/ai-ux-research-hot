@@ -3,7 +3,7 @@
   "name": "合成用户",
   "group": "field",
   "definition": "合成受访者、虚拟用户与数字孪生在研究中的用法与效度争论。",
-  "count": 107,
+  "count": 110,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -26,6 +26,33 @@
       "itemType": "opinion_analysis",
       "publishedAt": "2026-11-11T13:44:15+00:00",
       "discoveredAt": "2026-11-11T15:54:36.387675+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "followup"
+    },
+    {
+      "id": "f6814bcb7610bc7b",
+      "sourceId": "measuringu",
+      "sourceName": "MeasuringU（Jeff Sauro）",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/?utm_source=rss&utm_medium=rss&utm_campaign=yougov-digital-twins-same-metrics-same-problem",
+      "title": "YouGov’s Digital Twins vs. Ours: Different Metrics, Same Problem",
+      "titleZh": "MeasuringU 对比 YouGov 数字孪生：不同指标暴露同样问题",
+      "summaryZh": "MeasuringU 对 YouGov 数字孪生白皮书的 90% 一分以内准确率提出质疑，认为该指标会因评分分布集中而高估合成受访者。YouGov 用 OriginalVoices 为 1,008 名经过身份验证的高活跃样本库成员构建数字孪生，报告带评分数据的孪生在 122 个留出实体上 90% 落在一分以内，完全一致为 58%。MeasuringU 指出，五点量表随机作答已有 52% 落在一分以内，恒定猜测可达到 91%，并用 YouGov 的评分规则复核自有数据。",
+      "reason": "文章逐项核对 YouGov 数字孪生的评分口径，并用自有数据说明一分以内这一指标为何容易高估准确度。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "问卷/定量",
+        "市场研究",
+        "可用性测试"
+      ],
+      "entities": [],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-01T22:15:28+00:00",
+      "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "followup"
@@ -626,6 +653,32 @@
       "itemType": "research_paper",
       "publishedAt": "2026-10-20T16:00:00+00:00",
       "discoveredAt": "2026-10-23T00:49:43.921066+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "same"
+    },
+    {
+      "id": "52b275a99e1163db",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2611.38245v1",
+      "title": "一致性并非忠实性：将VLM角色作为合成视觉受众进行审计",
+      "titleZh": "一致性并非忠实性：将 VLM 角色作为合成视觉受众进行审计",
+      "summaryZh": "论文用真实评审者面板审计经人格化的 VLM 合成视觉受众，检验其与人评的一致是否等于忠实。Qwen2-VL 经统一校准后对照片和绘画评分，研究发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向。评论属性仍可从评论中解码，但这一做法未改善图像编辑效果。",
+      "reason": "论文用真实评审者面板审计 VLM 合成视觉受众，指出评分一致性可能来自校准与群体偏差，为判断合成用户能否替代人评提供参照。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "多模态",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-11-26T16:00:00+00:00",
+      "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "same"
@@ -1703,6 +1756,31 @@
       "itemType": null,
       "publishedAt": "2026-11-05T05:09:09+00:00",
       "discoveredAt": "2026-11-05T11:56:25.802047+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "fbf56cc9c0e6b75a",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2611.29765v1",
+      "title": "Sánchez, Feijóo, or Abascal? Speaker Attribution and Ideological Congruence in LLM Personas Reading Posts on X of the Leaders of the Three Main Parties of the 29N General Election in Spain",
+      "titleZh": "桑切斯、费约还是阿瓦斯卡尔？西班牙 29N 大选三大党领袖 X 帖子的说话者归因与 LLM 角色意识形态一致性",
+      "summaryZh": "研究以 791 个价值取值的 LLM 角色作为合成受众，对西班牙三大党领袖在 X 发布的 1,075 条帖子开展说话者归因实验。相同文本一旦标注作者均会降低支持，且方向符合角色意识形态：左翼角色偏袒桑切斯、右翼角色偏袒费约，阿瓦斯卡尔署名惩罚最强。腐败帖在所有署名下均受罚，领袖顺序与民调一致。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "文本分析/VOC"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-11-21T16:00:00+00:00",
+      "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

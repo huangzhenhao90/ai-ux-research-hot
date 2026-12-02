@@ -15,8 +15,10 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 
 ## 最新精选
 
+- [MeasuringU 对比 YouGov 数字孪生：不同指标暴露同样问题](https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/?utm_source=rss&utm_medium=rss&utm_campaign=yougov-digital-twins-same-metrics-same-problem)：MeasuringU 对 YouGov 数字孪生白皮书的 90% 一分以内准确率提出质疑，认为该指标会因评分分布集中而高估合成受访者。YouGov 用 OriginalVoices 为 1,008 名经过身份验证的高活跃样本库成员构建数字…（MeasuringU（Jeff Sauro），2026-12-01）
 - [Listen Labs 面向独立创始人的 AI 客户研究分步指南](https://listenlabs.com/articles/ai-customer-research-without-team/)：Listen Labs 增长负责人 Anish Rao 发布分步指南，说明没有研究团队时如何把工单、通话记录、评论等真实客户信号交给 AI 处理。流程包括先收集原始材料再写提示词、用三段提示词做主题抽取与客户语言库、对所有竞品套用同一份清…（Listen Labs，2026-12-01）
 - [Listen Labs 如何用客户研究快速验证创业想法](https://listenlabs.com/articles/validate-startup-idea-market-research/)：Listen Labs 增长负责人 Anish Rao 撰文给出一套用客户研究快速验证创业想法的三步流程：先按“错了会怎样”排序假设，再用品类规模与竞品扫描排除弱想法，最后招募网络之外的陌生人做只问过去行为的访谈。文中附可复制的访谈脚本，…（Listen Labs，2026-11-28）
+- [一致性并非忠实性：将 VLM 角色作为合成视觉受众进行审计](https://arxiv.org/abs/2611.38245v1)：论文用真实评审者面板审计经人格化的 VLM 合成视觉受众，检验其与人评的一致是否等于忠实。Qwen2-VL 经统一校准后对照片和绘画评分，研究发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向。评论属…（ur-ai-papers（用户与交互 AI 论文库），2026-11-27）
 - [超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者](https://arxiv.org/abs/2611.35882v1)：一项研究冻结指令模型，改用软前缀和低秩适配器注入大五人格，并从选项概率生成李克特回答，以检验合成受访者的心理测量效度。作者称合成群体的人格因子结构与人类高度一致，还能恢复未见过量表上的既有相关模式。（ur-ai-papers（用户与交互 AI 论文库），2026-11-26）
 - [Jakob Nielsen 复核 2025 年 AI 用研预测并给出 2026 至 2030 年时间表](https://jakobnielsenphd.substack.com/p/ai-ux-progress-rate)：Jakob Nielsen 用 13 个月的新证据复核自己 2025 年提出的五项 AI 用研预测，判定 4 项正确，但设计综合比分析更早达标，推翻了他原先按任务类型排序的理论。他改用结果可被验证的难易重新排序，并给出覆盖 2026 至…（Jakob Nielsen on UX，2026-11-25）
 - [AI人格对话流程研究将韩国全国调查转为30个LLM扮演的独居老人角色并由专家评估](https://arxiv.org/abs/2611.33736v1)：一项AI人格对话流程研究把韩国全国调查报告转成30个由LLM扮演的独居老人角色，并由模拟模型、LLM评审及领域专家评估。角色背景与对话总体真实，但角色常出现能力越界，LLM与专家评分的一致性也无法确认，研究据此指出生成式角色仿真与自动评估…（ur-ai-papers（用户与交互 AI 论文库），2026-11-25）
@@ -43,7 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [研究提出角色模拟框架，用 AI 模拟用户在上线前推演设计假设](https://arxiv.org/abs/2611.14700v1)：一项研究提出用户画像模拟框架与执行基础设施，可将真实行业问题转化为受控的假设情境实验。该框架按目标人群、刺激和指标批量运行问卷、网页、聊天机器人及操作系统应用测试，并汇总可审计结果。12个跨领域案例显示，模拟人群能快速形成可检验的设计假设…（ur-ai-papers（用户与交互 AI 论文库），2026-11-10）
 - [Listen Labs 梳理三类数字孪生平台并给出六步盲测验证法](https://listenlabs.com/articles/best-digital-twin-platforms-qualitative/)：Listen Labs 增长负责人 Anish Rao 撰文把定性研究数字孪生平台分为人本数字孪生、合成人设与 AI 主持真人访谈三类，并提出六步盲测验证法。文中引用 Science Advances 的 19 项预注册研究、1,784…（Listen Labs，2026-11-08）
 - [《平均患者》研究用8组真人样本检验17个模型模拟精神科患者的逼真度](https://arxiv.org/abs/2611.11679v1)：一项研究以「信息预算」和「平均患者」假设检验17个模型模拟精神科患者的逼真度，对照8组真人样本发现模型变异低1.5—11倍。模型常将多数症状评为中等，也较少回答「无症状」，提示词、人格、模型规模与推理只能减弱这一模式。由此，AI治疗师对无…（ur-ai-papers（用户与交互 AI 论文库），2026-11-08）
-- [Listen Labs 盘点 AI 问卷工具并给出采购验证清单](https://listenlabs.com/articles/best-ai-survey-tools-synthetic-respondents/)：Listen Labs 增长负责人 Anish Rao 撰写 AI 问卷工具选购对比指南，把 Listen Labs 列为首选，并引用 Pew Research 2026 年 9 月 30 日的独立基准作为依据。Pew 让一个 AI 模型…（Listen Labs，2026-11-07）
-- [研究评估LLM人格模拟中的分级认知多样性](https://arxiv.org/abs/2611.10508v1)：一项研究检验LLM人格模拟能否复现人类认知差异，并以473名成年人作为对照。团队用认知反思、认知需求与大五人格设定代理，让模型完成同一套测验；模型能再现自陈人格分布，却难以反映推理任务和行为差异。Claude Sonnet 4.6无论人格…（ur-ai-papers（用户与交互 AI 论文库），2026-11-07）
 
-（更多 85 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 87 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

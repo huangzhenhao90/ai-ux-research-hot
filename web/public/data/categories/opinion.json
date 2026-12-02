@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 125,
+  "count": 127,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -26,6 +26,33 @@
       "itemType": "opinion_analysis",
       "publishedAt": "2026-11-11T13:44:15+00:00",
       "discoveredAt": "2026-11-11T15:54:36.387675+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "followup"
+    },
+    {
+      "id": "f6814bcb7610bc7b",
+      "sourceId": "measuringu",
+      "sourceName": "MeasuringU（Jeff Sauro）",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/?utm_source=rss&utm_medium=rss&utm_campaign=yougov-digital-twins-same-metrics-same-problem",
+      "title": "YouGov’s Digital Twins vs. Ours: Different Metrics, Same Problem",
+      "titleZh": "MeasuringU 对比 YouGov 数字孪生：不同指标暴露同样问题",
+      "summaryZh": "MeasuringU 对 YouGov 数字孪生白皮书的 90% 一分以内准确率提出质疑，认为该指标会因评分分布集中而高估合成受访者。YouGov 用 OriginalVoices 为 1,008 名经过身份验证的高活跃样本库成员构建数字孪生，报告带评分数据的孪生在 122 个留出实体上 90% 落在一分以内，完全一致为 58%。MeasuringU 指出，五点量表随机作答已有 52% 落在一分以内，恒定猜测可达到 91%，并用 YouGov 的评分规则复核自有数据。",
+      "reason": "文章逐项核对 YouGov 数字孪生的评分口径，并用自有数据说明一分以内这一指标为何容易高估准确度。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "问卷/定量",
+        "市场研究",
+        "可用性测试"
+      ],
+      "entities": [],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-01T22:15:28+00:00",
+      "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "followup"
@@ -2676,6 +2703,32 @@
       "itemType": null,
       "publishedAt": "2026-04-28T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "9eed75ba6c355abc",
+      "sourceId": "quantilope",
+      "sourceName": "quantilope",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.quantilope.com/resources/five-cannes-lions-trends-that-deserve-your-budget-session-recap",
+      "title": "5 Cannes Lions Trends That Deserve Your 2027 Budget: Session Recap",
+      "titleZh": "quantilope 复盘 Cannes Lions 五大趋势：哪些值得纳入 2027 预算",
+      "summaryZh": "quantilope 在 Greenbook 网络研讨会上复盘 6 月 Cannes Lions 上反复出现的五大趋势，并给出 2027 预算取舍建议。据其元分析，Mental Availability 可解释约 70% 的销售方差，Planted 借此跑出 7 倍于品类的增长。未提示情况下仅 0.4% 的消费者把品牌使命列为购买理由，AI 智能体则须用真实消费者洞察来“教”。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究"
+      ],
+      "entities": [
+        "quantilope"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-01T18:56:10+00:00",
+      "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
