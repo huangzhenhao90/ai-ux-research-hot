@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T21:45:21+08:00",
+ "updatedAt": "2026-12-04T02:05:34+08:00",
  "window": {
   "admitDays": 30,
   "keepDays": 90
@@ -10,7 +10,7 @@
    "name": "腾讯",
    "careers": "https://careers.tencent.com/",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 1
   },
   {
@@ -18,7 +18,7 @@
    "name": "字节跳动",
    "careers": "https://jobs.bytedance.com/experienced/position",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 3
   },
   {
@@ -26,15 +26,15 @@
    "name": "阿里巴巴",
    "careers": "https://talent.alibaba.com/off-campus/position-list",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
-   "jobCount": 6
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
+   "jobCount": 5
   },
   {
    "key": "baidu",
    "name": "百度",
    "careers": "https://talent.baidu.com/jobs/social-list",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 0
   },
   {
@@ -42,7 +42,7 @@
    "name": "美团",
    "careers": "https://zhaopin.meituan.com/web/social",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 1
   },
   {
@@ -50,14 +50,14 @@
    "name": "网易",
    "careers": "https://hr.163.com/job-list.html",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 19
   },
   {
    "key": "xiaomi",
    "name": "小米",
    "careers": "https://xiaomi.jobs.f.mioffice.cn/index/",
-   "ok": true,
+   "ok": false,
    "lastOkAt": "2026-12-02T21:45:21+08:00",
    "jobCount": 1
   },
@@ -66,7 +66,7 @@
    "name": "蔚来",
    "careers": "https://nio.jobs.feishu.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 0
   },
   {
@@ -74,7 +74,7 @@
    "name": "理想汽车",
    "careers": "https://li.jobs.feishu.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "name": "小鹏汽车",
    "careers": "https://xiaopeng.jobs.feishu.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 0
   },
   {
@@ -90,7 +90,7 @@
    "name": "得物",
    "careers": "https://poizon.jobs.feishu.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-02T21:45:21+08:00",
+   "lastOkAt": "2026-12-04T02:05:34+08:00",
    "jobCount": 0
   }
  ],
@@ -261,33 +261,11 @@
     "official"
    ],
    "dateKind": "update",
-   "postedAt": "2026-12-02",
+   "postedAt": "2026-12-03",
    "since": "2026-10-28",
    "firstSeen": "2026-10-28",
    "duty": "1）参与骑手生态体验维度的定义与拆解，能将感知转化为可度量的框架输入，产出不止于描述性结论，需落到触发条件、比较基准、颗粒度等结构化信息。\n\n2）开展骑手体验专项研究，通过深度访谈、实地观察、进线对话语义分析等方式获取骑手真实感知，校准体系中的分类框架与判断结构。\n\n3）参与定量侧的指标设计工作，包括体验水位度量、子层基线制定与波动归因，将定性发现落到可测量的指标中。\n\n4）将AI工具融入用研各环节，提升产出质量与效率，如基于大模型的进线对话批量归类与洞察提炼、调研编码自动化、报告生成等。",
    "requirement": "1）3年以上用户研究相关经验，互联网或咨询背景。\n\n2）对一线体力劳动者有真实的理解意愿，能进入骑手的语境和场景获取有效信息。\n\n3）具备AI辅助用研工作的实践经验，能识别用研链路中AI可切入的环节并落地。\n\n4）结果导向，能将用户洞察转化为可落地的策略建议并推动业务方采纳。"
-  },
-  {
-   "id": "alibaba-100020840001",
-   "company": "阿里巴巴",
-   "title": "千问事业部-高级用户体验研究专员-北京/杭州",
-   "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100020840001",
-   "cities": [
-    "北京",
-    "杭州"
-   ],
-   "department": null,
-   "experience": "3 年以上",
-   "salary": null,
-   "origins": [
-    "official"
-   ],
-   "dateKind": "publish",
-   "postedAt": "2026-10-28",
-   "since": "2026-10-28",
-   "firstSeen": "2026-10-28",
-   "duty": "1、支持 AI C端创新产品深度研究与策略输出；\n2、可结合业务\\产品发展与问题、AI行业趋势，独立主导并完成用户研究项目的需求分析、方案设计及高质量的执行与研究输出，为产品迭代与体验升级提供洞察策略，并与产品、设计、运营、算法、市场等团队紧密合作，将研究结论推进落地到产品优化、模型升级或市场策略，推动业务指标增长；\n3、可基于深入的用户理解、产品目标、生成式AI应用体验发展和技术趋势，主导AI 原生产品全维度评估体系的规划、搭建与落地，由此来推动产品迭代；\n4、前瞻性地明晰AI创新业务的市场环境及竞品动态、深入理解业务规划，自主探索创新研究课题并结合深入研究为业务增长提供策略支持；\n5、积极探索并落地AI工具在市场与用户研究全流程中的应用。包括但不限于AI语义分析、AI辅助问卷/访谈设计、搭建AI数字用户（AI Persona）进行预研等。",
-   "requirement": "1、本科及以上学历，3年及以上用户研究相关经验，心理学、社会学、统计学、人机交互、计算机等相关专业；\n2、具备互联网头部大厂、知名咨询公司/市场调研公司或AI产品的市场研究/用研/战略分析经验。有Al / Agent产品用户研究经验者优先；\n3、具备独立主导用户研究项目的完整经验，优秀的定性研究（深度访谈/焦点座谈会等）、定量研究（问卷调研/SPSS/SQL等）、行业竞对研究能力与经验；综合能力强或单项能力出众优先考虑；\n4、具备对现象观察的好奇心和关键信息的敏锐捕捉，思考问题全面严谨/结构化有条理，懂得识别重点和把握取舍关系；\n5、深度使用各类主流 AI 产品与工具，具备基础 AI 技术认知，紧跟行业前沿趋势，乐于体验探索前沿新科技与新产品；\n6、英语听书读写能力强，能独立完成英文用户访谈与海外AI社群调研者优先。"
   },
   {
    "id": "alibaba-100001495006",

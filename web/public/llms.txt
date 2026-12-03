@@ -15,6 +15,7 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 
 ## 最新精选
 
+- [作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属](https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4)：作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使…（UX Collective，2026-12-03）
 - [MeasuringU 对比 YouGov 数字孪生：不同指标暴露同样问题](https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/?utm_source=rss&utm_medium=rss&utm_campaign=yougov-digital-twins-same-metrics-same-problem)：MeasuringU 对 YouGov 数字孪生白皮书的 90% 一分以内准确率提出质疑，认为该指标会因评分分布集中而高估合成受访者。YouGov 用 OriginalVoices 为 1,008 名经过身份验证的高活跃样本库成员构建数字…（MeasuringU（Jeff Sauro），2026-12-01）
 - [Listen Labs 面向独立创始人的 AI 客户研究分步指南](https://listenlabs.com/articles/ai-customer-research-without-team/)：Listen Labs 增长负责人 Anish Rao 发布分步指南，说明没有研究团队时如何把工单、通话记录、评论等真实客户信号交给 AI 处理。流程包括先收集原始材料再写提示词、用三段提示词做主题抽取与客户语言库、对所有竞品套用同一份清…（Listen Labs，2026-12-01）
 - [Listen Labs 如何用客户研究快速验证创业想法](https://listenlabs.com/articles/validate-startup-idea-market-research/)：Listen Labs 增长负责人 Anish Rao 撰文给出一套用客户研究快速验证创业想法的三步流程：先按“错了会怎样”排序假设，再用品类规模与竞品扫描排除弱想法，最后招募网络之外的陌生人做只问过去行为的访谈。文中附可复制的访谈脚本，…（Listen Labs，2026-11-28）
@@ -44,6 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [Pew 研究发现数字孪生存在与 MeasuringU 研究相同的问题](https://measuringu.com/pew-research-finds-the-same-problem-we-did-with-digital-twins/?utm_source=rss&utm_medium=rss&utm_campaign=pew-research-finds-the-same-problem-we-did-with-digital-twins)：Pew Research Center 用数字孪生完成近 300 道 ATP 调查题，平均绝对误差为 12 个百分点，结论是 AI 模型不足以替代真实人群调查。表现最好的配置为 Claude Opus 4.6 加扩展画像与专家反思，仍有约…（MeasuringU（Jeff Sauro），2026-11-11）
 - [研究提出角色模拟框架，用 AI 模拟用户在上线前推演设计假设](https://arxiv.org/abs/2611.14700v1)：一项研究提出用户画像模拟框架与执行基础设施，可将真实行业问题转化为受控的假设情境实验。该框架按目标人群、刺激和指标批量运行问卷、网页、聊天机器人及操作系统应用测试，并汇总可审计结果。12个跨领域案例显示，模拟人群能快速形成可检验的设计假设…（ur-ai-papers（用户与交互 AI 论文库），2026-11-10）
 - [Listen Labs 梳理三类数字孪生平台并给出六步盲测验证法](https://listenlabs.com/articles/best-digital-twin-platforms-qualitative/)：Listen Labs 增长负责人 Anish Rao 撰文把定性研究数字孪生平台分为人本数字孪生、合成人设与 AI 主持真人访谈三类，并提出六步盲测验证法。文中引用 Science Advances 的 19 项预注册研究、1,784…（Listen Labs，2026-11-08）
-- [《平均患者》研究用8组真人样本检验17个模型模拟精神科患者的逼真度](https://arxiv.org/abs/2611.11679v1)：一项研究以「信息预算」和「平均患者」假设检验17个模型模拟精神科患者的逼真度，对照8组真人样本发现模型变异低1.5—11倍。模型常将多数症状评为中等，也较少回答「无症状」，提示词、人格、模型规模与推理只能减弱这一模式。由此，AI治疗师对无…（ur-ai-papers（用户与交互 AI 论文库），2026-11-08）
 
-（更多 87 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 88 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

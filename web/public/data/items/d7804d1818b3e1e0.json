@@ -1,0 +1,28 @@
+{
+  "id": "d7804d1818b3e1e0",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/ai-moderated-market-research/",
+  "title": "AI-Moderated Market Research: How to Choose a Platform",
+  "titleZh": "Listen Labs 选型指南：如何选择 AI 主持市场研究平台",
+  "summaryZh": "Listen Labs 在 AI 主持市场研究平台选型指南中，把平台能力拆成研究设计、招募、访谈、分析和交付五步。其称 Listen Atlas 覆盖 50M+ 已验证受访者、45+ 国家与 120+ 语言，AI 主持访谈经智能追问得到约 3 倍长回答，并将 4–6 周周期压到 24 小时内、成本约传统三分之一。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "招募/样本",
+    "定性分析"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-03T05:10:24+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

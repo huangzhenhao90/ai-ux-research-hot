@@ -3,7 +3,7 @@
   "name": "Qualtrics",
   "group": "company",
   "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-  "count": 39,
+  "count": 42,
   "items": [
     {
       "id": "513d0bb28edb882c",
@@ -89,6 +89,34 @@
       "itemType": null,
       "publishedAt": "2026-10-23T05:01:24+00:00",
       "discoveredAt": "2026-10-23T09:09:32.171281+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "c2773b9485ddb172",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/market-research-platform-pricing/",
+      "title": "Market Research Platform Pricing: What You’ll Pay",
+      "titleZh": "市场研究平台定价：2026 年四类收费模式与总拥有成本",
+      "summaryZh": "市场研究平台在 2026 年分为免费/入门、按回复、订阅和企业定制四类收费，标价外还受发生率、样本量、方法、积分、最低席位和专业服务影响。Pollfish 完成回复 $0.95 起，加 2 个甄别问题和 2 个配额后为 $3.05；Listen Labs 称其订阅加积分模式覆盖招募、主持、分析和报告，成本约为传统研究的三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "surveymonkey"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:04+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -515,6 +543,36 @@
       "relation": null
     },
     {
+      "id": "344761d2cdd9df55",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-reviews/",
+      "title": "The Best Customer Insights Platforms for Your Team",
+      "titleZh": "团队客户洞察平台横评：Listen Labs、Qualtrics、Medallia、UserTesting 对比",
+      "summaryZh": "Listen Labs 的客户洞察平台横评按客户数据、VoC 反馈、评论分析和定性研究四类用途对比，并把自身列为定性研究类首选。文中引用 G2 数据：Qualtrics 的 3,032 条 Market Research 评价中 18 次提到学习曲线陡峭，Medallia 平均实施时间 5 个月，Unwrap 约 $24,000/年起。Listen Labs 称其 AI 主持访谈把 4-6 周研究周期压缩到 24 小时内，受访者网络 50M+、覆盖 45+ 国家。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia",
+        "usertesting"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:09:55+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "5beb6de812872b41",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -886,6 +944,37 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "79c22e69ce876063",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-brand-research-platforms/",
+      "title": "The Best Enterprise AI Brand Research Platforms in 2026",
+      "titleZh": "2026 年企业级 AI 品牌研究平台最佳选择：Listen Labs 等厂商的五类工具对比",
+      "summaryZh": "Listen Labs 的 2026 年企业级 AI 品牌研究平台指南把市场分为五类，并将 Listen Labs 列为 AI 主导一手研究首选。其 AI 主持访谈从 50M+ 验证受访者网络招募，覆盖 45+ 国家、120+ 语言，称 24 小时内出结果，传统方式需 4–6 周。Listen Labs 称已运行超 100 万次 AI 访谈。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "市场研究",
+        "Qualtrics",
+        "Ipsos"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:30+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

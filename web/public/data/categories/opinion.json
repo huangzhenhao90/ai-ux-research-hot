@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 127,
+  "count": 133,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -155,6 +155,30 @@
       "itemType": "opinion_analysis",
       "publishedAt": "2026-11-03T22:36:33+00:00",
       "discoveredAt": "2026-11-04T00:26:13.123578+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "52d07bdff0213c70",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+      "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+      "titleZh": "作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属",
+      "summaryZh": "作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使用 AI，但仅 46% 愿意信任它，66% 会不核对就依赖其输出，56% 已因 AI 生成内容犯错。",
+      "reason": "作者用两轮访谈对照人们对 AI 的信任与使用变化，把讨论从准确率转向出错后的责任归属。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "定性分析"
+      ],
+      "entities": [],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-03T11:49:19+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -949,6 +973,32 @@
       "relation": null
     },
     {
+      "id": "36a25167195d162d",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/yougov-brandindex-pricing/",
+      "title": "YouGov BrandIndex Pricing: What It Costs in 2026",
+      "titleZh": "YouGov BrandIndex 定价：2026 年费用是多少",
+      "summaryZh": "YouGov BrandIndex 不公开标价；Vendr 显示年费中位数 75,000 美元，成交价 23,400–129,517 美元。其采用定制年度订阅；付费版每日追踪 16 项品牌健康指标、覆盖 55+ 市场，BrandIndex Lite 每月仅更新 1 项 Buzz 指标。第三方估算约 50,000–200,000 美元/年。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:02:53+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "e7f4fb463e4c840a",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1590,6 +1640,36 @@
       "relation": null
     },
     {
+      "id": "344761d2cdd9df55",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-reviews/",
+      "title": "The Best Customer Insights Platforms for Your Team",
+      "titleZh": "团队客户洞察平台横评：Listen Labs、Qualtrics、Medallia、UserTesting 对比",
+      "summaryZh": "Listen Labs 的客户洞察平台横评按客户数据、VoC 反馈、评论分析和定性研究四类用途对比，并把自身列为定性研究类首选。文中引用 G2 数据：Qualtrics 的 3,032 条 Market Research 评价中 18 次提到学习曲线陡峭，Medallia 平均实施时间 5 个月，Unwrap 约 $24,000/年起。Listen Labs 称其 AI 主持访谈把 4-6 周研究周期压缩到 24 小时内，受访者网络 50M+、覆盖 45+ 国家。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia",
+        "usertesting"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:09:55+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "94432b06e21ef21a",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2015,6 +2095,39 @@
       "itemType": null,
       "publishedAt": "2026-05-19T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d13250540d4281f4",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-user-testing-tools/",
+      "title": "The Best User Testing Tools for Qualitative Insight",
+      "titleZh": "定性洞察最佳用户测试工具对比：Listen Labs、UserTesting、Maze 与 dscout",
+      "summaryZh": "Listen Labs 在定性洞察用户测试工具对比中将自身列为首选，其 AI 主持访谈回答长度达平均 3 倍，50M+ 验证样本库覆盖 45+ 国家和 120+ 语言。平台称 24 小时内出结果，已累计完成超 100 万次 AI 主持访谈，约 15% 的 Fortune 100 采用。对比还提及 UserTesting 的追问式 AI Moderation 截至 2026 年 9 月仍处早期访问。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "可用性测试",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "dscout",
+        "maze"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:15+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2536,6 +2649,67 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "e9b643ac7c141109",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-kantar-brandz-alternatives/",
+      "title": "The Best Kantar BrandZ Alternatives for Brand Tracking",
+      "titleZh": "Kantar BrandZ 品牌追踪替代方案对比：Listen Labs Pulse 等如何选",
+      "summaryZh": "Listen Labs 将 Pulse 定位为 Kantar BrandZ 的首选品牌追踪替代，称其结合定量 KPI 与开放式访谈、24 小时内交付。Kantar BrandZ 第 21 版覆盖 54 个市场、超 2.2 万个品牌和 460 万次消费者访谈，并对比 Brand Finance、Interbrand、YouGov BrandIndex 等。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:02:59+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "79c22e69ce876063",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-brand-research-platforms/",
+      "title": "The Best Enterprise AI Brand Research Platforms in 2026",
+      "titleZh": "2026 年企业级 AI 品牌研究平台最佳选择：Listen Labs 等厂商的五类工具对比",
+      "summaryZh": "Listen Labs 的 2026 年企业级 AI 品牌研究平台指南把市场分为五类，并将 Listen Labs 列为 AI 主导一手研究首选。其 AI 主持访谈从 50M+ 验证受访者网络招募，覆盖 45+ 国家、120+ 语言，称 24 小时内出结果，传统方式需 4–6 周。Listen Labs 称已运行超 100 万次 AI 访谈。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "市场研究",
+        "Qualtrics",
+        "Ipsos"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:30+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

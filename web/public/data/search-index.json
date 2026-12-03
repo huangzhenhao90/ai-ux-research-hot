@@ -1,5 +1,5 @@
 {
-  "count": 551,
+  "count": 567,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -663,6 +663,21 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/the-most-powerful-version-of-chat-in-dovetail-is-now-live/",
       "publishedAt": "2026-05-11T14:00:00+00:00"
+    },
+    {
+      "id": "52d07bdff0213c70",
+      "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+      "titleZh": "作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属",
+      "summaryZh": "作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使用 AI，但仅 46% 愿意信任它，66% 会不核对就依赖其输出，56% 已因 AI 生成内容犯错。",
+      "tags": [
+        "观点/讨论",
+        "定性分析"
+      ],
+      "entities": [],
+      "category": "opinion",
+      "sourceName": "UX Collective",
+      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-12-03T11:49:19+00:00"
     },
     {
       "id": "fab5bfc6152350b2",
@@ -2363,6 +2378,20 @@
       "publishedAt": "2026-10-20T20:46:56+00:00"
     },
     {
+      "id": "04de6ce80b992b6a",
+      "title": "The Mixed Methods Research Legitimation Framework: From Planning and Designing to Dissemination and Utilization",
+      "titleZh": "混合方法研究合法性框架（MMR-LF）：从规划与设计到传播与利用",
+      "summaryZh": "研究提出混合方法研究合法性框架（MMR-LF），覆盖从规划与设计到传播与利用的全研究阶段，以保障混合方法研究的整合与严谨性。该框架强调合法性需贯穿全部研究阶段，相关文章已在《Journal of Mixed Methods Research》提前在线发表。",
+      "tags": [
+        "方法/实践"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "Journal of Mixed Methods Research",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/15586898261512059?ai=2b4&mi=ehikzz&af=R",
+      "publishedAt": "2026-12-03T11:16:31+00:00"
+    },
+    {
       "id": "3c8e24170a0e4ee2",
       "title": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
       "titleZh": "谁把心智归因于谁？模拟用户—助手对话中的相互心智理论",
@@ -3292,6 +3321,24 @@
       "publishedAt": "2026-11-17T05:07:09+00:00"
     },
     {
+      "id": "1ac58766461d301d",
+      "title": "How upfront hardware checks deliver higher-quality insights",
+      "titleZh": "Cint 的 Readiness Checker 如何用前置硬件检查提升洞察质量",
+      "summaryZh": "Cint 在 AI 主持访谈等定性研究的甄别流程中加入 Readiness Checker，前置核验受访者同意及音视频硬件质量。该工具在问卷前自动触发，不依赖自我报告，过程中不存储音视频文件。它旨在减少中途退出与无效提交，并暴露无法产生真实媒体流的机器人和自动化脚本。",
+      "tags": [
+        "工具发布",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "cint"
+      ],
+      "category": "tools",
+      "sourceName": "Cint",
+      "url": "https://www.cint.com/blog/readiness-checker-hardware-checks/",
+      "publishedAt": "2026-12-03T17:00:00+00:00"
+    },
+    {
       "id": "5ec8d05e034e744f",
       "title": "How to Scale Qualitative Research with AI",
       "titleZh": "Listen Labs 如何用 AI 规模化开展定性研究",
@@ -3961,6 +4008,25 @@
       "sourceName": "Journal of Mixed Methods Research",
       "url": "https://journals.sagepub.com/doi/abs/10.1177/15586898251398262?ai=2b4&mi=ehikzz&af=R",
       "publishedAt": "2025-11-26T05:49:55+00:00"
+    },
+    {
+      "id": "c2773b9485ddb172",
+      "title": "Market Research Platform Pricing: What You’ll Pay",
+      "titleZh": "市场研究平台定价：2026 年四类收费模式与总拥有成本",
+      "summaryZh": "市场研究平台在 2026 年分为免费/入门、按回复、订阅和企业定制四类收费，标价外还受发生率、样本量、方法、积分、最低席位和专业服务影响。Pollfish 完成回复 $0.95 起，加 2 个甄别问题和 2 个配额后为 $3.05；Listen Labs 称其订阅加积分模式覆盖招募、主持、分析和报告，成本约为传统研究的三分之一。",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "surveymonkey"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/market-research-platform-pricing/",
+      "publishedAt": "2026-12-03T05:10:04+00:00"
     },
     {
       "id": "05bf2cc9a557d74d",
@@ -4830,6 +4896,41 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/new-dovetail-experience/",
       "publishedAt": "2026-03-31T01:00:00+00:00"
+    },
+    {
+      "id": "2414d3359c0441c2",
+      "title": "The AI-Influenced Consumer: How AI Is Changing What Shoppers Buy and Which Brands They Choose",
+      "titleZh": "Prodege 电子书：AI 如何改变消费者买什么与选哪些品牌",
+      "summaryZh": "Prodege发布基于1,000名美国消费者调查的免费电子书，分析ChatGPT、Gemini等AI工具对购物与品牌选择的影响。调查显示，66%的消费者曾用AI研究或决定购买什么，24%曾因AI推荐更换品牌。电子书还呈现父母、Gen Z、Millennials、Gen X等群体的差异，并给出四条建议。",
+      "tags": [
+        "论文/研究",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "prodege"
+      ],
+      "category": "research",
+      "sourceName": "Prodege",
+      "url": "https://www.prodege.com/resources/ebook/insights/the-ai-influenced-consumer-how-ai-is-changing-what-shoppers-buy-and-which-brands-they-choose/",
+      "publishedAt": "2026-12-02T21:17:55+00:00"
+    },
+    {
+      "id": "36a25167195d162d",
+      "title": "YouGov BrandIndex Pricing: What It Costs in 2026",
+      "titleZh": "YouGov BrandIndex 定价：2026 年费用是多少",
+      "summaryZh": "YouGov BrandIndex 不公开标价；Vendr 显示年费中位数 75,000 美元，成交价 23,400–129,517 美元。其采用定制年度订阅；付费版每日追踪 16 项品牌健康指标、覆盖 55+ 市场，BrandIndex Lite 每月仅更新 1 项 Buzz 指标。第三方估算约 50,000–200,000 美元/年。",
+      "tags": [
+        "观点/讨论",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/yougov-brandindex-pricing/",
+      "publishedAt": "2026-12-02T05:02:53+00:00"
     },
     {
       "id": "9798edf2a3af30d6",
@@ -5827,6 +5928,25 @@
       "publishedAt": "2025-12-09T00:00:00+00:00"
     },
     {
+      "id": "a588dd6c472596bf",
+      "title": "Voice of Customer Methods: How to Build a Program",
+      "titleZh": "Listen Labs：如何构建 VoC 项目",
+      "summaryZh": "Listen Labs 给出构建 VoC 项目的五类方法，核心是用 AI 主持访谈同时执行数百场定性访谈，覆盖 45+ 国家和 120+ 语言，把传统数周周期压缩到 24 小时内。其 AI 主持单场成本约 $5-$20，低于人工 30 分钟访谈的 $150-$300，回答长度达平均的 3 倍。平台还提供 50M+ 验证受访者网络与 Quality Guard，92% 参与者在人工和 AI 访谈中均报告最高舒适度。",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "问卷/定量",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/voice-of-customer-methods/",
+      "publishedAt": "2026-12-02T05:01:21+00:00"
+    },
+    {
       "id": "b07e86192e528756",
       "title": "How To Run Self-Serve AI Qualitative Research",
       "titleZh": "Listen Labs 如何开展自助式 AI 定性研究",
@@ -6028,6 +6148,23 @@
       "publishedAt": "2025-10-08T13:04:00+00:00"
     },
     {
+      "id": "d6c5748ceb1b90ba",
+      "title": "The Startup Market Research ROI Calculator",
+      "titleZh": "Listen Labs 的创业公司市场研究 ROI 计算器",
+      "summaryZh": "Listen Labs 的创业公司市场研究 ROI 计算器通过对比成本与收益，示例显示传统代理研究 ROI 为 −30%、其 AI 主持访谈方式为 +40%。该示例按 5–8 名受访者、20 个创始人小时（$150/小时）计，传统研究总成本 $12,000、4–6 周，Listen Labs 平台费约 $3,000、24 小时内出结果，成本约为传统研究的三分之一。",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/startup-market-research-roi-calculator/",
+      "publishedAt": "2026-12-03T05:10:33+00:00"
+    },
+    {
       "id": "ab575948fdc4d9bf",
       "title": "UserTesting vs Userlytics: Which Is Right for You?",
       "titleZh": "UserTesting vs Userlytics：哪个更适合你？",
@@ -6219,6 +6356,24 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/best-qda-software-support-qualitative-research/",
       "publishedAt": "2025-08-28T00:00:00+00:00"
+    },
+    {
+      "id": "d7804d1818b3e1e0",
+      "title": "AI-Moderated Market Research: How to Choose a Platform",
+      "titleZh": "Listen Labs 选型指南：如何选择 AI 主持市场研究平台",
+      "summaryZh": "Listen Labs 在 AI 主持市场研究平台选型指南中，把平台能力拆成研究设计、招募、访谈、分析和交付五步。其称 Listen Atlas 覆盖 50M+ 已验证受访者、45+ 国家与 120+ 语言，AI 主持访谈经智能追问得到约 3 倍长回答，并将 4–6 周周期压到 24 小时内、成本约传统三分之一。",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/ai-moderated-market-research/",
+      "publishedAt": "2026-12-03T05:10:24+00:00"
     },
     {
       "id": "0bb6791631f1a2b9",
@@ -6626,6 +6781,27 @@
       "publishedAt": "2026-02-03T12:24:32+00:00"
     },
     {
+      "id": "344761d2cdd9df55",
+      "title": "The Best Customer Insights Platforms for Your Team",
+      "titleZh": "团队客户洞察平台横评：Listen Labs、Qualtrics、Medallia、UserTesting 对比",
+      "summaryZh": "Listen Labs 的客户洞察平台横评按客户数据、VoC 反馈、评论分析和定性研究四类用途对比，并把自身列为定性研究类首选。文中引用 G2 数据：Qualtrics 的 3,032 条 Market Research 评价中 18 次提到学习曲线陡峭，Medallia 平均实施时间 5 个月，Unwrap 约 $24,000/年起。Listen Labs 称其 AI 主持访谈把 4-6 周研究周期压缩到 24 小时内，受访者网络 50M+、覆盖 45+ 国家。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia",
+        "usertesting"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-reviews/",
+      "publishedAt": "2026-12-03T05:09:55+00:00"
+    },
+    {
       "id": "1b04a5d2200379ee",
       "title": "Best Monadic Price Testing Software in 2026",
       "titleZh": "2026 年最佳 Monadic 价格测试软件：Listen Labs 为首选",
@@ -6895,6 +7071,26 @@
       "sourceName": "Quirkos",
       "url": "https://www.quirkos.com/blog/post/how-to-cite-quirkos-materials/",
       "publishedAt": "2025-01-07T13:37:33+00:00"
+    },
+    {
+      "id": "34c6b0e2a634f4ec",
+      "title": "AI Research Recruitment: Speed, Quality, and Reach",
+      "titleZh": "Listen Labs：AI 研究招募的速度、质量与覆盖范围",
+      "summaryZh": "Listen Labs 用同一平台完成 AI 研究招募、AI 主持访谈、分析与交付，研究设计到交付可在 24 小时内完成。验证受访者网络覆盖 50M+ 人、45+ 国家，AI 主持访谈支持 120+ 语言；Quality Guard 以行为匹配、实时欺诈监测和每月最多 3 项研究的参与上限控制质量。Sweetgreen 借此在 300+ 美国门店以原方法三分之一成本扩展研究，周期从数月缩短到数天。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-ai-research-recruitment/",
+      "publishedAt": "2026-12-03T05:10:12+00:00"
     },
     {
       "id": "ed366076bd05d651",
@@ -7328,6 +7524,30 @@
       "sourceName": "Journal of Mixed Methods Research",
       "url": "https://journals.sagepub.com/doi/abs/10.1177/15586898251396763?ai=2b4&mi=ehikzz&af=R",
       "publishedAt": "2025-11-06T10:39:34+00:00"
+    },
+    {
+      "id": "d13250540d4281f4",
+      "title": "The Best User Testing Tools for Qualitative Insight",
+      "titleZh": "定性洞察最佳用户测试工具对比：Listen Labs、UserTesting、Maze 与 dscout",
+      "summaryZh": "Listen Labs 在定性洞察用户测试工具对比中将自身列为首选，其 AI 主持访谈回答长度达平均 3 倍，50M+ 验证样本库覆盖 45+ 国家和 120+ 语言。平台称 24 小时内出结果，已累计完成超 100 万次 AI 主持访谈，约 15% 的 Fortune 100 采用。对比还提及 UserTesting 的追问式 AI Moderation 截至 2026 年 9 月仍处早期访问。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "可用性测试",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "dscout",
+        "maze"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-user-testing-tools/",
+      "publishedAt": "2026-12-02T05:01:15+00:00"
     },
     {
       "id": "86e776e14bfec6c0",
@@ -8060,6 +8280,49 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "e9b643ac7c141109",
+      "title": "The Best Kantar BrandZ Alternatives for Brand Tracking",
+      "titleZh": "Kantar BrandZ 品牌追踪替代方案对比：Listen Labs Pulse 等如何选",
+      "summaryZh": "Listen Labs 将 Pulse 定位为 Kantar BrandZ 的首选品牌追踪替代，称其结合定量 KPI 与开放式访谈、24 小时内交付。Kantar BrandZ 第 21 版覆盖 54 个市场、超 2.2 万个品牌和 460 万次消费者访谈，并对比 Brand Finance、Interbrand、YouGov BrandIndex 等。",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar",
+        "ipsos"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-kantar-brandz-alternatives/",
+      "publishedAt": "2026-12-02T05:02:59+00:00"
+    },
+    {
+      "id": "79c22e69ce876063",
+      "title": "The Best Enterprise AI Brand Research Platforms in 2026",
+      "titleZh": "2026 年企业级 AI 品牌研究平台最佳选择：Listen Labs 等厂商的五类工具对比",
+      "summaryZh": "Listen Labs 的 2026 年企业级 AI 品牌研究平台指南把市场分为五类，并将 Listen Labs 列为 AI 主导一手研究首选。其 AI 主持访谈从 50M+ 验证受访者网络招募，覆盖 45+ 国家、120+ 语言，称 24 小时内出结果，传统方式需 4–6 周。Listen Labs 称已运行超 100 万次 AI 访谈。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "市场研究",
+        "Qualtrics",
+        "Ipsos"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "ipsos"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-ai-brand-research-platforms/",
+      "publishedAt": "2026-12-02T05:01:30+00:00"
     },
     {
       "id": "215ffd263980b30b",
@@ -9183,6 +9446,22 @@
       "publishedAt": "2026-10-07T10:26:20+00:00"
     },
     {
+      "id": "0f1dcb31fa7c962f",
+      "title": "Signals for Richer Context and Streamlined Action: The Complete Experience Journey",
+      "titleZh": "Signals：更丰富上下文与简化行动，覆盖完整体验旅程",
+      "summaryZh": "Signals 覆盖完整体验旅程，帮助发现隐藏的客户问题、识别需要关注的事项，并在问题升级前采取行动；其重点是更丰富的上下文和更简化的行动",
+      "tags": [
+        "其他"
+      ],
+      "entities": [
+        "medallia"
+      ],
+      "category": null,
+      "sourceName": "Medallia",
+      "url": "https://www.medallia.com/blog/signals-for-richer-context/",
+      "publishedAt": "2026-12-02T15:00:00+00:00"
+    },
+    {
       "id": "1a98f9daa9aa0c2b",
       "title": "Choosing a CX Platform? Look Here First.",
       "titleZh": "选择 CX 平台先看 Medallia：Forrester Wave 客户反馈管理与分析 Q3 2026 唯一领导者",
@@ -9505,6 +9784,20 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/top-alternatives-to-nvivo-for-dissertation-students-delvetool/",
       "publishedAt": "2026-04-14T00:00:00+00:00"
+    },
+    {
+      "id": "777244d1f35afcb2",
+      "title": "How Cox Automotive Is Rethinking Research with a More Flexible, AI-Assisted Approach",
+      "titleZh": "Cox Automotive 如何以更灵活、AI 辅助的方式重新思考研究",
+      "summaryZh": "Cox Automotive 正在以更灵活、AI 辅助的方式重新思考研究方法。目前公开信息未披露具体工具、样本量、效果指标或实施细节。",
+      "tags": [
+        "其他"
+      ],
+      "entities": [],
+      "category": null,
+      "sourceName": "Prodege",
+      "url": "https://www.prodege.com/resources/case-study/insights/how-cox-automotive-is-rethinking-research-with-a-more-flexible-ai-assisted-approach/",
+      "publishedAt": "2026-12-02T18:56:38+00:00"
     },
     {
       "id": "68fb886213131534",

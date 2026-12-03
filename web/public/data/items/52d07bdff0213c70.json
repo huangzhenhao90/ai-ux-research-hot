@@ -1,0 +1,25 @@
+{
+  "id": "52d07bdff0213c70",
+  "sourceId": "uxdesign-cc",
+  "sourceName": "UX Collective",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+  "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+  "titleZh": "作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属",
+  "summaryZh": "作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使用 AI，但仅 46% 愿意信任它，66% 会不核对就依赖其输出，56% 已因 AI 生成内容犯错。",
+  "reason": "作者用两轮访谈对照人们对 AI 的信任与使用变化，把讨论从准确率转向出错后的责任归属。",
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "定性分析"
+  ],
+  "entities": [],
+  "itemType": "opinion_analysis",
+  "publishedAt": "2026-12-03T11:49:19+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

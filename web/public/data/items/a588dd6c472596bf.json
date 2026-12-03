@@ -1,0 +1,29 @@
+{
+  "id": "a588dd6c472596bf",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/voice-of-customer-methods/",
+  "title": "Voice of Customer Methods: How to Build a Program",
+  "titleZh": "Listen Labs：如何构建 VoC 项目",
+  "summaryZh": "Listen Labs 给出构建 VoC 项目的五类方法，核心是用 AI 主持访谈同时执行数百场定性访谈，覆盖 45+ 国家和 120+ 语言，把传统数周周期压缩到 24 小时内。其 AI 主持单场成本约 $5-$20，低于人工 30 分钟访谈的 $150-$300，回答长度达平均的 3 倍。平台还提供 50M+ 验证受访者网络与 Quality Guard，92% 参与者在人工和 AI 访谈中均报告最高舒适度。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "问卷/定量",
+    "洞察库/ResearchOps"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-02T05:01:21+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

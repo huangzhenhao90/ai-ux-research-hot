@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:38:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:55:23 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属</title>
+      <link>https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4</link>
+      <guid isPermaLink="true">https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4</guid>
+      <pubDate>Thu, 03 Dec 2026 11:49:19 GMT</pubDate>
+      <description>作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使用 AI，但仅 46% 愿意信任它，66% 会不核对就依赖其输出，56% 已因 AI 生成内容犯错。</description>
+      <category>UX Collective</category>
+      <category>opinion</category>
+    </item>
     <item>
       <title>MeasuringU 对比 YouGov 数字孪生：不同指标暴露同样问题</title>
       <link>https://measuringu.com/yougov-digital-twins-same-metrics-same-problem/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=yougov-digital-twins-same-metrics-same-problem</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.01354v1</guid>
       <pubDate>Fri, 30 Oct 2026 16:00:00 GMT</pubDate>
       <description>一项研究以6个语言模型模拟器在GlobalOpinionQA的60题、12国数据上的分歧作为可靠性信号，检验LLM模拟用户对人类调查估计的可靠性。结果显示，分歧更能识别群组差异，而不能识别单组比例的无效估计，但多个模拟器共有的偏差不会被发现。估计并扣除共享偏差可降低误差，将高分歧比较转交人工复核也能改善判断。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
-    </item>
-    <item>
-      <title>研究用人类实验数据构建语言模型行为画像以模拟分布外人类行为</title>
-      <link>https://arxiv.org/abs/2611.00661v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.00661v1</guid>
-      <pubDate>Fri, 30 Oct 2026 16:00:00 GMT</pubDate>
-      <description>研究提出从既往人类实验数据中提取行为特征，为语言模型生成行为档案并筛选可预测特征，再用新参与者和新设计验证其对分布外人类行为的模拟。公共品、议价和金钱请求实验显示，单一有效特征优于无档案或使用通用人格，特征过多没有额外收益，跨博弈迁移有时反而降低准确性。</description>
       <category>ur-ai-papers（用户与交互 AI 论文库）</category>
       <category>research</category>
     </item>

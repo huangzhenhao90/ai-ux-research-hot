@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 104,
+  "count": 109,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -802,6 +802,33 @@
       "itemType": null,
       "publishedAt": "2026-11-17T05:07:09+00:00",
       "discoveredAt": "2026-11-17T12:50:23.835182+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "1ac58766461d301d",
+      "sourceId": "cint",
+      "sourceName": "Cint",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.cint.com/blog/readiness-checker-hardware-checks/",
+      "title": "How upfront hardware checks deliver higher-quality insights",
+      "titleZh": "Cint 的 Readiness Checker 如何用前置硬件检查提升洞察质量",
+      "summaryZh": "Cint 在 AI 主持访谈等定性研究的甄别流程中加入 Readiness Checker，前置核验受访者同意及音视频硬件质量。该工具在问卷前自动触发，不依赖自我报告，过程中不存储音视频文件。它旨在减少中途退出与无效提交，并暴露无法产生真实媒体流的机器人和自动化脚本。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "工具发布",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "cint"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -1717,6 +1744,34 @@
       "relation": null
     },
     {
+      "id": "a588dd6c472596bf",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/voice-of-customer-methods/",
+      "title": "Voice of Customer Methods: How to Build a Program",
+      "titleZh": "Listen Labs：如何构建 VoC 项目",
+      "summaryZh": "Listen Labs 给出构建 VoC 项目的五类方法，核心是用 AI 主持访谈同时执行数百场定性访谈，覆盖 45+ 国家和 120+ 语言，把传统数周周期压缩到 24 小时内。其 AI 主持单场成本约 $5-$20，低于人工 30 分钟访谈的 $150-$300，回答长度达平均的 3 倍。平台还提供 50M+ 验证受访者网络与 Quality Guard，92% 参与者在人工和 AI 访谈中均报告最高舒适度。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "问卷/定量",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:21+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "b07e86192e528756",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1881,6 +1936,33 @@
       "itemType": null,
       "publishedAt": "2026-11-23T05:04:29+00:00",
       "discoveredAt": "2026-11-23T19:54:58.272782+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d7804d1818b3e1e0",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-moderated-market-research/",
+      "title": "AI-Moderated Market Research: How to Choose a Platform",
+      "titleZh": "Listen Labs 选型指南：如何选择 AI 主持市场研究平台",
+      "summaryZh": "Listen Labs 在 AI 主持市场研究平台选型指南中，把平台能力拆成研究设计、招募、访谈、分析和交付五步。其称 Listen Atlas 覆盖 50M+ 已验证受访者、45+ 国家与 120+ 语言，AI 主持访谈经智能追问得到约 3 倍长回答，并将 4–6 周周期压到 24 小时内、成本约传统三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:24+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2201,6 +2283,35 @@
       "relation": null
     },
     {
+      "id": "34c6b0e2a634f4ec",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-recruitment/",
+      "title": "AI Research Recruitment: Speed, Quality, and Reach",
+      "titleZh": "Listen Labs：AI 研究招募的速度、质量与覆盖范围",
+      "summaryZh": "Listen Labs 用同一平台完成 AI 研究招募、AI 主持访谈、分析与交付，研究设计到交付可在 24 小时内完成。验证受访者网络覆盖 50M+ 人、45+ 国家，AI 主持访谈支持 120+ 语言；Quality Guard 以行为匹配、实时欺诈监测和每月最多 3 项研究的参与上限控制质量。Sweetgreen 借此在 300+ 美国门店以原方法三分之一成本扩展研究，周期从数月缩短到数天。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:12+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "005303c86b798bdc",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2292,6 +2403,39 @@
       "itemType": null,
       "publishedAt": "2026-11-12T05:00:30+00:00",
       "discoveredAt": "2026-11-12T16:38:15.630649+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d13250540d4281f4",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-user-testing-tools/",
+      "title": "The Best User Testing Tools for Qualitative Insight",
+      "titleZh": "定性洞察最佳用户测试工具对比：Listen Labs、UserTesting、Maze 与 dscout",
+      "summaryZh": "Listen Labs 在定性洞察用户测试工具对比中将自身列为首选，其 AI 主持访谈回答长度达平均 3 倍，50M+ 验证样本库覆盖 45+ 国家和 120+ 语言。平台称 24 小时内出结果，已累计完成超 100 万次 AI 主持访谈，约 15% 的 Fortune 100 采用。对比还提及 UserTesting 的追问式 AI Moderation 截至 2026 年 9 月仍处早期访问。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "可用性测试",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "dscout",
+        "maze"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:15+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

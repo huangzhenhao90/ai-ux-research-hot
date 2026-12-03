@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:38:05.880708+00:00",
+  "generatedAt": "2026-12-03T17:55:23.190829+00:00",
   "groups": [
     {
       "key": "company",
@@ -23,7 +23,7 @@
       "name": "Qualtrics",
       "group": "company",
       "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-      "count": 39
+      "count": 42
     },
     {
       "slug": "dovetail",
@@ -37,14 +37,14 @@
       "name": "UserTesting",
       "group": "company",
       "definition": "UserTesting（含 UserZoom）的可用性测试与 AI 分析能力更新。",
-      "count": 20
+      "count": 22
     },
     {
       "slug": "maze",
       "name": "Maze",
       "group": "company",
       "definition": "Maze 的快速研究平台、AI 功能与研究方法内容。",
-      "count": 19
+      "count": 20
     },
     {
       "slug": "nngroup",
@@ -58,42 +58,42 @@
       "name": "Ipsos",
       "group": "company",
       "definition": "Ipsos 的市场与民意研究业务、AI 化产品与行业动作。",
-      "count": 43
+      "count": 45
     },
     {
       "slug": "surveymonkey",
       "name": "SurveyMonkey",
       "group": "company",
       "definition": "SurveyMonkey 的问卷产品 AI 能力与自助研究工具更新。",
-      "count": 19
+      "count": 20
     },
     {
       "slug": "medallia",
       "name": "Medallia",
       "group": "company",
       "definition": "Medallia 的体验与反馈分析产品更新。",
-      "count": 7
+      "count": 9
     },
     {
       "slug": "listen-labs",
       "name": "Listen Labs",
       "group": "company",
       "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-      "count": 213
+      "count": 223
     },
     {
       "slug": "dscout",
       "name": "dscout",
       "group": "company",
       "definition": "dscout 的远程研究与日记研究产品，以及 People Nerds 上的方法内容。",
-      "count": 4
+      "count": 5
     },
     {
       "slug": "ai-interview",
       "name": "AI 访谈",
       "group": "field",
       "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-      "count": 135
+      "count": 140
     },
     {
       "slug": "synthetic-users",
@@ -107,14 +107,14 @@
       "name": "问卷与定量",
       "group": "field",
       "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-      "count": 123
+      "count": 126
     },
     {
       "slug": "qual-analysis",
       "name": "定性分析",
       "group": "field",
       "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-      "count": 147
+      "count": 153
     },
     {
       "slug": "voc",
@@ -128,14 +128,14 @@
       "name": "可用性测试",
       "group": "field",
       "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-      "count": 35
+      "count": 36
     },
     {
       "slug": "research-ops",
       "name": "洞察库与 ResearchOps",
       "group": "field",
       "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-      "count": 104
+      "count": 109
     },
     {
       "slug": "ethics",
@@ -156,14 +156,14 @@
       "name": "论文",
       "group": "genre",
       "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-      "count": 119
+      "count": 120
     },
     {
       "slug": "methods",
       "name": "方法",
       "group": "genre",
       "definition": "能照着做的研究流程、模板与质检办法。",
-      "count": 213
+      "count": 219
     },
     {
       "slug": "prompts",

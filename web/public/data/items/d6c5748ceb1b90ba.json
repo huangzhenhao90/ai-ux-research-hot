@@ -1,0 +1,27 @@
+{
+  "id": "d6c5748ceb1b90ba",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/startup-market-research-roi-calculator/",
+  "title": "The Startup Market Research ROI Calculator",
+  "titleZh": "Listen Labs 的创业公司市场研究 ROI 计算器",
+  "summaryZh": "Listen Labs 的创业公司市场研究 ROI 计算器通过对比成本与收益，示例显示传统代理研究 ROI 为 −30%、其 AI 主持访谈方式为 +40%。该示例按 5–8 名受访者、20 个创始人小时（$150/小时）计，传统研究总成本 $12,000、4–6 周，Listen Labs 平台费约 $3,000、24 小时内出结果，成本约为传统研究的三分之一。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-03T05:10:33+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

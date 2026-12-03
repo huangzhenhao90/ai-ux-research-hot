@@ -1,0 +1,31 @@
+{
+  "id": "e9b643ac7c141109",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-kantar-brandz-alternatives/",
+  "title": "The Best Kantar BrandZ Alternatives for Brand Tracking",
+  "titleZh": "Kantar BrandZ 品牌追踪替代方案对比：Listen Labs Pulse 等如何选",
+  "summaryZh": "Listen Labs 将 Pulse 定位为 Kantar BrandZ 的首选品牌追踪替代，称其结合定量 KPI 与开放式访谈、24 小时内交付。Kantar BrandZ 第 21 版覆盖 54 个市场、超 2.2 万个品牌和 460 万次消费者访谈，并对比 Brand Finance、Interbrand、YouGov BrandIndex 等。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "市场研究",
+    "问卷/定量",
+    "AI 访谈"
+  ],
+  "entities": [
+    "listen-labs",
+    "kantar",
+    "ipsos"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-02T05:02:59+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

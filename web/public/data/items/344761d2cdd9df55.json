@@ -1,0 +1,31 @@
+{
+  "id": "344761d2cdd9df55",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/customer-insights-platform-reviews/",
+  "title": "The Best Customer Insights Platforms for Your Team",
+  "titleZh": "团队客户洞察平台横评：Listen Labs、Qualtrics、Medallia、UserTesting 对比",
+  "summaryZh": "Listen Labs 的客户洞察平台横评按客户数据、VoC 反馈、评论分析和定性研究四类用途对比，并把自身列为定性研究类首选。文中引用 G2 数据：Qualtrics 的 3,032 条 Market Research 评价中 18 次提到学习曲线陡峭，Medallia 平均实施时间 5 个月，Unwrap 约 $24,000/年起。Listen Labs 称其 AI 主持访谈把 4-6 周研究周期压缩到 24 小时内，受访者网络 50M+、覆盖 45+ 国家。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "AI 访谈",
+    "定性分析"
+  ],
+  "entities": [
+    "listen-labs",
+    "qualtrics",
+    "medallia",
+    "usertesting"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-03T05:09:55+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -3,7 +3,7 @@
   "name": "dscout",
   "group": "company",
   "definition": "dscout 的远程研究与日记研究产品，以及 People Nerds 上的方法内容。",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "05374bec817f75e3",
@@ -30,6 +30,39 @@
       "publishedAt": "2026-10-06T16:00:00+00:00",
       "discoveredAt": "2026-10-21T14:44:20.522731+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d13250540d4281f4",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-user-testing-tools/",
+      "title": "The Best User Testing Tools for Qualitative Insight",
+      "titleZh": "定性洞察最佳用户测试工具对比：Listen Labs、UserTesting、Maze 与 dscout",
+      "summaryZh": "Listen Labs 在定性洞察用户测试工具对比中将自身列为首选，其 AI 主持访谈回答长度达平均 3 倍，50M+ 验证样本库覆盖 45+ 国家和 120+ 语言。平台称 24 小时内出结果，已累计完成超 100 万次 AI 主持访谈，约 15% 的 Fortune 100 采用。对比还提及 UserTesting 的追问式 AI Moderation 截至 2026 年 9 月仍处早期访问。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "可用性测试",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "dscout",
+        "maze"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:15+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": null
     },

@@ -1,0 +1,28 @@
+{
+  "id": "1ac58766461d301d",
+  "sourceId": "cint",
+  "sourceName": "Cint",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.cint.com/blog/readiness-checker-hardware-checks/",
+  "title": "How upfront hardware checks deliver higher-quality insights",
+  "titleZh": "Cint 的 Readiness Checker 如何用前置硬件检查提升洞察质量",
+  "summaryZh": "Cint 在 AI 主持访谈等定性研究的甄别流程中加入 Readiness Checker，前置核验受访者同意及音视频硬件质量。该工具在问卷前自动触发，不依赖自我报告，过程中不存储音视频文件。它旨在减少中途退出与无效提交，并暴露无法产生真实媒体流的机器人和自动化脚本。",
+  "reason": null,
+  "category": "tools",
+  "tags": [
+    "工具发布",
+    "招募/样本",
+    "定性分析"
+  ],
+  "entities": [
+    "cint"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-03T17:00:00+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

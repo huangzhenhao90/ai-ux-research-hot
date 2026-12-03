@@ -1,0 +1,30 @@
+{
+  "id": "34c6b0e2a634f4ec",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-ai-research-recruitment/",
+  "title": "AI Research Recruitment: Speed, Quality, and Reach",
+  "titleZh": "Listen Labs：AI 研究招募的速度、质量与覆盖范围",
+  "summaryZh": "Listen Labs 用同一平台完成 AI 研究招募、AI 主持访谈、分析与交付，研究设计到交付可在 24 小时内完成。验证受访者网络覆盖 50M+ 人、45+ 国家，AI 主持访谈支持 120+ 语言；Quality Guard 以行为匹配、实时欺诈监测和每月最多 3 项研究的参与上限控制质量。Sweetgreen 借此在 300+ 美国门店以原方法三分之一成本扩展研究，周期从数月缩短到数天。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "招募/样本",
+    "定性分析",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-03T05:10:12+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

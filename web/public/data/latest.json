@@ -1,8 +1,38 @@
 {
-  "generatedAt": "2026-12-02T13:38:05.880708+00:00",
+  "generatedAt": "2026-12-03T17:55:23.190829+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
+    {
+      "date": "2026-12-03",
+      "count": 1,
+      "items": [
+        {
+          "id": "52d07bdff0213c70",
+          "sourceId": "uxdesign-cc",
+          "sourceName": "UX Collective",
+          "venue": null,
+          "tier": "T2",
+          "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+          "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+          "titleZh": "作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属",
+          "summaryZh": "作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使用 AI，但仅 46% 愿意信任它，66% 会不核对就依赖其输出，56% 已因 AI 生成内容犯错。",
+          "reason": "作者用两轮访谈对照人们对 AI 的信任与使用变化，把讨论从准确率转向出错后的责任归属。",
+          "category": "opinion",
+          "tags": [
+            "观点/讨论",
+            "定性分析"
+          ],
+          "entities": [],
+          "itemType": "opinion_analysis",
+          "publishedAt": "2026-12-03T11:49:19+00:00",
+          "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "count": 1,
@@ -33,39 +63,6 @@
           "status": "selected",
           "dupOf": null,
           "relation": "followup"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "count": 1,
-      "items": [
-        {
-          "id": "20fc3a8502bdcf4b",
-          "sourceId": "listen-labs",
-          "sourceName": "Listen Labs",
-          "venue": null,
-          "tier": "T1",
-          "url": "https://listenlabs.com/articles/ai-customer-research-without-team/",
-          "title": "AI Customer Research for Solo Founders: A Step-by-Step Guide",
-          "titleZh": "Listen Labs 面向独立创始人的 AI 客户研究分步指南",
-          "summaryZh": "Listen Labs 增长负责人 Anish Rao 发布分步指南，说明没有研究团队时如何把工单、通话记录、评论等真实客户信号交给 AI 处理。流程包括先收集原始材料再写提示词、用三段提示词做主题抽取与客户语言库、对所有竞品套用同一份清单做拆解，以及按五项协议逐条审查，其中要求每条引文核对原文、重跑提示词测稳定性并统计支撑每个结论的提及人数。文中引用 Inflection AI 的合成受访者与真人回答相差约 22 个百分点、Gracenote/Nielsen 测试 2,600 个影视标题时模型对其中 506 个编造了元数据，作为审查步骤的依据。",
-          "reason": "文中给出五步流程与可直接粘贴的主题抽取、竞品拆解提示词，以及逐条核对引文的审查清单，可迁移到无团队的研究流程。",
-          "category": "methods",
-          "tags": [
-            "方法/实践",
-            "定性分析",
-            "文本分析/VOC"
-          ],
-          "entities": [
-            "listen-labs"
-          ],
-          "itemType": "method_or_template",
-          "publishedAt": "2026-12-01T05:06:54+00:00",
-          "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
         }
       ]
     }

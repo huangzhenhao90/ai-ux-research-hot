@@ -3,7 +3,7 @@
   "name": "定性分析",
   "group": "field",
   "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-  "count": 147,
+  "count": 153,
   "items": [
     {
       "id": "17aa5dce6e93a86c",
@@ -242,6 +242,30 @@
       "status": "selected",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "52d07bdff0213c70",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+      "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+      "titleZh": "作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属",
+      "summaryZh": "作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使用 AI，但仅 46% 愿意信任它，66% 会不核对就依赖其输出，56% 已因 AI 生成内容犯错。",
+      "reason": "作者用两轮访谈对照人们对 AI 的信任与使用变化，把讨论从准确率转向出错后的责任归属。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "定性分析"
+      ],
+      "entities": [],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-03T11:49:19+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "d35a45d8c6d0d356",
@@ -1270,6 +1294,33 @@
       "itemType": null,
       "publishedAt": "2026-10-24T05:04:39+00:00",
       "discoveredAt": "2026-10-24T15:31:22.793456+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "1ac58766461d301d",
+      "sourceId": "cint",
+      "sourceName": "Cint",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.cint.com/blog/readiness-checker-hardware-checks/",
+      "title": "How upfront hardware checks deliver higher-quality insights",
+      "titleZh": "Cint 的 Readiness Checker 如何用前置硬件检查提升洞察质量",
+      "summaryZh": "Cint 在 AI 主持访谈等定性研究的甄别流程中加入 Readiness Checker，前置核验受访者同意及音视频硬件质量。该工具在问卷前自动触发，不依赖自我报告，过程中不存储音视频文件。它旨在减少中途退出与无效提交，并暴露无法产生真实媒体流的机器人和自动化脚本。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "工具发布",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "cint"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2524,6 +2575,34 @@
       "relation": null
     },
     {
+      "id": "a588dd6c472596bf",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/voice-of-customer-methods/",
+      "title": "Voice of Customer Methods: How to Build a Program",
+      "titleZh": "Listen Labs：如何构建 VoC 项目",
+      "summaryZh": "Listen Labs 给出构建 VoC 项目的五类方法，核心是用 AI 主持访谈同时执行数百场定性访谈，覆盖 45+ 国家和 120+ 语言，把传统数周周期压缩到 24 小时内。其 AI 主持单场成本约 $5-$20，低于人工 30 分钟访谈的 $150-$300，回答长度达平均的 3 倍。平台还提供 50M+ 验证受访者网络与 Quality Guard，92% 参与者在人工和 AI 访谈中均报告最高舒适度。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "问卷/定量",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:21+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "b07e86192e528756",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2716,6 +2795,33 @@
       "itemType": null,
       "publishedAt": "2025-08-28T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:46:35.751493+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d7804d1818b3e1e0",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-moderated-market-research/",
+      "title": "AI-Moderated Market Research: How to Choose a Platform",
+      "titleZh": "Listen Labs 选型指南：如何选择 AI 主持市场研究平台",
+      "summaryZh": "Listen Labs 在 AI 主持市场研究平台选型指南中，把平台能力拆成研究设计、招募、访谈、分析和交付五步。其称 Listen Atlas 覆盖 50M+ 已验证受访者、45+ 国家与 120+ 语言，AI 主持访谈经智能追问得到约 3 倍长回答，并将 4–6 周周期压到 24 小时内、成本约传统三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:24+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -3005,6 +3111,36 @@
       "relation": null
     },
     {
+      "id": "344761d2cdd9df55",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-reviews/",
+      "title": "The Best Customer Insights Platforms for Your Team",
+      "titleZh": "团队客户洞察平台横评：Listen Labs、Qualtrics、Medallia、UserTesting 对比",
+      "summaryZh": "Listen Labs 的客户洞察平台横评按客户数据、VoC 反馈、评论分析和定性研究四类用途对比，并把自身列为定性研究类首选。文中引用 G2 数据：Qualtrics 的 3,032 条 Market Research 评价中 18 次提到学习曲线陡峭，Medallia 平均实施时间 5 个月，Unwrap 约 $24,000/年起。Listen Labs 称其 AI 主持访谈把 4-6 周研究周期压缩到 24 小时内，受访者网络 50M+、覆盖 45+ 国家。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia",
+        "usertesting"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:09:55+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "94432b06e21ef21a",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3139,6 +3275,35 @@
       "itemType": null,
       "publishedAt": "2025-09-10T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:46:35.751493+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "34c6b0e2a634f4ec",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-recruitment/",
+      "title": "AI Research Recruitment: Speed, Quality, and Reach",
+      "titleZh": "Listen Labs：AI 研究招募的速度、质量与覆盖范围",
+      "summaryZh": "Listen Labs 用同一平台完成 AI 研究招募、AI 主持访谈、分析与交付，研究设计到交付可在 24 小时内完成。验证受访者网络覆盖 50M+ 人、45+ 国家，AI 主持访谈支持 120+ 语言；Quality Guard 以行为匹配、实时欺诈监测和每月最多 3 项研究的参与上限控制质量。Sweetgreen 借此在 300+ 美国门店以原方法三分之一成本扩展研究，周期从数月缩短到数天。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:12+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

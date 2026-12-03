@@ -1,0 +1,26 @@
+{
+  "id": "0f1dcb31fa7c962f",
+  "sourceId": "medallia",
+  "sourceName": "Medallia",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.medallia.com/blog/signals-for-richer-context/",
+  "title": "Signals for Richer Context and Streamlined Action: The Complete Experience Journey",
+  "titleZh": "Signals：更丰富上下文与简化行动，覆盖完整体验旅程",
+  "summaryZh": "Signals 覆盖完整体验旅程，帮助发现隐藏的客户问题、识别需要关注的事项，并在问题升级前采取行动；其重点是更丰富的上下文和更简化的行动",
+  "reason": null,
+  "category": null,
+  "tags": [
+    "其他"
+  ],
+  "entities": [
+    "medallia"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-02T15:00:00+00:00",
+  "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

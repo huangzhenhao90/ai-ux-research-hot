@@ -3,7 +3,7 @@
   "label": "方法",
   "section": "方法与实践",
   "commentary": true,
-  "count": 211,
+  "count": 217,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -1171,6 +1171,29 @@
       "publishedAt": "2026-03-26T15:34:41+00:00",
       "discoveredAt": "2026-10-21T14:44:20.522731+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "04de6ce80b992b6a",
+      "sourceId": "jmmr",
+      "sourceName": "Journal of Mixed Methods Research",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/15586898261512059?ai=2b4&mi=ehikzz&af=R",
+      "title": "The Mixed Methods Research Legitimation Framework: From Planning and Designing to Dissemination and Utilization",
+      "titleZh": "混合方法研究合法性框架（MMR-LF）：从规划与设计到传播与利用",
+      "summaryZh": "研究提出混合方法研究合法性框架（MMR-LF），覆盖从规划与设计到传播与利用的全研究阶段，以保障混合方法研究的整合与严谨性。该框架强调合法性需贯穿全部研究阶段，相关文章已在《Journal of Mixed Methods Research》提前在线发表。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-03T11:16:31+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": null
     },
@@ -2437,6 +2460,34 @@
       "itemType": null,
       "publishedAt": "2026-10-23T05:01:24+00:00",
       "discoveredAt": "2026-10-23T09:09:32.171281+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "c2773b9485ddb172",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/market-research-platform-pricing/",
+      "title": "Market Research Platform Pricing: What You’ll Pay",
+      "titleZh": "市场研究平台定价：2026 年四类收费模式与总拥有成本",
+      "summaryZh": "市场研究平台在 2026 年分为免费/入门、按回复、订阅和企业定制四类收费，标价外还受发生率、样本量、方法、积分、最低席位和专业服务影响。Pollfish 完成回复 $0.95 起，加 2 个甄别问题和 2 个配额后为 $3.05；Listen Labs 称其订阅加积分模式覆盖招募、主持、分析和报告，成本约为传统研究的三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "surveymonkey"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:04+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -3913,6 +3964,34 @@
       "relation": null
     },
     {
+      "id": "a588dd6c472596bf",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/voice-of-customer-methods/",
+      "title": "Voice of Customer Methods: How to Build a Program",
+      "titleZh": "Listen Labs：如何构建 VoC 项目",
+      "summaryZh": "Listen Labs 给出构建 VoC 项目的五类方法，核心是用 AI 主持访谈同时执行数百场定性访谈，覆盖 45+ 国家和 120+ 语言，把传统数周周期压缩到 24 小时内。其 AI 主持单场成本约 $5-$20，低于人工 30 分钟访谈的 $150-$300，回答长度达平均的 3 倍。平台还提供 50M+ 验证受访者网络与 Quality Guard，92% 参与者在人工和 AI 访谈中均报告最高舒适度。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "问卷/定量",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:21+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "b07e86192e528756",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -4075,6 +4154,32 @@
       "relation": null
     },
     {
+      "id": "d6c5748ceb1b90ba",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/startup-market-research-roi-calculator/",
+      "title": "The Startup Market Research ROI Calculator",
+      "titleZh": "Listen Labs 的创业公司市场研究 ROI 计算器",
+      "summaryZh": "Listen Labs 的创业公司市场研究 ROI 计算器通过对比成本与收益，示例显示传统代理研究 ROI 为 −30%、其 AI 主持访谈方式为 +40%。该示例按 5–8 名受访者、20 个创始人小时（$150/小时）计，传统研究总成本 $12,000、4–6 周，Listen Labs 平台费约 $3,000、24 小时内出结果，成本约为传统研究的三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:33+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "aeab6cc6a960b5bf",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -4154,6 +4259,33 @@
       "itemType": null,
       "publishedAt": "2026-10-29T05:03:45+00:00",
       "discoveredAt": "2026-10-29T13:27:59.987954+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d7804d1818b3e1e0",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-moderated-market-research/",
+      "title": "AI-Moderated Market Research: How to Choose a Platform",
+      "titleZh": "Listen Labs 选型指南：如何选择 AI 主持市场研究平台",
+      "summaryZh": "Listen Labs 在 AI 主持市场研究平台选型指南中，把平台能力拆成研究设计、招募、访谈、分析和交付五步。其称 Listen Atlas 覆盖 50M+ 已验证受访者、45+ 国家与 120+ 语言，AI 主持访谈经智能追问得到约 3 倍长回答，并将 4–6 周周期压到 24 小时内、成本约传统三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:24+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -4784,6 +4916,35 @@
       "itemType": null,
       "publishedAt": "2025-01-07T13:37:33+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "34c6b0e2a634f4ec",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-recruitment/",
+      "title": "AI Research Recruitment: Speed, Quality, and Reach",
+      "titleZh": "Listen Labs：AI 研究招募的速度、质量与覆盖范围",
+      "summaryZh": "Listen Labs 用同一平台完成 AI 研究招募、AI 主持访谈、分析与交付，研究设计到交付可在 24 小时内完成。验证受访者网络覆盖 50M+ 人、45+ 国家，AI 主持访谈支持 120+ 语言；Quality Guard 以行为匹配、实时欺诈监测和每月最多 3 项研究的参与上限控制质量。Sweetgreen 借此在 300+ 美国门店以原方法三分之一成本扩展研究，周期从数月缩短到数天。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:12+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

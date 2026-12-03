@@ -3,7 +3,7 @@
   "name": "Listen Labs",
   "group": "company",
   "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-  "count": 213,
+  "count": 223,
   "items": [
     {
       "id": "3c513246b7a31682",
@@ -1897,6 +1897,34 @@
       "relation": null
     },
     {
+      "id": "c2773b9485ddb172",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/market-research-platform-pricing/",
+      "title": "Market Research Platform Pricing: What You’ll Pay",
+      "titleZh": "市场研究平台定价：2026 年四类收费模式与总拥有成本",
+      "summaryZh": "市场研究平台在 2026 年分为免费/入门、按回复、订阅和企业定制四类收费，标价外还受发生率、样本量、方法、积分、最低席位和专业服务影响。Pollfish 完成回复 $0.95 起，加 2 个甄别问题和 2 个配额后为 $3.05；Listen Labs 称其订阅加积分模式覆盖招募、主持、分析和报告，成本约为传统研究的三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "surveymonkey"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:04+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "4d7c2b7e72ec3ae5",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2578,6 +2606,32 @@
       "itemType": null,
       "publishedAt": "2026-11-10T05:01:47+00:00",
       "discoveredAt": "2026-11-10T12:14:19.339820+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "36a25167195d162d",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/yougov-brandindex-pricing/",
+      "title": "YouGov BrandIndex Pricing: What It Costs in 2026",
+      "titleZh": "YouGov BrandIndex 定价：2026 年费用是多少",
+      "summaryZh": "YouGov BrandIndex 不公开标价；Vendr 显示年费中位数 75,000 美元，成交价 23,400–129,517 美元。其采用定制年度订阅；付费版每日追踪 16 项品牌健康指标、覆盖 55+ 市场，BrandIndex Lite 每月仅更新 1 项 Buzz 指标。第三方估算约 50,000–200,000 美元/年。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:02:53+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -3330,6 +3384,34 @@
       "relation": null
     },
     {
+      "id": "a588dd6c472596bf",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/voice-of-customer-methods/",
+      "title": "Voice of Customer Methods: How to Build a Program",
+      "titleZh": "Listen Labs：如何构建 VoC 项目",
+      "summaryZh": "Listen Labs 给出构建 VoC 项目的五类方法，核心是用 AI 主持访谈同时执行数百场定性访谈，覆盖 45+ 国家和 120+ 语言，把传统数周周期压缩到 24 小时内。其 AI 主持单场成本约 $5-$20，低于人工 30 分钟访谈的 $150-$300，回答长度达平均的 3 倍。平台还提供 50M+ 验证受访者网络与 Quality Guard，92% 参与者在人工和 AI 访谈中均报告最高舒适度。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "问卷/定量",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:21+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "b07e86192e528756",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3531,6 +3613,32 @@
       "relation": null
     },
     {
+      "id": "d6c5748ceb1b90ba",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/startup-market-research-roi-calculator/",
+      "title": "The Startup Market Research ROI Calculator",
+      "titleZh": "Listen Labs 的创业公司市场研究 ROI 计算器",
+      "summaryZh": "Listen Labs 的创业公司市场研究 ROI 计算器通过对比成本与收益，示例显示传统代理研究 ROI 为 −30%、其 AI 主持访谈方式为 +40%。该示例按 5–8 名受访者、20 个创始人小时（$150/小时）计，传统研究总成本 $12,000、4–6 周，Listen Labs 平台费约 $3,000、24 小时内出结果，成本约为传统研究的三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:33+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "ab575948fdc4d9bf",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3671,6 +3779,33 @@
       "itemType": null,
       "publishedAt": "2026-10-29T05:03:45+00:00",
       "discoveredAt": "2026-10-29T13:27:59.987954+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d7804d1818b3e1e0",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-moderated-market-research/",
+      "title": "AI-Moderated Market Research: How to Choose a Platform",
+      "titleZh": "Listen Labs 选型指南：如何选择 AI 主持市场研究平台",
+      "summaryZh": "Listen Labs 在 AI 主持市场研究平台选型指南中，把平台能力拆成研究设计、招募、访谈、分析和交付五步。其称 Listen Atlas 覆盖 50M+ 已验证受访者、45+ 国家与 120+ 语言，AI 主持访谈经智能追问得到约 3 倍长回答，并将 4–6 周周期压到 24 小时内、成本约传统三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:24+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -4028,6 +4163,36 @@
       "relation": null
     },
     {
+      "id": "344761d2cdd9df55",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-reviews/",
+      "title": "The Best Customer Insights Platforms for Your Team",
+      "titleZh": "团队客户洞察平台横评：Listen Labs、Qualtrics、Medallia、UserTesting 对比",
+      "summaryZh": "Listen Labs 的客户洞察平台横评按客户数据、VoC 反馈、评论分析和定性研究四类用途对比，并把自身列为定性研究类首选。文中引用 G2 数据：Qualtrics 的 3,032 条 Market Research 评价中 18 次提到学习曲线陡峭，Medallia 平均实施时间 5 个月，Unwrap 约 $24,000/年起。Listen Labs 称其 AI 主持访谈把 4-6 周研究周期压缩到 24 小时内，受访者网络 50M+、覆盖 45+ 国家。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia",
+        "usertesting"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:09:55+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "1b04a5d2200379ee",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -4250,6 +4415,35 @@
       "itemType": null,
       "publishedAt": "2026-10-22T05:04:06+00:00",
       "discoveredAt": "2026-10-22T08:59:56.976067+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "34c6b0e2a634f4ec",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-recruitment/",
+      "title": "AI Research Recruitment: Speed, Quality, and Reach",
+      "titleZh": "Listen Labs：AI 研究招募的速度、质量与覆盖范围",
+      "summaryZh": "Listen Labs 用同一平台完成 AI 研究招募、AI 主持访谈、分析与交付，研究设计到交付可在 24 小时内完成。验证受访者网络覆盖 50M+ 人、45+ 国家，AI 主持访谈支持 120+ 语言；Quality Guard 以行为匹配、实时欺诈监测和每月最多 3 项研究的参与上限控制质量。Sweetgreen 借此在 300+ 美国门店以原方法三分之一成本扩展研究，周期从数月缩短到数天。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T05:10:12+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -4610,6 +4804,39 @@
       "itemType": null,
       "publishedAt": "2026-10-24T05:04:50+00:00",
       "discoveredAt": "2026-10-24T15:31:22.793456+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d13250540d4281f4",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-user-testing-tools/",
+      "title": "The Best User Testing Tools for Qualitative Insight",
+      "titleZh": "定性洞察最佳用户测试工具对比：Listen Labs、UserTesting、Maze 与 dscout",
+      "summaryZh": "Listen Labs 在定性洞察用户测试工具对比中将自身列为首选，其 AI 主持访谈回答长度达平均 3 倍，50M+ 验证样本库覆盖 45+ 国家和 120+ 语言。平台称 24 小时内出结果，已累计完成超 100 万次 AI 主持访谈，约 15% 的 Fortune 100 采用。对比还提及 UserTesting 的追问式 AI Moderation 截至 2026 年 9 月仍处早期访问。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "可用性测试",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "dscout",
+        "maze"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:15+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -5329,6 +5556,67 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "e9b643ac7c141109",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-kantar-brandz-alternatives/",
+      "title": "The Best Kantar BrandZ Alternatives for Brand Tracking",
+      "titleZh": "Kantar BrandZ 品牌追踪替代方案对比：Listen Labs Pulse 等如何选",
+      "summaryZh": "Listen Labs 将 Pulse 定位为 Kantar BrandZ 的首选品牌追踪替代，称其结合定量 KPI 与开放式访谈、24 小时内交付。Kantar BrandZ 第 21 版覆盖 54 个市场、超 2.2 万个品牌和 460 万次消费者访谈，并对比 Brand Finance、Interbrand、YouGov BrandIndex 等。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:02:59+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "79c22e69ce876063",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-brand-research-platforms/",
+      "title": "The Best Enterprise AI Brand Research Platforms in 2026",
+      "titleZh": "2026 年企业级 AI 品牌研究平台最佳选择：Listen Labs 等厂商的五类工具对比",
+      "summaryZh": "Listen Labs 的 2026 年企业级 AI 品牌研究平台指南把市场分为五类，并将 Listen Labs 列为 AI 主导一手研究首选。其 AI 主持访谈从 50M+ 验证受访者网络招募，覆盖 45+ 国家、120+ 语言，称 24 小时内出结果，传统方式需 4–6 周。Listen Labs 称已运行超 100 万次 AI 访谈。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "市场研究",
+        "Qualtrics",
+        "Ipsos"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-02T05:01:30+00:00",
+      "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
