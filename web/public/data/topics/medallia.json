@@ -3,7 +3,7 @@
   "name": "Medallia",
   "group": "company",
   "definition": "Medallia 的体验与反馈分析产品更新。",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "22164f1907bfe9e3",
@@ -124,6 +124,32 @@
       "itemType": null,
       "publishedAt": "2026-12-03T05:09:55+00:00",
       "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "8572d0d7907f1174",
+      "sourceId": "medallia",
+      "sourceName": "Medallia",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.medallia.com/blog/what-it-means-to-lead-cx/",
+      "title": "How Decathlon, Edenred, and BNP Paribas Are Changing What It Means to Lead CX",
+      "titleZh": "Medallia 巴黎世界巡展：Decathlon、Edenred 和 BNP Paribas 如何改变 CX 领导的内涵",
+      "summaryZh": "在 Medallia 巴黎世界巡展上，Decathlon、Edenred 和 BNP Paribas 的 CX 负责人分享了如何从收集反馈转向把客户智能融入日常业务决策。会议聚焦让客户智能贯穿日常业务决策，而不只停留在反馈收集，并指向 CX 领导方式的变化。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "Medallia"
+      ],
+      "entities": [
+        "medallia"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-03T18:12:23+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

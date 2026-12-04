@@ -3,7 +3,7 @@
   "name": "文本分析 / VOC",
   "group": "field",
   "definition": "用 AI 分析用户反馈、评论、开放题与客服文本。",
-  "count": 25,
+  "count": 26,
   "items": [
     {
       "id": "791883e6a4cafac0",
@@ -318,6 +318,35 @@
       "itemType": null,
       "publishedAt": "2026-10-21T00:00:00+00:00",
       "discoveredAt": "2026-10-22T02:48:12.603494+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "bd95c0a2e23efa07",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/food-beverage-market-research-reddit/",
+      "title": "How to Use Reddit for Food and Beverage Research",
+      "titleZh": "Listen Labs 指南：如何用 Reddit 开展食品饮料研究",
+      "summaryZh": "Listen Labs 给出用 Reddit 做食品饮料研究的流程：先从相关 subreddit 收集消费者原话提炼假设，再用 AI 主持访谈验证。验证招募覆盖 45+ 国家和 120+ 种语言，由 AI 主持访谈与 Research Agent 承担，把传统 4–6 周的周期压缩到 24 小时内。文中提醒 Reddit 偏英语与美国用户，Food and Dining 参与指数仅 74（样本库均值 100）。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T05:02:48+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

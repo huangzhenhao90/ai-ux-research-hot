@@ -1,0 +1,29 @@
+{
+  "id": "4cce32bb7856c02c",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/cpg-qualitative-research-at-scale/",
+  "title": "CPG Qualitative Research at Scale: Keeping Depth Intact",
+  "titleZh": "Listen Labs：CPG 定性研究规模化时如何保持深度",
+  "summaryZh": "Listen Labs 用 AI 主持访谈并行采访数百至数千名消费者，24 小时内交付结果，样本库覆盖 50M+ 受访者、45+ 国家和 120+ 种语言。AI 主持人动态追问使回答长度达平均 3 倍，Quality Guard 监控欺诈与敷衍作答，每人每月限 3 项研究。2026 年 JMIR 快速综述发现，文化细微主题上 AI 与人工分析一致率降至约 30%。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "招募/样本",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-04T05:02:25+00:00",
+  "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

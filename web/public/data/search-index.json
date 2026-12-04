@@ -1,5 +1,5 @@
 {
-  "count": 567,
+  "count": 575,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -169,6 +169,22 @@
       "sourceName": "Product Talk（Teresa Torres）",
       "url": "https://www.producttalk.org/ai-evals-test-harness/",
       "publishedAt": "2026-09-02T13:05:45+00:00"
+    },
+    {
+      "id": "04917d6e3dee8249",
+      "title": "Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks",
+      "titleZh": "研究用3036人信念网络检验五类LLM模拟，同号关联仅恢复28.6%—53.4%",
+      "summaryZh": "一项研究以World Values Survey第七波中国样本的3036名受访者和115项态度为基准，检验五类LLM按人口特征生成的硅基样本。所有模型均过度聚集、模块化更高，与人类网络的问卷域结构对齐更弱，仅恢复28.6%—53.4%的同号显著关联。误差随社会阶层下降而增大，政治文化与政体领域通常最难复现。",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.03791v1",
+      "publishedAt": "2026-12-01T16:00:00+00:00"
     },
     {
       "id": "44e9a0508523dc3d",
@@ -3287,6 +3303,26 @@
       "publishedAt": "2026-10-21T00:00:00+00:00"
     },
     {
+      "id": "bd95c0a2e23efa07",
+      "title": "How to Use Reddit for Food and Beverage Research",
+      "titleZh": "Listen Labs 指南：如何用 Reddit 开展食品饮料研究",
+      "summaryZh": "Listen Labs 给出用 Reddit 做食品饮料研究的流程：先从相关 subreddit 收集消费者原话提炼假设，再用 AI 主持访谈验证。验证招募覆盖 45+ 国家和 120+ 种语言，由 AI 主持访谈与 Research Agent 承担，把传统 4–6 周的周期压缩到 24 小时内。文中提醒 Reddit 偏英语与美国用户，Food and Dining 参与指数仅 74（样本库均值 100）。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/food-beverage-market-research-reddit/",
+      "publishedAt": "2026-12-04T05:02:48+00:00"
+    },
+    {
       "id": "fbf56cc9c0e6b75a",
       "title": "Sánchez, Feijóo, or Abascal? Speaker Attribution and Ideological Congruence in LLM Personas Reading Posts on X of the Leaders of the Three Main Parties of the 29N General Election in Spain",
       "titleZh": "桑切斯、费约还是阿瓦斯卡尔？西班牙 29N 大选三大党领袖 X 帖子的说话者归因与 LLM 角色意识形态一致性",
@@ -3583,6 +3619,24 @@
       "sourceName": "Listen Labs",
       "url": "https://listenlabs.com/articles/concept-testing-retail-products/",
       "publishedAt": "2026-10-20T05:15:18+00:00"
+    },
+    {
+      "id": "756cd95d4a13165c",
+      "title": "A designer’s guide to Dovetail and customer context",
+      "titleZh": "设计师指南：Dovetail 与客户上下文",
+      "summaryZh": "Dovetail 的设计师指南列出四种用客户上下文支撑设计决策的方法。具体包括 Dovetail Digital Twins、connectors、Dovetail MCP 和智能体，并覆盖 Figma、Slack 与代码场景。",
+      "tags": [
+        "方法/实践",
+        "洞察库/ResearchOps",
+        "Agent"
+      ],
+      "entities": [
+        "dovetail"
+      ],
+      "category": "methods",
+      "sourceName": "Dovetail Blog",
+      "url": "https://dovetail.com/blog/designers-guide-customer-context-design-process/",
+      "publishedAt": "2026-12-04T12:00:00+00:00"
     },
     {
       "id": "6ac568861db52457",
@@ -3906,6 +3960,25 @@
       "sourceName": "MAXQDA",
       "url": "https://www.maxqda.com/blogpost/maxqda-24-6-update",
       "publishedAt": "2024-10-22T14:00:58+00:00"
+    },
+    {
+      "id": "4cce32bb7856c02c",
+      "title": "CPG Qualitative Research at Scale: Keeping Depth Intact",
+      "titleZh": "Listen Labs：CPG 定性研究规模化时如何保持深度",
+      "summaryZh": "Listen Labs 用 AI 主持访谈并行采访数百至数千名消费者，24 小时内交付结果，样本库覆盖 50M+ 受访者、45+ 国家和 120+ 种语言。AI 主持人动态追问使回答长度达平均 3 倍，Quality Guard 监控欺诈与敷衍作答，每人每月限 3 项研究。2026 年 JMIR 快速综述发现，文化细微主题上 AI 与人工分析一致率降至约 30%。",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/cpg-qualitative-research-at-scale/",
+      "publishedAt": "2026-12-04T05:02:25+00:00"
     },
     {
       "id": "22e5fba1333dd8db",
@@ -7216,6 +7289,46 @@
       "publishedAt": "2026-03-31T00:00:00+00:00"
     },
     {
+      "id": "f8f1c9eef1c5fb9c",
+      "title": "How Small Banks Can Do Customer Research on a Budget",
+      "titleZh": "Listen Labs：小型银行如何用有限预算做客户研究",
+      "summaryZh": "Listen Labs 提出，社区银行和信用合作社可用免费监管数据、低成本问卷和 AI 主持访谈，在有限预算下完成客户研究。其 AI 主持访谈把传统 4–6 周周期压缩到 24 小时内，智能追问生成的回答约长 3 倍，平台称企业研究成本约为传统方式的三分之一。平台订阅包含平台访问和参与者额度，样本库覆盖 50M+ 已验证受访者、45+ 国家和 120+ 语言。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/affordable-market-research-for-banks/",
+      "publishedAt": "2026-12-04T05:02:38+00:00"
+    },
+    {
+      "id": "e820d0b30d27b224",
+      "title": "Best Collaborative Qualitative Research Software for Teams",
+      "titleZh": "团队协作定性研究软件怎么选：Listen Labs、NVivo、ATLAS.ti 等对比",
+      "summaryZh": "Listen Labs 在团队协作定性研究软件对比中被评为首选，覆盖 50M+ 受访者、45+ 国家和 120+ 语言，AI 主持访谈与自动化分析可在 24 小时内完成。NVivo 实时协作需另购 Collaboration Cloud，ATLAS.ti 需两两合并项目且 Web 版无编码者一致性功能，Dovetail 无编码者一致性流程。",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "转写/编码"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "maxqda",
+        "delve"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-collaborative-qualitative-research-software/",
+      "publishedAt": "2026-12-04T05:02:18+00:00"
+    },
+    {
       "id": "5f44a420e0ac7482",
       "title": "Ipsos releases the 2026 edition of the Ipsos CX Year in Review",
       "titleZh": "发布 2026 版《 CX Year in Review》",
@@ -7739,6 +7852,23 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/bringing-shadow-ai-out-of-the-shadows/",
       "publishedAt": "2026-10-29T12:00:00+00:00"
+    },
+    {
+      "id": "8572d0d7907f1174",
+      "title": "How Decathlon, Edenred, and BNP Paribas Are Changing What It Means to Lead CX",
+      "titleZh": "Medallia 巴黎世界巡展：Decathlon、Edenred 和 BNP Paribas 如何改变 CX 领导的内涵",
+      "summaryZh": "在 Medallia 巴黎世界巡展上，Decathlon、Edenred 和 BNP Paribas 的 CX 负责人分享了如何从收集反馈转向把客户智能融入日常业务决策。会议聚焦让客户智能贯穿日常业务决策，而不只停留在反馈收集，并指向 CX 领导方式的变化。",
+      "tags": [
+        "观点/讨论",
+        "Medallia"
+      ],
+      "entities": [
+        "medallia"
+      ],
+      "category": "opinion",
+      "sourceName": "Medallia",
+      "url": "https://www.medallia.com/blog/what-it-means-to-lead-cx/",
+      "publishedAt": "2026-12-03T18:12:23+00:00"
     },
     {
       "id": "3ce123399ff95fc6",
@@ -8280,6 +8410,25 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "17f4ba7b03676c86",
+      "title": "Telecom Subscriber Research at Scale: The Complete Guide",
+      "titleZh": "Listen Labs：电信用户研究规模化完整指南",
+      "summaryZh": "Listen Labs 的电信用户研究规模化指南称，其 AI 主持访谈覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。持续研究在 24 小时内产出发现，传统周期为四到六周；统一用户身份可关联访谈情绪与账单、客服和网络事件。Quality Guard 实时监控欺诈和低质量回答，并将参与者限制为每月 3 项研究。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/telecom-market-research-at-scale/",
+      "publishedAt": "2026-12-04T05:02:55+00:00"
     },
     {
       "id": "e9b643ac7c141109",

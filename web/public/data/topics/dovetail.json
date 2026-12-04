@@ -3,7 +3,7 @@
   "name": "Dovetail",
   "group": "company",
   "definition": "Dovetail 的洞察库与研究分析产品更新，以及其对研究流程自动化的做法。",
-  "count": 40,
+  "count": 42,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -333,6 +333,33 @@
       "relation": null
     },
     {
+      "id": "756cd95d4a13165c",
+      "sourceId": "dovetail-blog",
+      "sourceName": "Dovetail Blog",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://dovetail.com/blog/designers-guide-customer-context-design-process/",
+      "title": "A designer’s guide to Dovetail and customer context",
+      "titleZh": "设计师指南：Dovetail 与客户上下文",
+      "summaryZh": "Dovetail 的设计师指南列出四种用客户上下文支撑设计决策的方法。具体包括 Dovetail Digital Twins、connectors、Dovetail MCP 和智能体，并覆盖 Figma、Slack 与代码场景。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "洞察库/ResearchOps",
+        "Agent"
+      ],
+      "entities": [
+        "dovetail"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T12:00:00+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "9d138256869b06d0",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -650,6 +677,36 @@
       "itemType": null,
       "publishedAt": "2026-11-01T05:04:33+00:00",
       "discoveredAt": "2026-11-01T14:48:09.206944+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "e820d0b30d27b224",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-collaborative-qualitative-research-software/",
+      "title": "Best Collaborative Qualitative Research Software for Teams",
+      "titleZh": "团队协作定性研究软件怎么选：Listen Labs、NVivo、ATLAS.ti 等对比",
+      "summaryZh": "Listen Labs 在团队协作定性研究软件对比中被评为首选，覆盖 50M+ 受访者、45+ 国家和 120+ 语言，AI 主持访谈与自动化分析可在 24 小时内完成。NVivo 实时协作需另购 Collaboration Cloud，ATLAS.ti 需两两合并项目且 Web 版无编码者一致性功能，Dovetail 无编码者一致性流程。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "转写/编码"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "maxqda",
+        "delve"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T05:02:18+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

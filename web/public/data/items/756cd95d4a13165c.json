@@ -1,0 +1,28 @@
+{
+  "id": "756cd95d4a13165c",
+  "sourceId": "dovetail-blog",
+  "sourceName": "Dovetail Blog",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://dovetail.com/blog/designers-guide-customer-context-design-process/",
+  "title": "A designer’s guide to Dovetail and customer context",
+  "titleZh": "设计师指南：Dovetail 与客户上下文",
+  "summaryZh": "Dovetail 的设计师指南列出四种用客户上下文支撑设计决策的方法。具体包括 Dovetail Digital Twins、connectors、Dovetail MCP 和智能体，并覆盖 Figma、Slack 与代码场景。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "洞察库/ResearchOps",
+    "Agent"
+  ],
+  "entities": [
+    "dovetail"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-04T12:00:00+00:00",
+  "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

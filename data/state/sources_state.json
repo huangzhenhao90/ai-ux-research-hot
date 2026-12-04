@@ -3,7 +3,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -12,25 +12,25 @@
     "etag": null,
     "lastModified": "Wed, 02 Dec 2026 19:05:20 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "medallia": {
-    "etag": "W/\"c7376ada20d2c3ef5569ce4de87f2d24-gzip\"",
-    "lastModified": "Thu, 03 Dec 2026 17:49:45 GMT",
+    "etag": "W/\"a699972eb675bf5803c354266195daad-gzip\"",
+    "lastModified": "Thu, 03 Dec 2026 21:55:02 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "qualtrics": {
-    "etag": "\"1796314465\"",
-    "lastModified": "Thu, 03 Dec 2026 16:14:25 GMT",
+    "etag": "\"1796326995\"",
+    "lastModified": "Thu, 03 Dec 2026 19:43:15 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -45,10 +45,10 @@
     "extra": {}
   },
   "listen-labs": {
-    "etag": "W/\"df666495d9bed8d727c3168801a1c5f7\"",
-    "lastModified": "Thu, 03 Dec 2026 06:12:40 GMT",
+    "etag": "W/\"b22fd067c93594caf40addc770d0e54c\"",
+    "lastModified": "Fri, 04 Dec 2026 05:02:56 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -57,16 +57,16 @@
     "etag": "\"f531bb6459c84b6b3f5ae96a595121d8-gzip\"",
     "lastModified": "Thu, 03 Dec 2026 12:59:23 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "quirkos": {
-    "etag": "W/\"53812-XIbE1AWHF3auw4g+gF7woZIETFw\"",
+    "etag": "W/\"53812-cMi7OvVpKpJ6FJoqjR+H9amC4Lw\"",
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -81,10 +81,10 @@
     "extra": {}
   },
   "surveycto": {
-    "etag": "\"a684a8c883a2edc52a6ec8ee770cae75\"",
-    "lastModified": "Thu, 03 Dec 2026 17:55:32 GMT",
+    "etag": "\"7c80363e5fb9edb2de186cf6c89563ad\"",
+    "lastModified": "Fri, 04 Dec 2026 10:07:34 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -93,7 +93,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -102,7 +102,7 @@
     "etag": "W/\"c24a87eeeb2ab2429209163bd7a75eb8\"",
     "lastModified": "Tue, 01 Dec 2026 18:56:55 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -111,7 +111,7 @@
     "etag": "\"d7e3e7d7e5c6cef4de1b1f752140f1e8-gzip\"",
     "lastModified": "Mon, 30 Nov 2026 15:52:12 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -126,37 +126,37 @@
     "extra": {}
   },
   "cint": {
-    "etag": "W/\"1bc79fa01df175eca95ab5224fa5863d\"",
-    "lastModified": "Thu, 03 Dec 2026 17:00:00 GMT",
+    "etag": "W/\"b3c9097999f52f6261ce6b954b66ffee\"",
+    "lastModified": "Thu, 03 Dec 2026 21:58:07 GMT",
     "firstImportAt": "2026-10-22T01:56:33.161468+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "prodege": {
-    "etag": "W/\"66b1c0b72b87c9a75e40d0ca43300399\"",
-    "lastModified": "Wed, 02 Dec 2026 22:18:20 GMT",
+    "etag": "W/\"8a05f9a877a7119de73da77b571e04f7\"",
+    "lastModified": "Thu, 03 Dec 2026 19:40:24 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "ipsos": {
-    "etag": "W/\"1796318574\"",
-    "lastModified": "Thu, 03 Dec 2026 17:22:54 GMT",
+    "etag": "W/\"1796376369\"",
+    "lastModified": "Fri, 04 Dec 2026 09:26:09 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "aapor": {
-    "etag": "\"13eb53a64281700a9c41b7c43cea8486\"",
-    "lastModified": "Thu, 03 Dec 2026 16:29:22 GMT",
+    "etag": "\"ceeab830212cae4731c4e3466b2a038e\"",
+    "lastModified": "Thu, 03 Dec 2026 22:14:27 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -171,10 +171,10 @@
     "extra": {}
   },
   "testingtime": {
-    "etag": "\"7ad43dd9332cac2c512a73d10ec9e4c7-gzip\"",
+    "etag": "\"7fa7f506b3951703eb82c136d9cded51-gzip\"",
     "lastModified": "Thu, 03 Dec 2026 17:38:26 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -184,7 +184,7 @@
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-12-02T13:38:05.880708+00:00",
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "lastError": "HTTP 403",
     "extra": {}
   },
@@ -192,7 +192,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -238,15 +238,15 @@
     "lastModified": "Wed, 02 Dec 2026 21:06:39 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
-    "consecutiveFailures": 0,
-    "lastError": null,
+    "consecutiveFailures": 1,
+    "lastError": "HTTP 403",
     "extra": {}
   },
   "producttalk": {
-    "etag": "W/\"20e44-XopLutL69iu0SHWHODAVvjGfxDE\"",
+    "etag": "W/\"20e44-6ijoXfo/nM1yU/upHF5LxZ+bC+Y\"",
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -255,7 +255,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -274,7 +274,7 @@
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-11-28T06:47:32.218970+00:00",
-    "consecutiveFailures": 9,
+    "consecutiveFailures": 10,
     "lastError": "HTTP 403",
     "extra": {}
   },
@@ -301,7 +301,7 @@
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-11-17T12:50:23.835182+00:00",
-    "consecutiveFailures": 35,
+    "consecutiveFailures": 36,
     "lastError": "HTTP 404",
     "extra": {}
   },
@@ -310,15 +310,15 @@
     "lastModified": "Fri, 18 Sep 2026 14:58:09 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-10-23T00:55:48.549189+00:00",
-    "consecutiveFailures": 72,
+    "consecutiveFailures": 73,
     "lastError": "HTTP 502",
     "extra": {}
   },
   "usertesting-blog": {
-    "etag": "\"1796313958-gzip\"",
-    "lastModified": "Thu, 03 Dec 2026 16:05:58 GMT",
+    "etag": "\"1796362781-gzip\"",
+    "lastModified": "Fri, 04 Dec 2026 05:39:41 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -327,25 +327,25 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "optimalworkshop-blog": {
     "etag": null,
-    "lastModified": "Thu, 03 Dec 2026 08:07:33 GMT",
+    "lastModified": "Fri, 04 Dec 2026 10:07:49 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "greatquestion-blog": {
-    "etag": "W/\"1667f135c8ed9f0a4ed8e6507867d66c\"",
+    "etag": "W/\"c8dd4552a029b03b5a99c77f8ff359e3\"",
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -361,27 +361,27 @@
   },
   "strella-blog": {
     "etag": null,
-    "lastModified": "Wed, 02 Dec 2026 23:31:18 GMT",
+    "lastModified": "Fri, 04 Dec 2026 10:07:50 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "maze-blog": {
-    "etag": "W/\"2cab214c34b285796ab52e17104da3b9-ssl\"",
+    "etag": "W/\"e8f0348d9eff394f10e8acf91f927069-ssl\"",
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "dscout-people-nerds": {
     "etag": null,
-    "lastModified": "Thu, 03 Dec 2026 17:18:09 GMT",
+    "lastModified": "Fri, 04 Dec 2026 09:50:18 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -390,16 +390,16 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "ur-ai-papers": {
-    "etag": "W/\"26ba439ce0130c02baf1b13f7cd40edd8858ba4131e7b3ef2c60f95fa4d85168\"",
+    "etag": "W/\"f4678f5353e306e04fae594526ac4c506889b709fb19947b1899df9cb518107f\"",
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
+    "lastFetchAt": "2026-12-04T10:07:24.690113+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}

@@ -1,0 +1,26 @@
+{
+  "id": "04917d6e3dee8249",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.03791v1",
+  "title": "Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks",
+  "titleZh": "研究用3036人信念网络检验五类LLM模拟，同号关联仅恢复28.6%—53.4%",
+  "summaryZh": "一项研究以World Values Survey第七波中国样本的3036名受访者和115项态度为基准，检验五类LLM按人口特征生成的硅基样本。所有模型均过度聚集、模块化更高，与人类网络的问卷域结构对齐更弱，仅恢复28.6%—53.4%的同号显著关联。误差随社会阶层下降而增大，政治文化与政体领域通常最难复现。",
+  "reason": "以3036人、115项态度的问卷网络为基准，这项评测给出了五类LLM生成信念网络时可复现与失真的具体差距。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "问卷/定量"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-12-01T16:00:00+00:00",
+  "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "same",
+  "related": []
+}

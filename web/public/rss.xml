@@ -5,7 +5,7 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:55:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:07:24 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
     <item>
@@ -25,6 +25,15 @@
       <description>MeasuringU 对 YouGov 数字孪生白皮书的 90% 一分以内准确率提出质疑，认为该指标会因评分分布集中而高估合成受访者。YouGov 用 OriginalVoices 为 1,008 名经过身份验证的高活跃样本库成员构建数字孪生，报告带评分数据的孪生在 122 个留出实体上 90% 落在一分以内，完全一致为 58%。MeasuringU 指出，五点量表随机作答已有 52% 落在一分以内，恒定猜测可达到 91%，并用 YouGov 的评分规则复核自有数据。</description>
       <category>MeasuringU（Jeff Sauro）</category>
       <category>opinion</category>
+    </item>
+    <item>
+      <title>研究用3036人信念网络检验五类LLM模拟，同号关联仅恢复28.6%—53.4%</title>
+      <link>https://arxiv.org/abs/2612.03791v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.03791v1</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一项研究以World Values Survey第七波中国样本的3036名受访者和115项态度为基准，检验五类LLM按人口特征生成的硅基样本。所有模型均过度聚集、模块化更高，与人类网络的问卷域结构对齐更弱，仅恢复28.6%—53.4%的同号显著关联。误差随社会阶层下降而增大，政治文化与政体领域通常最难复现。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
+      <category>research</category>
     </item>
     <item>
       <title>Listen Labs 面向独立创始人的 AI 客户研究分步指南</title>
@@ -448,15 +457,6 @@
       <description>NN/g 分析 Anthropic 在 2026 年 8 月发布的 AI 原生软件开发生命周期（SDLC）构想，指出它把 UX 简化为引导 AI 生成的后台上下文。文章将其与 Google（2026 年 5 月）和 OpenAI（2025 年 11 月）的类似发布做对比，认为三者细节不同但都把 UX 边缘化。作者提出 UX 还负责发现用户需求、强化团队对构建内容的共同判断，以及在上线前后评估产出，照搬该模型的组织可能失去 AI 上下文所依赖的用户洞察。</description>
       <category>Nielsen Norman Group</category>
       <category>opinion</category>
-    </item>
-    <item>
-      <title>LLM 用户模拟研究：共享偏差不会被模拟器分歧发现</title>
-      <link>https://arxiv.org/abs/2611.01354v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.01354v1</guid>
-      <pubDate>Fri, 30 Oct 2026 16:00:00 GMT</pubDate>
-      <description>一项研究以6个语言模型模拟器在GlobalOpinionQA的60题、12国数据上的分歧作为可靠性信号，检验LLM模拟用户对人类调查估计的可靠性。结果显示，分歧更能识别群组差异，而不能识别单组比例的无效估计，但多个模拟器共有的偏差不会被发现。估计并扣除共享偏差可降低误差，将高分歧比较转交人工复核也能改善判断。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
     </item>
   </channel>
 </rss>

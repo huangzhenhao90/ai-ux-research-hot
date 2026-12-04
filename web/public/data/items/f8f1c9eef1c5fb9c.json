@@ -1,0 +1,29 @@
+{
+  "id": "f8f1c9eef1c5fb9c",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/affordable-market-research-for-banks/",
+  "title": "How Small Banks Can Do Customer Research on a Budget",
+  "titleZh": "Listen Labs：小型银行如何用有限预算做客户研究",
+  "summaryZh": "Listen Labs 提出，社区银行和信用合作社可用免费监管数据、低成本问卷和 AI 主持访谈，在有限预算下完成客户研究。其 AI 主持访谈把传统 4–6 周周期压缩到 24 小时内，智能追问生成的回答约长 3 倍，平台称企业研究成本约为传统方式的三分之一。平台订阅包含平台访问和参与者额度，样本库覆盖 50M+ 已验证受访者、45+ 国家和 120+ 语言。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "问卷/定量",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-04T05:02:38+00:00",
+  "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

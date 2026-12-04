@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 140,
+  "count": 143,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -1061,6 +1061,35 @@
       "itemType": null,
       "publishedAt": "2026-11-05T05:09:09+00:00",
       "discoveredAt": "2026-11-05T11:56:25.802047+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "bd95c0a2e23efa07",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/food-beverage-market-research-reddit/",
+      "title": "How to Use Reddit for Food and Beverage Research",
+      "titleZh": "Listen Labs 指南：如何用 Reddit 开展食品饮料研究",
+      "summaryZh": "Listen Labs 给出用 Reddit 做食品饮料研究的流程：先从相关 subreddit 收集消费者原话提炼假设，再用 AI 主持访谈验证。验证招募覆盖 45+ 国家和 120+ 种语言，由 AI 主持访谈与 Research Agent 承担，把传统 4–6 周的周期压缩到 24 小时内。文中提醒 Reddit 偏英语与美国用户，Food and Dining 参与指数仅 74（样本库均值 100）。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T05:02:48+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2779,6 +2808,34 @@
       "relation": null
     },
     {
+      "id": "f8f1c9eef1c5fb9c",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/affordable-market-research-for-banks/",
+      "title": "How Small Banks Can Do Customer Research on a Budget",
+      "titleZh": "Listen Labs：小型银行如何用有限预算做客户研究",
+      "summaryZh": "Listen Labs 提出，社区银行和信用合作社可用免费监管数据、低成本问卷和 AI 主持访谈，在有限预算下完成客户研究。其 AI 主持访谈把传统 4–6 周周期压缩到 24 小时内，智能追问生成的回答约长 3 倍，平台称企业研究成本约为传统方式的三分之一。平台订阅包含平台访问和参与者额度，样本库覆盖 50M+ 已验证受访者、45+ 国家和 120+ 语言。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T05:02:38+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "f0a8f41670b6dda7",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3482,6 +3539,34 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "17f4ba7b03676c86",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/telecom-market-research-at-scale/",
+      "title": "Telecom Subscriber Research at Scale: The Complete Guide",
+      "titleZh": "Listen Labs：电信用户研究规模化完整指南",
+      "summaryZh": "Listen Labs 的电信用户研究规模化指南称，其 AI 主持访谈覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。持续研究在 24 小时内产出发现，传统周期为四到六周；统一用户身份可关联访谈情绪与账单、客服和网络事件。Quality Guard 实时监控欺诈和低质量回答，并将参与者限制为每月 3 项研究。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T05:02:55+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

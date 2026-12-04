@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 109,
+  "count": 113,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -780,6 +780,35 @@
       "relation": null
     },
     {
+      "id": "bd95c0a2e23efa07",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/food-beverage-market-research-reddit/",
+      "title": "How to Use Reddit for Food and Beverage Research",
+      "titleZh": "Listen Labs 指南：如何用 Reddit 开展食品饮料研究",
+      "summaryZh": "Listen Labs 给出用 Reddit 做食品饮料研究的流程：先从相关 subreddit 收集消费者原话提炼假设，再用 AI 主持访谈验证。验证招募覆盖 45+ 国家和 120+ 种语言，由 AI 主持访谈与 Research Agent 承担，把传统 4–6 周的周期压缩到 24 小时内。文中提醒 Reddit 偏英语与美国用户，Food and Dining 参与指数仅 74（样本库均值 100）。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T05:02:48+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "957f9b37af1d1818",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -857,6 +886,33 @@
       "itemType": null,
       "publishedAt": "2026-11-24T05:09:19+00:00",
       "discoveredAt": "2026-11-24T19:23:45.825561+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "756cd95d4a13165c",
+      "sourceId": "dovetail-blog",
+      "sourceName": "Dovetail Blog",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://dovetail.com/blog/designers-guide-customer-context-design-process/",
+      "title": "A designer’s guide to Dovetail and customer context",
+      "titleZh": "设计师指南：Dovetail 与客户上下文",
+      "summaryZh": "Dovetail 的设计师指南列出四种用客户上下文支撑设计决策的方法。具体包括 Dovetail Digital Twins、connectors、Dovetail MCP 和智能体，并覆盖 Figma、Slack 与代码场景。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "洞察库/ResearchOps",
+        "Agent"
+      ],
+      "entities": [
+        "dovetail"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T12:00:00+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -1027,6 +1083,34 @@
       "itemType": null,
       "publishedAt": "2026-10-30T05:12:09+00:00",
       "discoveredAt": "2026-10-30T14:53:27.331676+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "4cce32bb7856c02c",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/cpg-qualitative-research-at-scale/",
+      "title": "CPG Qualitative Research at Scale: Keeping Depth Intact",
+      "titleZh": "Listen Labs：CPG 定性研究规模化时如何保持深度",
+      "summaryZh": "Listen Labs 用 AI 主持访谈并行采访数百至数千名消费者，24 小时内交付结果，样本库覆盖 50M+ 受访者、45+ 国家和 120+ 种语言。AI 主持人动态追问使回答长度达平均 3 倍，Quality Guard 监控欺诈与敷衍作答，每人每月限 3 项研究。2026 年 JMIR 快速综述发现，文化细微主题上 AI 与人工分析一致率降至约 30%。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T05:02:25+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2678,6 +2762,34 @@
       "itemType": null,
       "publishedAt": "2026-11-14T05:06:31+00:00",
       "discoveredAt": "2026-11-14T11:15:08.397838+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "17f4ba7b03676c86",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/telecom-market-research-at-scale/",
+      "title": "Telecom Subscriber Research at Scale: The Complete Guide",
+      "titleZh": "Listen Labs：电信用户研究规模化完整指南",
+      "summaryZh": "Listen Labs 的电信用户研究规模化指南称，其 AI 主持访谈覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。持续研究在 24 小时内产出发现，传统周期为四到六周；统一用户身份可关联访谈情绪与账单、客服和网络事件。Quality Guard 实时监控欺诈和低质量回答，并将参与者限制为每月 3 项研究。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T05:02:55+00:00",
+      "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

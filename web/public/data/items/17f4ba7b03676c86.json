@@ -1,0 +1,29 @@
+{
+  "id": "17f4ba7b03676c86",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/telecom-market-research-at-scale/",
+  "title": "Telecom Subscriber Research at Scale: The Complete Guide",
+  "titleZh": "Listen Labs：电信用户研究规模化完整指南",
+  "summaryZh": "Listen Labs 的电信用户研究规模化指南称，其 AI 主持访谈覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。持续研究在 24 小时内产出发现，传统周期为四到六周；统一用户身份可关联访谈情绪与账单、客服和网络事件。Quality Guard 实时监控欺诈和低质量回答，并将参与者限制为每月 3 项研究。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "定性分析",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-04T05:02:55+00:00",
+  "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

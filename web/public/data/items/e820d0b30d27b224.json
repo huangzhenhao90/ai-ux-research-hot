@@ -1,0 +1,31 @@
+{
+  "id": "e820d0b30d27b224",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-collaborative-qualitative-research-software/",
+  "title": "Best Collaborative Qualitative Research Software for Teams",
+  "titleZh": "团队协作定性研究软件怎么选：Listen Labs、NVivo、ATLAS.ti 等对比",
+  "summaryZh": "Listen Labs 在团队协作定性研究软件对比中被评为首选，覆盖 50M+ 受访者、45+ 国家和 120+ 语言，AI 主持访谈与自动化分析可在 24 小时内完成。NVivo 实时协作需另购 Collaboration Cloud，ATLAS.ti 需两两合并项目且 Web 版无编码者一致性功能，Dovetail 无编码者一致性流程。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "转写/编码"
+  ],
+  "entities": [
+    "listen-labs",
+    "dovetail",
+    "maxqda",
+    "delve"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-04T05:02:18+00:00",
+  "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
