@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 128,
+  "count": 130,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2042,6 +2042,33 @@
       "relation": null
     },
     {
+      "id": "f9a2a97e29ddd614",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/latana-vs-attest/",
+      "title": "Latana vs. Attest: Choosing the Right Brand Tracker",
+      "titleZh": "Latana vs. Attest：品牌追踪工具如何选择",
+      "summaryZh": "Latana 与 Attest 品牌追踪对比显示，计费不同：Latana 按市场年订阅，Attest 按年度 credits 计费。Latana Essentials 每市场每年 €7,900，合约至少 12 个月；Attest 1 credit 对应 1 题 1 人的回答。Listen Labs Pulse 在同一波次结合连续追踪与开放式定性诊断。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:07:42+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "2f3fd0fb557862ce",
       "sourceId": "jmmr",
       "sourceName": "Journal of Mixed Methods Research",
@@ -2507,6 +2534,32 @@
       "itemType": null,
       "publishedAt": "2026-11-29T05:01:14+00:00",
       "discoveredAt": "2026-11-29T12:59:52.062592+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "04f45043023a3375",
+      "sourceId": "surveycto",
+      "sourceName": "SurveyCTO",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.surveycto.com/data-collection-quality/building-field-apps-guide/",
+      "title": "Building field apps and data systems: a practical guide (+ 4 examples)",
+      "titleZh": "如何构建现场应用与数据系统：实用指南（附 4 个示例）",
+      "summaryZh": "的实用指南讲解如何构建现场应用与数据系统，并附 4 个组织案例。文中说明如何开始搭建自定义现场应用，并展示其他机构如何构建自己的应用与数据系统",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量"
+      ],
+      "entities": [
+        "surveycto"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T20:42:30+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

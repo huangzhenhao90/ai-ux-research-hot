@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 134,
+  "count": 136,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1057,6 +1057,33 @@
       "relation": null
     },
     {
+      "id": "f9a2a97e29ddd614",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/latana-vs-attest/",
+      "title": "Latana vs. Attest: Choosing the Right Brand Tracker",
+      "titleZh": "Latana vs. Attest：品牌追踪工具如何选择",
+      "summaryZh": "Latana 与 Attest 品牌追踪对比显示，计费不同：Latana 按市场年订阅，Attest 按年度 credits 计费。Latana Essentials 每市场每年 €7,900，合约至少 12 个月；Attest 1 credit 对应 1 题 1 人的回答。Listen Labs Pulse 在同一波次结合连续追踪与开放式定性诊断。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:07:42+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "baec63fbf6830c43",
       "sourceId": "quirkos",
       "sourceName": "Quirkos",
@@ -1574,6 +1601,36 @@
       "itemType": null,
       "publishedAt": "2026-10-25T05:04:25+00:00",
       "discoveredAt": "2026-10-25T08:59:22.984155+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "0b77db0203d31ec8",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/benefits-ai-moderated-research/",
+      "title": "The Benefits of AI-Moderated Research at Scale",
+      "titleZh": "Listen Labs 谈 AI 主持访谈规模化研究的优势",
+      "summaryZh": "Listen Labs 阐述 AI 主持访谈规模化研究的优势，称自适应追问让受访者回答长度约为平均值的 3 倍。其将 4–6 周周期压缩至 24 小时内、成本约三分之一，覆盖 50M+ 验证样本、45+ 国家、120+ 语言。试验中 AI 主持访谈每位受访者 128 词，书面开放题 27 词，追问贡献约 80% 差距。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析",
+        "市场研究",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs",
+        "outset"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:05:31+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

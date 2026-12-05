@@ -1,0 +1,27 @@
+{
+  "id": "04f45043023a3375",
+  "sourceId": "surveycto",
+  "sourceName": "SurveyCTO",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.surveycto.com/data-collection-quality/building-field-apps-guide/",
+  "title": "Building field apps and data systems: a practical guide (+ 4 examples)",
+  "titleZh": "如何构建现场应用与数据系统：实用指南（附 4 个示例）",
+  "summaryZh": "的实用指南讲解如何构建现场应用与数据系统，并附 4 个组织案例。文中说明如何开始搭建自定义现场应用，并展示其他机构如何构建自己的应用与数据系统",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "问卷/定量"
+  ],
+  "entities": [
+    "surveycto"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-04T20:42:30+00:00",
+  "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

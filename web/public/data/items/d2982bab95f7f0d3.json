@@ -1,0 +1,27 @@
+{
+  "id": "d2982bab95f7f0d3",
+  "sourceId": "nngroup",
+  "sourceName": "Nielsen Norman Group",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+  "title": "UX Research Cheat Sheet",
+  "titleZh": "发布 UX 研究方法速查表，对应产品开发四个阶段",
+  "summaryZh": "的 UX 研究方法速查表把研究方法与配套活动对应到 Discover、Explore、Test、Listen 四个产品开发阶段。文章说明这些方法与活动并非某一阶段专属，同一方法可用于多个阶段，速查表标注的是它最可能发挥作用的环节，并回应了何时做用户研究这一问题",
+  "reason": "把研究方法按 Discover、Explore、Test、Listen 四阶段做成速查表，团队可据此判断下一步该用哪种方法。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "NN/g"
+  ],
+  "entities": [
+    "nngroup"
+  ],
+  "itemType": "method_or_template",
+  "publishedAt": "2026-12-04T18:00:00+00:00",
+  "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

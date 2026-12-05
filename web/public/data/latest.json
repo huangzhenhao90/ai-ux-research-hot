@@ -1,8 +1,68 @@
 {
-  "generatedAt": "2026-12-04T20:25:39.635018+00:00",
+  "generatedAt": "2026-12-05T06:27:36.493051+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
+    {
+      "date": "2026-12-05",
+      "count": 2,
+      "items": [
+        {
+          "id": "d2982bab95f7f0d3",
+          "sourceId": "nngroup",
+          "sourceName": "Nielsen Norman Group",
+          "venue": null,
+          "tier": "T1",
+          "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "title": "UX Research Cheat Sheet",
+          "titleZh": "发布 UX 研究方法速查表，对应产品开发四个阶段",
+          "summaryZh": "的 UX 研究方法速查表把研究方法与配套活动对应到 Discover、Explore、Test、Listen 四个产品开发阶段。文章说明这些方法与活动并非某一阶段专属，同一方法可用于多个阶段，速查表标注的是它最可能发挥作用的环节，并回应了何时做用户研究这一问题",
+          "reason": "把研究方法按 Discover、Explore、Test、Listen 四阶段做成速查表，团队可据此判断下一步该用哪种方法。",
+          "category": "methods",
+          "tags": [
+            "方法/实践",
+            "NN/g"
+          ],
+          "entities": [
+            "nngroup"
+          ],
+          "itemType": "method_or_template",
+          "publishedAt": "2026-12-04T18:00:00+00:00",
+          "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        },
+        {
+          "id": "58304595711e057e",
+          "sourceId": "listen-labs",
+          "sourceName": "Listen Labs",
+          "venue": null,
+          "tier": "T1",
+          "url": "https://listenlabs.com/articles/machine-learning-qualitative-research/",
+          "title": "How to Use Machine Learning in Qualitative Research",
+          "titleZh": "如何把机器学习用于定性研究，Listen Labs 给出方法分工与复核建议",
+          "summaryZh": "Listen Labs 发布指南，说明机器学习可用于定性研究的设计、转写、初始编码与主题发现，解释与反思仍由研究者负责。文中引用 2026 年 JAMIA Open 的一项研究，称多步 LLM 辅助主题分析框架对人工参照标准达到 100% 精确率与 88% 召回率，人工耗时从约 39 人时、$1,923.73 降至 5 人时、$236.80。文中还引用 JMIR 研究，GPT-5 与 Gemini 2.5 Pro 分别打出 181 和 183 个编码、Krippendorff alpha 为 0.487 和 0.507，人类编码为 138 个、alpha 0.703，作者据此建议由 AI 做初始编码后再做定向人工复核。",
+          "reason": "文中汇总多项近年研究中 LLM 编码一致性与引文保真的数据，可供研究者划定人工复核的比例与范围。",
+          "category": "methods",
+          "tags": [
+            "方法/实践",
+            "定性分析",
+            "转写/编码",
+            "AI 访谈"
+          ],
+          "entities": [
+            "listen-labs"
+          ],
+          "itemType": "tutorial_explainer",
+          "publishedAt": "2026-12-05T05:05:36+00:00",
+          "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "count": 1,

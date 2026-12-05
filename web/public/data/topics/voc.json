@@ -3,7 +3,7 @@
   "name": "文本分析 / VOC",
   "group": "field",
   "definition": "用 AI 分析用户反馈、评论、开放题与客服文本。",
-  "count": 26,
+  "count": 27,
   "items": [
     {
       "id": "791883e6a4cafac0",
@@ -372,6 +372,33 @@
       "itemType": null,
       "publishedAt": "2026-11-21T16:00:00+00:00",
       "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d10f94274d8d1275",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/real-time-brand-perception-ai/",
+      "title": "Real-Time Brand Perception Monitoring: A Complete Guide",
+      "titleZh": "Listen Labs：实时品牌感知监测完整指南",
+      "summaryZh": "Listen Labs 将社交与媒体聆听和 LLM 感知追踪结合，并用 Pulse 以同一甄别问卷重复开放式访谈、把答案转为主题，与现有 KPI 并排呈现。其网络覆盖 45+ 国家、120+ 语言、50M+ 受访者，结果在 24 小时内返回。LLM 提示词宜每周测一次，单条 AI 回答的可靠性仅约 0.01。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:07:30+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

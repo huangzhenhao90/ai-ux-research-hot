@@ -1,0 +1,29 @@
+{
+  "id": "58304595711e057e",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/machine-learning-qualitative-research/",
+  "title": "How to Use Machine Learning in Qualitative Research",
+  "titleZh": "如何把机器学习用于定性研究，Listen Labs 给出方法分工与复核建议",
+  "summaryZh": "Listen Labs 发布指南，说明机器学习可用于定性研究的设计、转写、初始编码与主题发现，解释与反思仍由研究者负责。文中引用 2026 年 JAMIA Open 的一项研究，称多步 LLM 辅助主题分析框架对人工参照标准达到 100% 精确率与 88% 召回率，人工耗时从约 39 人时、$1,923.73 降至 5 人时、$236.80。文中还引用 JMIR 研究，GPT-5 与 Gemini 2.5 Pro 分别打出 181 和 183 个编码、Krippendorff alpha 为 0.487 和 0.507，人类编码为 138 个、alpha 0.703，作者据此建议由 AI 做初始编码后再做定向人工复核。",
+  "reason": "文中汇总多项近年研究中 LLM 编码一致性与引文保真的数据，可供研究者划定人工复核的比例与范围。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "转写/编码",
+    "AI 访谈"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-05T05:05:36+00:00",
+  "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

@@ -5,9 +5,27 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:25:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:27:36 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>如何把机器学习用于定性研究，Listen Labs 给出方法分工与复核建议</title>
+      <link>https://listenlabs.com/articles/machine-learning-qualitative-research/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/machine-learning-qualitative-research/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:05:36 GMT</pubDate>
+      <description>Listen Labs 发布指南，说明机器学习可用于定性研究的设计、转写、初始编码与主题发现，解释与反思仍由研究者负责。文中引用 2026 年 JAMIA Open 的一项研究，称多步 LLM 辅助主题分析框架对人工参照标准达到 100% 精确率与 88% 召回率，人工耗时从约 39 人时、$1,923.73 降至 5 人时、$236.80。文中还引用 JMIR 研究，GPT-5 与 Gemini 2.5 Pro 分别打出 181 和 183 个编码、Krippendorff alpha 为 0.487 和 0.507，人类编码为 138 个、alpha 0.703，作者据此建议由 AI 做初始编码后再做定向人工复核。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
+    <item>
+      <title>发布 UX 研究方法速查表，对应产品开发四个阶段</title>
+      <link>https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
+      <guid isPermaLink="true">https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
+      <description>的 UX 研究方法速查表把研究方法与配套活动对应到 Discover、Explore、Test、Listen 四个产品开发阶段。文章说明这些方法与活动并非某一阶段专属，同一方法可用于多个阶段，速查表标注的是它最可能发挥作用的环节，并回应了何时做用户研究这一问题</description>
+      <category>Nielsen Norman Group</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属</title>
       <link>https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4</link>
@@ -439,24 +457,6 @@
       <description>Listen Labs 发布按架构划分的 AI 消费者模拟工具决策指南，将其分为合成用户、人群模型和基于真人访谈的数字孪生三类。文中引用 Bisbee 等 2024 年发表于 Political Analysis 的研究，称合成受访者可匹配真实调查均值，但方差明显偏低，48% 的回归系数出现显著偏差、32% 符号反转。作者称其 Listen Twins 由真人访谈构建，数秒内返回 100+ 条带推理、原话与置信度的预测答案，并引用 Park 等 2024 年针对 1,052 人的 Stanford 研究，指出访谈构建的智能体达到人类两周重测信度的 83–86%，仅按人口统计提示的为 74%。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>Listen Labs 提供概念测试模板，含甄别问题、量化指标与 Go/Refine/Kill 规则</title>
-      <link>https://listenlabs.com/articles/concept-testing-template/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/concept-testing-template/</guid>
-      <pubDate>Sat, 31 Oct 2026 05:11:39 GMT</pubDate>
-      <description>Listen Labs 提供一套可直接复用的概念测试模板，按甄别、刺激展示、量化评分、开放题和 Go/Refine/Kill 规则五个步骤组织。模板用 5 点量表测量吸引力、相关性、独特性、可信度、购买意愿和价格感知，并以 top-2-box 作为主要 KPI。文章建议在测试 6 个以上概念或评分趋同时改用 MaxDiff，并用 AI 主持访谈追问每个评分背后的原因。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
-    </item>
-    <item>
-      <title>NN/g 解读 UX 在 Anthropic 智能体软件工厂中的角色</title>
-      <link>https://www.nngroup.com/articles/ux-agentic-software-factories/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
-      <guid isPermaLink="true">https://www.nngroup.com/articles/ux-agentic-software-factories/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
-      <pubDate>Fri, 30 Oct 2026 17:00:00 GMT</pubDate>
-      <description>NN/g 分析 Anthropic 在 2026 年 8 月发布的 AI 原生软件开发生命周期（SDLC）构想，指出它把 UX 简化为引导 AI 生成的后台上下文。文章将其与 Google（2026 年 5 月）和 OpenAI（2025 年 11 月）的类似发布做对比，认为三者细节不同但都把 UX 边缘化。作者提出 UX 还负责发现用户需求、强化团队对构建内容的共同判断，以及在上线前后评估产出，照搬该模型的组织可能失去 AI 上下文所依赖的用户洞察。</description>
-      <category>Nielsen Norman Group</category>
-      <category>opinion</category>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 37,
+  "count": 44,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -79,6 +79,32 @@
       "relation": "different"
     },
     {
+      "id": "d2982bab95f7f0d3",
+      "sourceId": "nngroup",
+      "sourceName": "Nielsen Norman Group",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "UX Research Cheat Sheet",
+      "titleZh": "发布 UX 研究方法速查表，对应产品开发四个阶段",
+      "summaryZh": "的 UX 研究方法速查表把研究方法与配套活动对应到 Discover、Explore、Test、Listen 四个产品开发阶段。文章说明这些方法与活动并非某一阶段专属，同一方法可用于多个阶段，速查表标注的是它最可能发挥作用的环节，并回应了何时做用户研究这一问题",
+      "reason": "把研究方法按 Discover、Explore、Test、Listen 四阶段做成速查表，团队可据此判断下一步该用哪种方法。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "NN/g"
+      ],
+      "entities": [
+        "nngroup"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-04T18:00:00+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "20fc3a8502bdcf4b",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -127,6 +153,34 @@
       "status": "listed",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "58304595711e057e",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/machine-learning-qualitative-research/",
+      "title": "How to Use Machine Learning in Qualitative Research",
+      "titleZh": "如何把机器学习用于定性研究，Listen Labs 给出方法分工与复核建议",
+      "summaryZh": "Listen Labs 发布指南，说明机器学习可用于定性研究的设计、转写、初始编码与主题发现，解释与反思仍由研究者负责。文中引用 2026 年 JAMIA Open 的一项研究，称多步 LLM 辅助主题分析框架对人工参照标准达到 100% 精确率与 88% 召回率，人工耗时从约 39 人时、$1,923.73 降至 5 人时、$236.80。文中还引用 JMIR 研究，GPT-5 与 Gemini 2.5 Pro 分别打出 181 和 183 个编码、Krippendorff alpha 为 0.487 和 0.507，人类编码为 138 个、alpha 0.703，作者据此建议由 AI 做初始编码后再做定向人工复核。",
+      "reason": "文中汇总多项近年研究中 LLM 编码一致性与引文保真的数据，可供研究者划定人工复核的比例与范围。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "转写/编码",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-05T05:05:36+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "04de6ce80b992b6a",
@@ -203,6 +257,33 @@
       "itemType": null,
       "publishedAt": "2026-12-03T17:00:00+00:00",
       "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d10f94274d8d1275",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/real-time-brand-perception-ai/",
+      "title": "Real-Time Brand Perception Monitoring: A Complete Guide",
+      "titleZh": "Listen Labs：实时品牌感知监测完整指南",
+      "summaryZh": "Listen Labs 将社交与媒体聆听和 LLM 感知追踪结合，并用 Pulse 以同一甄别问卷重复开放式访谈、把答案转为主题，与现有 KPI 并排呈现。其网络覆盖 45+ 国家、120+ 语言、50M+ 受访者，结果在 24 小时内返回。LLM 提示词宜每周测一次，单条 AI 回答的可靠性仅约 0.01。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:07:30+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -426,6 +507,61 @@
       "relation": null
     },
     {
+      "id": "f9a2a97e29ddd614",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/latana-vs-attest/",
+      "title": "Latana vs. Attest: Choosing the Right Brand Tracker",
+      "titleZh": "Latana vs. Attest：品牌追踪工具如何选择",
+      "summaryZh": "Latana 与 Attest 品牌追踪对比显示，计费不同：Latana 按市场年订阅，Attest 按年度 credits 计费。Latana Essentials 每市场每年 €7,900，合约至少 12 个月；Attest 1 credit 对应 1 题 1 人的回答。Listen Labs Pulse 在同一波次结合连续追踪与开放式定性诊断。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:07:42+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "afe1e6055a1550aa",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-research-travel-sector/",
+      "title": "Travel Brand Research: How to Understand Traveler Choices",
+      "titleZh": "Listen Labs 旅行品牌研究：如何理解旅行者的选择",
+      "summaryZh": "Listen Labs 用 MaxDiff 和 AI 主持访谈测量旅行者的认知、信任、差异化、考虑、偏好与忠诚。其验证网络覆盖 50M+ 受访者、45+ 国家和 120+ 语言，称可在 24 小时内交付一手品牌研究报告。YouGov BrandIndex 2026 美国酒店数据显示，Marriott 与 Hilton 的考虑度差距不足半个百分点。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "AI 访谈",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:07:37+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "a588dd6c472596bf",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -530,6 +666,62 @@
       "itemType": null,
       "publishedAt": "2026-12-03T05:10:24+00:00",
       "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "0b77db0203d31ec8",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/benefits-ai-moderated-research/",
+      "title": "The Benefits of AI-Moderated Research at Scale",
+      "titleZh": "Listen Labs 谈 AI 主持访谈规模化研究的优势",
+      "summaryZh": "Listen Labs 阐述 AI 主持访谈规模化研究的优势，称自适应追问让受访者回答长度约为平均值的 3 倍。其将 4–6 周周期压缩至 24 小时内、成本约三分之一，覆盖 50M+ 验证样本、45+ 国家、120+ 语言。试验中 AI 主持访谈每位受访者 128 词，书面开放题 27 词，追问贡献约 80% 差距。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析",
+        "市场研究",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs",
+        "outset"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:05:31+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "04f45043023a3375",
+      "sourceId": "surveycto",
+      "sourceName": "SurveyCTO",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.surveycto.com/data-collection-quality/building-field-apps-guide/",
+      "title": "Building field apps and data systems: a practical guide (+ 4 examples)",
+      "titleZh": "如何构建现场应用与数据系统：实用指南（附 4 个示例）",
+      "summaryZh": "的实用指南讲解如何构建现场应用与数据系统，并附 4 个组织案例。文中说明如何开始搭建自定义现场应用，并展示其他机构如何构建自己的应用与数据系统",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量"
+      ],
+      "entities": [
+        "surveycto"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-04T20:42:30+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

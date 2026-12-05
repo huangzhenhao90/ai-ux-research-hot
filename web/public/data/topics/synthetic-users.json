@@ -3,7 +3,7 @@
   "name": "合成用户",
   "group": "field",
   "definition": "合成受访者、虚拟用户与数字孪生在研究中的用法与效度争论。",
-  "count": 111,
+  "count": 112,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2521,6 +2521,34 @@
       "itemType": null,
       "publishedAt": "2026-10-22T16:00:00+00:00",
       "discoveredAt": "2026-10-26T09:49:34.325402+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "afe1e6055a1550aa",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-research-travel-sector/",
+      "title": "Travel Brand Research: How to Understand Traveler Choices",
+      "titleZh": "Listen Labs 旅行品牌研究：如何理解旅行者的选择",
+      "summaryZh": "Listen Labs 用 MaxDiff 和 AI 主持访谈测量旅行者的认知、信任、差异化、考虑、偏好与忠诚。其验证网络覆盖 50M+ 受访者、45+ 国家和 120+ 语言，称可在 24 小时内交付一手品牌研究报告。YouGov BrandIndex 2026 美国酒店数据显示，Marriott 与 Hilton 的考虑度差距不足半个百分点。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "AI 访谈",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-05T05:07:37+00:00",
+      "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
