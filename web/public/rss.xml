@@ -5,7 +5,7 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:30:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:56:14 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
     <item>
@@ -34,6 +34,15 @@
       <description>作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使用 AI，但仅 46% 愿意信任它，66% 会不核对就依赖其输出，56% 已因 AI 生成内容犯错。</description>
       <category>UX Collective</category>
       <category>opinion</category>
+    </item>
+    <item>
+      <title>MarketingSynth 用 1,051 份真人问卷锚定并校准合成营销受众</title>
+      <link>https://arxiv.org/abs/2612.05544v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05544v1</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>研究构建 MarketingSynth，将 1,051 份真人问卷与两种多模态 LLM 的合成受众匹配，检验真人数据在画像锚定、回答过程分析和群体校准中的作用。行为属性可显著提升个体拟合度，中间构念有助于诊断过程保真度，25—200 个真人样本即可校准群体估计。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
+      <category>research</category>
     </item>
     <item>
       <title>MeasuringU 对比 YouGov 数字孪生：不同指标暴露同样问题</title>
@@ -448,15 +457,6 @@
       <description>一项情景研究通过157名参与者评估12种人-LLM对话研究场景，考察数据匿名化、数据留存、模型训练、数据访问及同意机制如何影响参与意愿。结果显示，匿名化和追加同意会提高参与意愿，无限期留存会降低参与意愿，舒适度、实用性与安全感完全中介参与意愿。</description>
       <category>ur-ai-papers（用户与交互 AI 论文库）</category>
       <category>research</category>
-    </item>
-    <item>
-      <title>Listen Labs 按三种架构梳理 AI 消费者模拟工具的选型与可信度边界</title>
-      <link>https://listenlabs.com/articles/best-ai-consumer-simulation-tools/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/best-ai-consumer-simulation-tools/</guid>
-      <pubDate>Sat, 31 Oct 2026 05:16:28 GMT</pubDate>
-      <description>Listen Labs 发布按架构划分的 AI 消费者模拟工具决策指南，将其分为合成用户、人群模型和基于真人访谈的数字孪生三类。文中引用 Bisbee 等 2024 年发表于 Political Analysis 的研究，称合成受访者可匹配真实调查均值，但方差明显偏低，48% 的回归系数出现显著偏差、32% 符号反转。作者称其 Listen Twins 由真人访谈构建，数秒内返回 100+ 条带推理、原话与置信度的预测答案，并引用 Park 等 2024 年针对 1,052 人的 Stanford 研究，指出访谈构建的智能体达到人类两周重测信度的 83–86%，仅按人口统计提示的为 74%。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
     </item>
   </channel>
 </rss>

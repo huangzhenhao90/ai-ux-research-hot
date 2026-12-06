@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 136,
+  "count": 137,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2732,6 +2732,38 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "6dc440520fab9434",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-yougov-brandindex-competitors/",
+      "title": "Top YouGov BrandIndex Competitors and Alternatives in 2026",
+      "titleZh": "2026 年 YouGov BrandIndex 的主要竞争对手与替代方案",
+      "summaryZh": "Listen Labs 在 2026 年 YouGov BrandIndex 替代方案盘点中将 Listen Labs Pulse 列为推荐选择，称其能在同一波次解释品牌 KPI 变化。文章把竞品分为问卷型品牌追踪、社交聆听与 AI 主持访谈三类，涵盖 Kantar、Qualtrics、Latana、Tracksuit、Attest 及 Brandwatch、Meltwater 等。Listen Labs 称其 50M+ 验证受访者网络可在 24 小时内交付结果，Pulse 可与 Qualtrics、Decipher 集成。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "问卷/定量",
+        "市场研究",
+        "Qualtrics",
+        "Kantar"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "kantar"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-06T05:15:43+00:00",
+      "discoveredAt": "2026-12-06T12:56:14.737963+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

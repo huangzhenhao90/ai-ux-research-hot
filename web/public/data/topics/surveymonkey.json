@@ -3,7 +3,7 @@
   "name": "SurveyMonkey",
   "group": "company",
   "definition": "SurveyMonkey 的问卷产品 AI 能力与自助研究工具更新。",
-  "count": 20,
+  "count": 21,
   "items": [
     {
       "id": "50253980458a8a3a",
@@ -120,6 +120,38 @@
       "itemType": null,
       "publishedAt": "2026-11-02T05:05:46+00:00",
       "discoveredAt": "2026-11-02T17:55:39.509478+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "595e8db155213ac1",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/measure-customer-brand-perception/",
+      "title": "How to Measure Customer Brand Perception",
+      "titleZh": "Listen Labs 如何衡量客户品牌感知",
+      "summaryZh": "Listen Labs 用定量 KPI 加开放式对话衡量品牌感知，并推荐 Listen Labs Pulse 同波次呈现趋势与原因。其 AI 主持访谈可同时运行数百场对话，将 4–6 周研究周期压缩到不到 24 小时。覆盖品牌追踪、社交聆听、定性访谈，Pulse 可与 Qualtrics、Decipher 集成。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "定性分析",
+        "AI 访谈",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "surveymonkey",
+        "kantar"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-06T05:15:51+00:00",
+      "discoveredAt": "2026-12-06T12:56:14.737963+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

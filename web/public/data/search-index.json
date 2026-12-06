@@ -1,5 +1,5 @@
 {
-  "count": 582,
+  "count": 588,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -797,6 +797,24 @@
       "sourceName": "dscout People Nerds",
       "url": "https://dscout.com/people-nerds/synthetic-users-digital-twins-definitions-risks-use-cases",
       "publishedAt": "2026-10-06T16:00:00+00:00"
+    },
+    {
+      "id": "6ee3db77e2a2f70a",
+      "title": "MarketingSynth：面向营销研究的合成受众锚定与校准",
+      "titleZh": "MarketingSynth 用 1,051 份真人问卷锚定并校准合成营销受众",
+      "summaryZh": "研究构建 MarketingSynth，将 1,051 份真人问卷与两种多模态 LLM 的合成受众匹配，检验真人数据在画像锚定、回答过程分析和群体校准中的作用。行为属性可显著提升个体拟合度，中间构念有助于诊断过程保真度，25—200 个真人样本即可校准群体估计。",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量",
+        "市场研究",
+        "多模态"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05544v1",
+      "publishedAt": "2026-12-02T16:00:00+00:00"
     },
     {
       "id": "2c3589f8866e2765",
@@ -4137,6 +4155,46 @@
       "publishedAt": "2025-11-26T05:49:55+00:00"
     },
     {
+      "id": "6df7d319ac71ef84",
+      "title": "How to Scale Brand Tracking With AI",
+      "titleZh": "Listen Labs 如何用 AI 扩展品牌追踪",
+      "summaryZh": "Listen Labs 用 Pulse 把品牌追踪 KPI 问题与 AI 主持访谈放在同一波次，以 Quality Guard 保障样本质量。Pulse 可与 Qualtrics、Decipher 集成，指标可回溯到访谈。Quality Guard 限制每人每月最多 3 项研究，覆盖 50M+ 受访者和 45+ 国家。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "AI 访谈",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/scaling-brand-tracking-with-ai/",
+      "publishedAt": "2026-12-06T05:16:01+00:00"
+    },
+    {
+      "id": "bc6f964fd6924062",
+      "title": "Enterprise User Testing: A Complete Guide",
+      "titleZh": "Listen Labs 企业用户测试完全指南",
+      "summaryZh": "Listen Labs 的企业用户测试指南提出，按管理员、经理、分析师和一线员工分别设计任务，并端到端覆盖跨角色与系统集成的工作流。其 AI 主持访谈可针对角色调整追问，称能把传统 4–6 周研究周期压缩到 24 小时内，并以 50M+ 验证受访者网络、Quality Guard 和 SOC 2 Type II 等四项认证支持企业级招募与质量控制。",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "user-interviews"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/user-testing-enterprise-software/",
+      "publishedAt": "2026-12-06T05:15:30+00:00"
+    },
+    {
       "id": "c2773b9485ddb172",
       "title": "Market Research Platform Pricing: What You’ll Pay",
       "titleZh": "市场研究平台定价：2026 年四类收费模式与总拥有成本",
@@ -4472,6 +4530,24 @@
       "sourceName": "Ipsos",
       "url": "https://www.ipsos.com/en/ipsos-launches-its-new-creative-assessment-solution-creativespark-ipsosdigital-platform",
       "publishedAt": "2026-10-08T13:12:29+00:00"
+    },
+    {
+      "id": "43b63404991b92f6",
+      "title": "Voice of Customer vs. Customer Research: Key Differences",
+      "titleZh": "Listen Labs 解析 VoC 与客户研究的关键区别",
+      "summaryZh": "Listen Labs 发文对比 VoC 与客户研究，并称 Pulse 与 AI 主持访谈可在同一系统支持持续监测与客户研究。文章区分 VoC 持续追踪触点反馈、客户研究通过设计研究解释行为原因，并指出仅有 27% 的 VoC 与 CX 测量团队能及时传达洞察。Listen Labs 称其将研究环节从传统 4-6 周缩短到不足 24 小时。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/voice-of-customer-vs-research/",
+      "publishedAt": "2026-12-06T05:15:34+00:00"
     },
     {
       "id": "b5cb440b2e550108",
@@ -5360,6 +5436,29 @@
       "sourceName": "International Journal of Market Research",
       "url": "https://journals.sagepub.com/doi/abs/10.1177/14707853261483762?ai=2b4&mi=ehikzz&af=R",
       "publishedAt": "2026-08-24T07:29:35+00:00"
+    },
+    {
+      "id": "595e8db155213ac1",
+      "title": "How to Measure Customer Brand Perception",
+      "titleZh": "Listen Labs 如何衡量客户品牌感知",
+      "summaryZh": "Listen Labs 用定量 KPI 加开放式对话衡量品牌感知，并推荐 Listen Labs Pulse 同波次呈现趋势与原因。其 AI 主持访谈可同时运行数百场对话，将 4–6 周研究周期压缩到不到 24 小时。覆盖品牌追踪、社交聆听、定性访谈，Pulse 可与 Qualtrics、Decipher 集成。",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "定性分析",
+        "AI 访谈",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "surveymonkey",
+        "kantar"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/measure-customer-brand-perception/",
+      "publishedAt": "2026-12-06T05:15:51+00:00"
     },
     {
       "id": "f9a2a97e29ddd614",
@@ -8539,6 +8638,29 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "6dc440520fab9434",
+      "title": "Top YouGov BrandIndex Competitors and Alternatives in 2026",
+      "titleZh": "2026 年 YouGov BrandIndex 的主要竞争对手与替代方案",
+      "summaryZh": "Listen Labs 在 2026 年 YouGov BrandIndex 替代方案盘点中将 Listen Labs Pulse 列为推荐选择，称其能在同一波次解释品牌 KPI 变化。文章把竞品分为问卷型品牌追踪、社交聆听与 AI 主持访谈三类，涵盖 Kantar、Qualtrics、Latana、Tracksuit、Attest 及 Brandwatch、Meltwater 等。Listen Labs 称其 50M+ 验证受访者网络可在 24 小时内交付结果，Pulse 可与 Qualtrics、Decipher 集成。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "问卷/定量",
+        "市场研究",
+        "Qualtrics",
+        "Kantar"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "kantar"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-yougov-brandindex-competitors/",
+      "publishedAt": "2026-12-06T05:15:43+00:00"
     },
     {
       "id": "17f4ba7b03676c86",

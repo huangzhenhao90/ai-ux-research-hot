@@ -1,0 +1,28 @@
+{
+  "id": "43b63404991b92f6",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/voice-of-customer-vs-research/",
+  "title": "Voice of Customer vs. Customer Research: Key Differences",
+  "titleZh": "Listen Labs 解析 VoC 与客户研究的关键区别",
+  "summaryZh": "Listen Labs 发文对比 VoC 与客户研究，并称 Pulse 与 AI 主持访谈可在同一系统支持持续监测与客户研究。文章区分 VoC 持续追踪触点反馈、客户研究通过设计研究解释行为原因，并指出仅有 27% 的 VoC 与 CX 测量团队能及时传达洞察。Listen Labs 称其将研究环节从传统 4-6 周缩短到不足 24 小时。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "洞察库/ResearchOps"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-06T05:15:34+00:00",
+  "discoveredAt": "2026-12-06T12:56:14.737963+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

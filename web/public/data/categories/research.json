@@ -3,7 +3,7 @@
   "label": "论文",
   "section": "研究与证据",
   "commentary": false,
-  "count": 124,
+  "count": 125,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -481,6 +481,33 @@
       "itemType": "research_paper",
       "publishedAt": "2026-11-02T16:00:00+00:00",
       "discoveredAt": "2026-11-04T11:54:10.721486+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "6ee3db77e2a2f70a",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.05544v1",
+      "title": "MarketingSynth：面向营销研究的合成受众锚定与校准",
+      "titleZh": "MarketingSynth 用 1,051 份真人问卷锚定并校准合成营销受众",
+      "summaryZh": "研究构建 MarketingSynth，将 1,051 份真人问卷与两种多模态 LLM 的合成受众匹配，检验真人数据在画像锚定、回答过程分析和群体校准中的作用。行为属性可显著提升个体拟合度，中间构念有助于诊断过程保真度，25—200 个真人样本即可校准群体估计。",
+      "reason": "研究用 1,051 份真人问卷对照两种多模态 LLM，指出 25—200 个真人样本即可校准合成受众的群体估计。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量",
+        "市场研究",
+        "多模态"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "discoveredAt": "2026-12-06T12:56:14.737963+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
