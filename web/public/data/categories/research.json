@@ -3,7 +3,7 @@
   "label": "论文",
   "section": "研究与证据",
   "commentary": false,
-  "count": 125,
+  "count": 130,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -158,6 +158,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "different"
+    },
+    {
+      "id": "8368e80700f61f55",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.04885v1",
+      "title": "当LLMs代表群体发声：合成调查回答中的人口统计误表征",
+      "titleZh": "3个LLM模拟群体调查回答出现人口统计误表征，准确性不及直接采用总体平均值",
+      "summaryZh": "一项研究以10份美加高质量问卷为基准，在7个议题上用3个LLM及人物提示模拟不同人口群体，并比较回答准确性与群体差异。结果显示，模型结果甚至不及直接采用总体平均值，对低教育、低收入、无业及少数族裔的偏差更大。模型会压缩或夸大群体差异，且不同模型的扭曲方向不一，难以可靠识别哪些群体真正存在分化。",
+      "reason": "该研究以10份问卷和7个议题为基准，对比了3个LLM在模拟不同人口群体时出现的偏差，可供设计合成受访者流程时参考。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "same"
     },
     {
       "id": "4fa629ed25afa131",
@@ -335,6 +360,32 @@
       "relation": "same"
     },
     {
+      "id": "cd57dcadd63c00b3",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.06451v1",
+      "title": "理解隐私研究中人类与合成参与者之间的差异",
+      "titleZh": "研究比较 LLM 合成参与者与真人在隐私研究中的回答差异",
+      "summaryZh": "一项研究用 130 个经过参与者匹配的智能体，在 5 个模型和 3 种人物设定下，比较 LLM 合成受众与真人在隐私研究中的回答分布、处理效应和结构关系。结果显示，总体上分布拟合良好，并不保证个体、行为或结构层面的忠实；部分配置虽然复现了效应方向，却扭曲了效应幅度。真人基准中的 4 项效应均不显著，作者因此认为，合成受众应按具体实证主张逐一验证，不能作为真人的通用替代。",
+      "reason": "研究把合成受众的忠实度分成分布、处理效应与结构关系三层来检验，为在替代真人样本前应先验证哪些维度提供了可迁移思路。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "研究伦理",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "same"
+    },
+    {
       "id": "c60ac6e5eded514d",
       "sourceId": "ur-ai-papers",
       "sourceName": "arXiv",
@@ -508,7 +559,7 @@
       "itemType": "research_paper",
       "publishedAt": "2026-12-02T16:00:00+00:00",
       "discoveredAt": "2026-12-06T12:56:14.737963+00:00",
-      "status": "selected",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },
@@ -1219,6 +1270,34 @@
       "relation": null
     },
     {
+      "id": "5036e0b9f114cb8a",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.07051v1",
+      "title": "将AI辅助编码追溯至多模态访谈证据：ChromaScribe的可用性研究",
+      "titleZh": "ChromaScribe 可用性研究：将 AI 辅助编码追溯至多模态访谈证据",
+      "summaryZh": "ChromaScribe 的可用性研究让 21 名定性研究者用颜色编码、跨访谈可视化编码和音文溯源分析多模态访谈。研究发现其支持探索、比较与协作，但可视复杂度、学习成本、不确定性解释和数据治理仍待改善。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "定性分析",
+        "转写/编码",
+        "多模态",
+        "可用性测试",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-03T16:00:00+00:00",
+      "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "706403dd4b30e52f",
       "sourceId": "nngroup",
       "sourceName": "Nielsen Norman Group",
@@ -1565,6 +1644,31 @@
       "itemType": null,
       "publishedAt": "2026-10-29T16:00:00+00:00",
       "discoveredAt": "2026-11-02T17:55:39.509478+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "8a4093c7f455861b",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "Journal of Interactive Marketing",
+      "venue": "Journal of Interactive Marketing",
+      "tier": "T2",
+      "url": "https://doi.org/10.1177/10949968261516477",
+      "title": "EXPRESS：面向机器的营销：AI智能体如何响应促销线索",
+      "titleZh": "EXPRESS：面向机器的营销：AI 智能体如何响应促销线索",
+      "summaryZh": "Agentyx 环境中的重复选择实验覆盖 6 个 AI 模型、8 类商品和 7 种促销线索；视觉促销线索多降低商品被选概率，结构化文本的效应更分化且常为正面。其中社会证明尤为明显，位置也影响选择，而低价、高评分和更多评论的效应最稳定。这表明 AI 智能体已成为区别于真人的商业影响对象。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "Agent",
+        "市场研究"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2944,6 +3048,32 @@
       "itemType": null,
       "publishedAt": "2026-10-08T09:52:41+00:00",
       "discoveredAt": "2026-10-22T04:46:35.751493+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "df21fbeae299d9f5",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/influential-women-values-shaping-consumer-decisions",
+      "title": "Influential Women: The Values Shaping Consumer Decisions",
+      "titleZh": "《Influential Women》：塑造消费决策的价值观",
+      "summaryZh": "《Influential Women》聚焦有影响力女性消费选择，关注自信、福祉、可持续性与对有意义体验的追求如何重塑 43 个市场的消费者行为。这些价值观正在影响消费决策",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-07T08:30:00+00:00",
+      "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -1,0 +1,26 @@
+{
+  "id": "8368e80700f61f55",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.04885v1",
+  "title": "当LLMs代表群体发声：合成调查回答中的人口统计误表征",
+  "titleZh": "3个LLM模拟群体调查回答出现人口统计误表征，准确性不及直接采用总体平均值",
+  "summaryZh": "一项研究以10份美加高质量问卷为基准，在7个议题上用3个LLM及人物提示模拟不同人口群体，并比较回答准确性与群体差异。结果显示，模型结果甚至不及直接采用总体平均值，对低教育、低收入、无业及少数族裔的偏差更大。模型会压缩或夸大群体差异，且不同模型的扭曲方向不一，难以可靠识别哪些群体真正存在分化。",
+  "reason": "该研究以10份问卷和7个议题为基准，对比了3个LLM在模拟不同人口群体时出现的偏差，可供设计合成受访者流程时参考。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "问卷/定量"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-12-02T16:00:00+00:00",
+  "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "same",
+  "related": []
+}

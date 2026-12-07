@@ -1,0 +1,27 @@
+{
+  "id": "84783edcd1d7ca56",
+  "sourceId": "ipsos",
+  "sourceName": "Ipsos",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.ipsos.com/en/regenerative-segmentation-insight-ecosystem-never-expires",
+  "title": "Regenerative Segmentation: the Insight Ecosystem That Never Expires",
+  "titleZh": "的 Regenerative Segmentation：永不过期的洞察生态",
+  "summaryZh": "的 Regenerative Segmentation 将持久的人类动机、持续市场信号与 AI 驱动的激活结合，让消费者理解随时间保持相关。传统细分面向变化较慢的世界，它则以持续信号更新洞察。其目标是构建不过期的洞察生态",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究"
+  ],
+  "entities": [
+    "ipsos"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-07T11:55:10+00:00",
+  "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

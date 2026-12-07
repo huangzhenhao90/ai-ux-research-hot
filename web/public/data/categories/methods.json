@@ -3,7 +3,7 @@
   "label": "方法",
   "section": "方法与实践",
   "commentary": true,
-  "count": 236,
+  "count": 238,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -4900,6 +4900,29 @@
       "relation": null
     },
     {
+      "id": "9cd3aac795309a32",
+      "sourceId": "producttalk",
+      "sourceName": "Product Talk（Teresa Torres）",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+      "title": "Chs. 14 & 15: Start Small and Iterate",
+      "titleZh": "《Continuous Discovery Habits》读书会第 14、15 章：从小处着手并迭代",
+      "summaryZh": "Continuous Discovery Habits 读书会进入最后一个月，本月阅读第 14、15 章，主题是从小处着手并迭代。配套指南包含约 18 分钟阅读、个人与团队反思问题，以及 45 分钟旅程地图和 30 分钟“从小处着手”行动计划。文章回顾过去一年学习，并建议选一个持续发现习惯，在两周内迈出最小一步。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "e6726e31ce1ebf6b",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -6151,6 +6174,32 @@
       "itemType": null,
       "publishedAt": "2026-08-20T19:53:22+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "84783edcd1d7ca56",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/regenerative-segmentation-insight-ecosystem-never-expires",
+      "title": "Regenerative Segmentation: the Insight Ecosystem That Never Expires",
+      "titleZh": "的 Regenerative Segmentation：永不过期的洞察生态",
+      "summaryZh": "的 Regenerative Segmentation 将持久的人类动机、持续市场信号与 AI 驱动的激活结合，让消费者理解随时间保持相关。传统细分面向变化较慢的世界，它则以持续信号更新洞察。其目标是构建不过期的洞察生态",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-07T11:55:10+00:00",
+      "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

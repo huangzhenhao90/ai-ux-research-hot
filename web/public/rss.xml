@@ -5,7 +5,7 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:42:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:28:52 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
     <item>
@@ -36,11 +36,11 @@
       <category>opinion</category>
     </item>
     <item>
-      <title>MarketingSynth 用 1,051 份真人问卷锚定并校准合成营销受众</title>
-      <link>https://arxiv.org/abs/2612.05544v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.05544v1</guid>
+      <title>3个LLM模拟群体调查回答出现人口统计误表征，准确性不及直接采用总体平均值</title>
+      <link>https://arxiv.org/abs/2612.04885v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.04885v1</guid>
       <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>研究构建 MarketingSynth，将 1,051 份真人问卷与两种多模态 LLM 的合成受众匹配，检验真人数据在画像锚定、回答过程分析和群体校准中的作用。行为属性可显著提升个体拟合度，中间构念有助于诊断过程保真度，25—200 个真人样本即可校准群体估计。</description>
+      <description>一项研究以10份美加高质量问卷为基准，在7个议题上用3个LLM及人物提示模拟不同人口群体，并比较回答准确性与群体差异。结果显示，模型结果甚至不及直接采用总体平均值，对低教育、低收入、无业及少数族裔的偏差更大。模型会压缩或夸大群体差异，且不同模型的扭曲方向不一，难以可靠识别哪些群体真正存在分化。</description>
       <category>ur-ai-papers（用户与交互 AI 论文库）</category>
       <category>research</category>
     </item>

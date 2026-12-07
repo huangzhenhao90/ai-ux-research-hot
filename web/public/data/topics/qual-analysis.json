@@ -3,7 +3,7 @@
   "name": "定性分析",
   "group": "field",
   "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-  "count": 160,
+  "count": 161,
   "items": [
     {
       "id": "17aa5dce6e93a86c",
@@ -725,6 +725,34 @@
       "status": "listed",
       "dupOf": null,
       "relation": "different"
+    },
+    {
+      "id": "5036e0b9f114cb8a",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.07051v1",
+      "title": "将AI辅助编码追溯至多模态访谈证据：ChromaScribe的可用性研究",
+      "titleZh": "ChromaScribe 可用性研究：将 AI 辅助编码追溯至多模态访谈证据",
+      "summaryZh": "ChromaScribe 的可用性研究让 21 名定性研究者用颜色编码、跨访谈可视化编码和音文溯源分析多模态访谈。研究发现其支持探索、比较与协作，但可视复杂度、学习成本、不确定性解释和数据治理仍待改善。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "定性分析",
+        "转写/编码",
+        "多模态",
+        "可用性测试",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-03T16:00:00+00:00",
+      "discoveredAt": "2026-12-07T21:28:52.269846+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
     },
     {
       "id": "797430abdaa2cdf8",

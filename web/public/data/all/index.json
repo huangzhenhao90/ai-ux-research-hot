@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T06:42:15.448136+00:00",
-  "total": 593,
+  "generatedAt": "2026-12-07T21:28:52.269846+00:00",
+  "total": 600,
   "months": [
     {
       "month": "2026-12",
-      "count": 55,
+      "count": 62,
       "path": "data/all/2026-12.json"
     },
     {
