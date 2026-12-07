@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 116,
+  "count": 118,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -1685,6 +1685,34 @@
       "relation": null
     },
     {
+      "id": "e1457ac5b2703d14",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-digital-twin-app/",
+      "title": "The Best AI Digital Twin Apps for Customer Research",
+      "titleZh": "客户研究最佳 AI 数字孪生应用盘点：Listen Labs、Aaru、Electric Twin 等",
+      "summaryZh": "Listen Labs 在客户研究 AI 数字孪生应用对比中将 Listen Twin 列为首选。Listen Twin 基于一位真实用户访谈，秒级给出 100+ 条带推理、引语和置信度的回答，支持一键真人验证。NN/g 称合成受访者有 mode collapse；Pew 的 AI/人类调查估计平均差 12 个百分点。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "合成用户",
+        "AI 访谈",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-07T05:02:14+00:00",
+      "discoveredAt": "2026-12-07T06:42:15.448136+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "d85abbbb014d3d0e",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2194,6 +2222,34 @@
       "itemType": null,
       "publishedAt": "2026-11-12T05:01:50+00:00",
       "discoveredAt": "2026-11-12T16:38:15.630649+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "e6726e31ce1ebf6b",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-market-research-tools-enterprise/",
+      "title": "How Large Companies Should Build Their Research Stack",
+      "titleZh": "Listen Labs：大公司如何搭建四层研究技术栈",
+      "summaryZh": "Listen Labs 将大公司研究技术栈拆为四层，并推荐用其平台整合招募、AI 主持访谈、分析和报告。平台覆盖 50M+ 验证受访者网络、45+ 国家和 120+ 语言，AI 主持访谈与报告可在 24 小时内交付。Microsoft 将研究等待时间从 6-8 周缩短到一天内，Anthropic 用过去跑 5-6 个研究的时间跑 100 个。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-07T05:03:01+00:00",
+      "discoveredAt": "2026-12-07T06:42:15.448136+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -1,0 +1,29 @@
+{
+  "id": "e6726e31ce1ebf6b",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-market-research-tools-enterprise/",
+  "title": "How Large Companies Should Build Their Research Stack",
+  "titleZh": "Listen Labs：大公司如何搭建四层研究技术栈",
+  "summaryZh": "Listen Labs 将大公司研究技术栈拆为四层，并推荐用其平台整合招募、AI 主持访谈、分析和报告。平台覆盖 50M+ 验证受访者网络、45+ 国家和 120+ 语言，AI 主持访谈与报告可在 24 小时内交付。Microsoft 将研究等待时间从 6-8 周缩短到一天内，Anthropic 用过去跑 5-6 个研究的时间跑 100 个。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "洞察库/ResearchOps"
+  ],
+  "entities": [
+    "listen-labs",
+    "qualtrics"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-07T05:03:01+00:00",
+  "discoveredAt": "2026-12-07T06:42:15.448136+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

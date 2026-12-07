@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 134,
+  "count": 135,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1979,6 +1979,36 @@
       "itemType": null,
       "publishedAt": "2026-10-27T15:40:06+00:00",
       "discoveredAt": "2026-10-27T20:28:37.686022+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "6eb4e63e85f2f0b3",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-kantar-brand-tracking-alternatives-compared/",
+      "title": "The Best Kantar Brand Tracking Alternatives for 2027",
+      "titleZh": "2027 年最佳 Kantar 品牌追踪替代方案",
+      "summaryZh": "Listen Labs 将 Pulse 列为 Kantar 品牌追踪的首选替代方案，主打固定 KPI 加开放式对话。其称不到 24 小时出结果、成本约为传统研究的三分之一，并可与 Qualtrics、Decipher 对接。对比中 Tracksuit 起价 $19,500/年、Latana 每市场每年 €7,900 起，第三方估算 Kantar 合同为每年 $100,000–$500,000+。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar",
+        "qualtrics",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-07T05:04:37+00:00",
+      "discoveredAt": "2026-12-07T06:42:15.448136+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

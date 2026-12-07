@@ -1,0 +1,29 @@
+{
+  "id": "e1457ac5b2703d14",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-ai-digital-twin-app/",
+  "title": "The Best AI Digital Twin Apps for Customer Research",
+  "titleZh": "客户研究最佳 AI 数字孪生应用盘点：Listen Labs、Aaru、Electric Twin 等",
+  "summaryZh": "Listen Labs 在客户研究 AI 数字孪生应用对比中将 Listen Twin 列为首选。Listen Twin 基于一位真实用户访谈，秒级给出 100+ 条带推理、引语和置信度的回答，支持一键真人验证。NN/g 称合成受访者有 mode collapse；Pew 的 AI/人类调查估计平均差 12 个百分点。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "合成用户",
+    "AI 访谈",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-07T05:02:14+00:00",
+  "discoveredAt": "2026-12-07T06:42:15.448136+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

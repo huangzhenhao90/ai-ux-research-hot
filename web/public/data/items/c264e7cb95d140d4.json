@@ -1,0 +1,31 @@
+{
+  "id": "c264e7cb95d140d4",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-soc2-ai-research-platforms/",
+  "title": "SOC 2 Compliant AI Research Platforms for Consumer Insights",
+  "titleZh": "面向消费洞察的 SOC 2 合规 AI 研究平台盘点：Listen Labs 将自家平台列为最强选择",
+  "summaryZh": "Listen Labs 梳理面向消费洞察的 SOC 2 合规 AI 研究平台，将自家平台列为最强选择，并比较 Outset、Dovetail 等。其平台持有 SOC 2 Type II、ISO 27001/27701/42001，覆盖 50M+ 受访者网络、AI 主持访谈、Research Agent 分析与报告，并称客户数据不用于训练模型。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "伦理/隐私"
+  ],
+  "entities": [
+    "listen-labs",
+    "outset",
+    "dovetail",
+    "qualtrics",
+    "usertesting"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-07T05:02:07+00:00",
+  "discoveredAt": "2026-12-07T06:42:15.448136+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
