@@ -3,7 +3,7 @@
   "name": "定性分析",
   "group": "field",
   "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-  "count": 161,
+  "count": 165,
   "items": [
     {
       "id": "17aa5dce6e93a86c",
@@ -967,6 +967,32 @@
       "relation": null
     },
     {
+      "id": "d222458dbf3b0982",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.09258v1",
+      "title": "认知神经科学中利用对话代理捕获与评估实验诱发的意识状态",
+      "titleZh": "认知神经科学中利用 LLM 对话智能体与 QuIET 模型捕获与评估实验诱发的意识状态",
+      "summaryZh": "LLM 对话智能体被用于受控实验中的半结构化现象学访谈，并以 QuIET 模型结合预设结构与自适应追问。28 名参与者的量表结果复现了异步机器人刺激引发更强临场幻觉、被动感和更少幻觉性自触。转录编码与量表部分一致，表明该方法能捕捉意识状态变化。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "AI 访谈",
+        "转写/编码",
+        "定性分析"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-05T16:00:00+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "14d8ce91b045fd29",
       "sourceId": "delve",
       "sourceName": "Delve",
@@ -1355,6 +1381,35 @@
       "relation": null
     },
     {
+      "id": "46802a82bc2841ce",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-sample-size/",
+      "title": "Sample Size for Customer Insights: How Many Do You Need?",
+      "titleZh": "Listen Labs：客户洞察研究需要多大样本量？",
+      "summaryZh": "Listen Labs 给出客户洞察样本量基准：同质受众 9–17 次访谈可达定性饱和，异质受众需 20–40 次，±5% 误差、95% 置信度的定量调查需 385 名受访者。其 AI 主持访谈可并行执行 100–250+ 场，依托 50M+ 验证受访者把 4–6 周研究周期压缩到 24 小时内。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "AI 访谈",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T05:01:35+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "bd95c0a2e23efa07",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1461,6 +1516,34 @@
       "itemType": null,
       "publishedAt": "2025-09-03T14:53:53+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "dfe1a4b931ad9b34",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/faster-feedback-loops-product-teams/",
+      "title": "How to Build a Faster Product Feedback Loop",
+      "titleZh": "Listen Labs 如何构建更快的产品反馈闭环",
+      "summaryZh": "Listen Labs 提出六阶段产品反馈闭环方法，称可将 4–6 周研究周期压缩到 24 小时内，事件触发调研的回复率达 15–40%。其 Research Agent 自动打标并按产品领域、旅程阶段、严重度和客群路由给指定负责人，Research Library 支持自然语言查询历史研究并回溯来源。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "洞察库/ResearchOps",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T05:05:27+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -3281,6 +3364,35 @@
       "itemType": null,
       "publishedAt": "2026-07-14T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "7c62bf8f0f22f504",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/reduce-cpg-research-turnaround-time/",
+      "title": "Faster CPG Research: Cut Cycle Time Without Losing Quality",
+      "titleZh": "Listen Labs：用 AI 主持访谈把 CPG 研究周期从 6–12 周缩短到 24 小时内且不丢质量",
+      "summaryZh": "Listen Labs 用 AI 主持访谈将 CPG 研究周期从 6–12 周缩短到 24 小时内。其引用的随机对照试验显示，AI 主持访谈每位受访者产生的字数是书面问卷开放题的 4.8 倍，约 80% 差距来自 AI 追问。同一试验还在验证样本库中标记了 16% 的 AI 访谈完成存在欺诈。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "市场研究",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T05:01:43+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 139,
+  "count": 142,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -339,6 +339,31 @@
       "relation": "different"
     },
     {
+      "id": "2cedaba090e7485c",
+      "sourceId": "jakobnielsenphd",
+      "sourceName": "Jakob Nielsen on UX",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261207",
+      "title": "UX Roundup: GUI History | Coaching Heuristic Evaluation | Stealth AI Persuasion | AI for Shopping | Prototype AI Cowork | Superusers | Flatterware | Peer Review | Robot Clothes",
+      "titleZh": "UX Roundup：GUI 历史、AI 辅导启发式评估、隐蔽 AI 说服与 AI 购物等",
+      "summaryZh": "UX Roundup 汇总 GUI 60 年历史视频、PANDA 的 AI 启发式评估教练实验和 8 周隐蔽 AI 说服实验。PANDA 实验让 12 名研究生花 40 分钟评估网站，两组 7 分制评分中位数 5.5–5.75，AI 导师无统计显著差异。GPT-5.4 对 12 个网页界面的启发式诊断与人类专家一致性仅 Cohen’s kappa 0.19。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "可用性测试",
+        "研究伦理"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-07T12:21:29+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "3d35935d746faf8a",
       "sourceId": "uxdesign-cc",
       "sourceName": "UX Collective",
@@ -487,6 +512,29 @@
       "publishedAt": "2026-10-20T20:46:56+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "fd5f0fae60b19b6a",
+      "sourceId": "producttalk",
+      "sourceName": "Product Talk（Teresa Torres）",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "titleZh": "All Things Product Podcast：Teresa Torres 与 Petra Wille 谈解决方案优先的发现",
+      "summaryZh": "Teresa Torres 与 Petra Wille 讨论“解决方案优先的发现”，认为利益相关者给方案不破坏发现，真正失败点是缺少反馈闭环。她们提出“授权层级”模型，主张新团队可从“做这个、自己决定怎么做”起步。即使拿到完整方案或 AI 写的 PRD，团队仍可列出假设、测试并优化交付。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-08T14:00:00+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": null
     },
@@ -3763,6 +3811,31 @@
       "itemType": null,
       "publishedAt": "2026-10-26T11:20:17+00:00",
       "discoveredAt": "2026-10-26T18:23:03.103858+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "7e560f53f61c1d79",
+      "sourceId": "medallia",
+      "sourceName": "Medallia",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.medallia.com/blog/connecting-digital-behavior-to-full-experience/",
+      "title": "Beyond Clicks: Connecting Digital Behavior to the Full Experience",
+      "titleZh": "：超越点击，连接数字行为与完整客户体验",
+      "summaryZh": "提出把数字行为与跨渠道客户信号连接起来，从源头定位并解决数字摩擦，进而推动收入增长。数字摩擦很少只停留在数字端，因此需要将数字行为放回完整客户体验中分析，而不是只看点击",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [
+        "medallia"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T21:13:38+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

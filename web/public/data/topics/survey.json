@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 137,
+  "count": 141,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1447,6 +1447,35 @@
       "relation": null
     },
     {
+      "id": "46802a82bc2841ce",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-sample-size/",
+      "title": "Sample Size for Customer Insights: How Many Do You Need?",
+      "titleZh": "Listen Labs：客户洞察研究需要多大样本量？",
+      "summaryZh": "Listen Labs 给出客户洞察样本量基准：同质受众 9–17 次访谈可达定性饱和，异质受众需 20–40 次，±5% 误差、95% 置信度的定量调查需 385 名受访者。其 AI 主持访谈可并行执行 100–250+ 场，依托 50M+ 验证受访者把 4–6 周研究周期压缩到 24 小时内。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "AI 访谈",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T05:01:35+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "957f9b37af1d1818",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1777,6 +1806,37 @@
       "itemType": null,
       "publishedAt": "2026-11-23T05:04:23+00:00",
       "discoveredAt": "2026-11-23T19:54:58.272782+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "eb8729b00ee19484",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/diy-financial-services-market-research/",
+      "title": "How to Do DIY Financial Services Customer Research",
+      "titleZh": "Listen Labs 如何做 DIY 金融服务客户研究",
+      "summaryZh": "Listen Labs 介绍如何用 AI 主持访谈和 Research Agent 开展 DIY 金融服务客户研究，Research Agent 可自动生成发现、幻灯片和精彩片段。其 50M+ 验证受访者网络覆盖 45+ 国家，支持招募高收入投资者等难触达群体。YouGov 2026 年 6 月对 1,291 名美国投资者的调查显示，32% 目前使用财务规划师或顾问。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "招募/样本",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs",
+        "surveymonkey",
+        "qualtrics",
+        "user-interviews"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T05:02:59+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2820,6 +2880,35 @@
       "relation": null
     },
     {
+      "id": "7c62bf8f0f22f504",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/reduce-cpg-research-turnaround-time/",
+      "title": "Faster CPG Research: Cut Cycle Time Without Losing Quality",
+      "titleZh": "Listen Labs：用 AI 主持访谈把 CPG 研究周期从 6–12 周缩短到 24 小时内且不丢质量",
+      "summaryZh": "Listen Labs 用 AI 主持访谈将 CPG 研究周期从 6–12 周缩短到 24 小时内。其引用的随机对照试验显示，AI 主持访谈每位受访者产生的字数是书面问卷开放题的 4.8 倍，约 80% 差距来自 AI 追问。同一试验还在验证样本库中标记了 16% 的 AI 访谈完成存在欺诈。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "市场研究",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T05:01:43+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "1b04a5d2200379ee",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3294,6 +3383,34 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "91823f754dea5c1a",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-telecom-market-research/",
+      "title": "How AI Transforms Telecom Consumer Research",
+      "titleZh": "Listen Labs 如何用 AI 改变电信消费者研究",
+      "summaryZh": "Listen Labs 讲解如何用 AI 主持访谈做电信消费者研究，称可在 24 小时内出结果、成本约为传统方式的三分之一，快于四到六周的传统周期。平台从 45+ 国家、50M+ 验证样本网络招募并支持 120+ 种语言，Research Agent、Emotional Intelligence 与 Gabor-Granger 定价测试把访谈数据转成可追溯的分群交付物。覆盖竞品定价情报、流失诊断、5G 与光纤需求预测、客户语音分析四类研究任务。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T05:05:22+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

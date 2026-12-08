@@ -3,7 +3,7 @@
   "name": "Medallia",
   "group": "company",
   "definition": "Medallia 的体验与反馈分析产品更新。",
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "id": "22164f1907bfe9e3",
@@ -286,6 +286,31 @@
       "itemType": null,
       "publishedAt": "2026-11-10T14:04:57+00:00",
       "discoveredAt": "2026-11-10T21:40:45.145663+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "7e560f53f61c1d79",
+      "sourceId": "medallia",
+      "sourceName": "Medallia",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.medallia.com/blog/connecting-digital-behavior-to-full-experience/",
+      "title": "Beyond Clicks: Connecting Digital Behavior to the Full Experience",
+      "titleZh": "：超越点击，连接数字行为与完整客户体验",
+      "summaryZh": "提出把数字行为与跨渠道客户信号连接起来，从源头定位并解决数字摩擦，进而推动收入增长。数字摩擦很少只停留在数字端，因此需要将数字行为放回完整客户体验中分析，而不是只看点击",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [
+        "medallia"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T21:13:38+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

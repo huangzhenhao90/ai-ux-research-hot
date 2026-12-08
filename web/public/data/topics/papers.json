@@ -3,7 +3,7 @@
   "name": "论文",
   "group": "genre",
   "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-  "count": 127,
+  "count": 128,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -1545,6 +1545,32 @@
       "itemType": null,
       "publishedAt": "2026-11-05T05:00:00+00:00",
       "discoveredAt": "2026-11-05T11:56:25.802047+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d222458dbf3b0982",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.09258v1",
+      "title": "认知神经科学中利用对话代理捕获与评估实验诱发的意识状态",
+      "titleZh": "认知神经科学中利用 LLM 对话智能体与 QuIET 模型捕获与评估实验诱发的意识状态",
+      "summaryZh": "LLM 对话智能体被用于受控实验中的半结构化现象学访谈，并以 QuIET 模型结合预设结构与自适应追问。28 名参与者的量表结果复现了异步机器人刺激引发更强临场幻觉、被动感和更少幻觉性自触。转录编码与量表部分一致，表明该方法能捕捉意识状态变化。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "AI 访谈",
+        "转写/编码",
+        "定性分析"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-05T16:00:00+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

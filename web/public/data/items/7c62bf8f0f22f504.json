@@ -1,0 +1,30 @@
+{
+  "id": "7c62bf8f0f22f504",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/reduce-cpg-research-turnaround-time/",
+  "title": "Faster CPG Research: Cut Cycle Time Without Losing Quality",
+  "titleZh": "Listen Labs：用 AI 主持访谈把 CPG 研究周期从 6–12 周缩短到 24 小时内且不丢质量",
+  "summaryZh": "Listen Labs 用 AI 主持访谈将 CPG 研究周期从 6–12 周缩短到 24 小时内。其引用的随机对照试验显示，AI 主持访谈每位受访者产生的字数是书面问卷开放题的 4.8 倍，约 80% 差距来自 AI 追问。同一试验还在验证样本库中标记了 16% 的 AI 访谈完成存在欺诈。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "市场研究",
+    "问卷/定量",
+    "定性分析"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-08T05:01:43+00:00",
+  "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

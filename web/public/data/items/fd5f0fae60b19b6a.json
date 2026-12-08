@@ -1,0 +1,24 @@
+{
+  "id": "fd5f0fae60b19b6a",
+  "sourceId": "producttalk",
+  "sourceName": "Product Talk（Teresa Torres）",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille/",
+  "title": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+  "titleZh": "All Things Product Podcast：Teresa Torres 与 Petra Wille 谈解决方案优先的发现",
+  "summaryZh": "Teresa Torres 与 Petra Wille 讨论“解决方案优先的发现”，认为利益相关者给方案不破坏发现，真正失败点是缺少反馈闭环。她们提出“授权层级”模型，主张新团队可从“做这个、自己决定怎么做”起步。即使拿到完整方案或 AI 写的 PRD，团队仍可列出假设、测试并优化交付。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-08T14:00:00+00:00",
+  "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

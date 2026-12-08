@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T05:33:50+08:00",
+ "updatedAt": "2026-12-09T07:19:36+08:00",
  "window": {
   "admitDays": 30,
   "keepDays": 90
@@ -10,7 +10,7 @@
    "name": "腾讯",
    "careers": "https://careers.tencent.com/",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 1
   },
   {
@@ -18,15 +18,15 @@
    "name": "字节跳动",
    "careers": "https://jobs.bytedance.com/experienced/position",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
-   "jobCount": 3
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
+   "jobCount": 4
   },
   {
    "key": "alibaba",
    "name": "阿里巴巴",
    "careers": "https://talent.alibaba.com/off-campus/position-list",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 5
   },
   {
@@ -34,7 +34,7 @@
    "name": "百度",
    "careers": "https://talent.baidu.com/jobs/social-list",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 0
   },
   {
@@ -42,7 +42,7 @@
    "name": "美团",
    "careers": "https://zhaopin.meituan.com/web/social",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 2
   },
   {
@@ -50,7 +50,7 @@
    "name": "网易",
    "careers": "https://hr.163.com/job-list.html",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 19
   },
   {
@@ -58,7 +58,7 @@
    "name": "小米",
    "careers": "https://xiaomi.jobs.f.mioffice.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 1
   },
   {
@@ -66,7 +66,7 @@
    "name": "蔚来",
    "careers": "https://nio.jobs.feishu.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 0
   },
   {
@@ -74,7 +74,7 @@
    "name": "理想汽车",
    "careers": "https://li.jobs.feishu.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "name": "小鹏汽车",
    "careers": "https://xiaopeng.jobs.feishu.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 0
   },
   {
@@ -90,11 +90,32 @@
    "name": "得物",
    "careers": "https://poizon.jobs.feishu.cn/index/",
    "ok": true,
-   "lastOkAt": "2026-12-08T05:33:50+08:00",
+   "lastOkAt": "2026-12-09T07:19:36+08:00",
    "jobCount": 0
   }
  ],
  "jobs": [
+  {
+   "id": "bytedance-7716852752066758917",
+   "company": "字节跳动",
+   "title": "用户研究 - AI创新业务",
+   "url": "https://jobs.bytedance.com/experienced/position/7716852752066758917/detail",
+   "cities": [
+    "北京"
+   ],
+   "department": null,
+   "experience": null,
+   "salary": null,
+   "origins": [
+    "official"
+   ],
+   "dateKind": "publish",
+   "postedAt": "2026-12-08",
+   "since": "2026-12-08",
+   "firstSeen": "2026-12-09",
+   "duty": "团队介绍：字节跳动AI创新业务团队，在这里你将有机会参与到行业前沿产品的规划设计，开拓自己的行业视野，与先进团队共同成长。\n\n1、围绕AI硬件创新业务开展用户洞察与专题研究，从用户行为、使用场景、需求与痛点出发，回答产品和业务面临的关键问题；\n2、独立承接研究项目：与业务方对齐研究问题，设计研究方案与方法（深度访谈、可用性测试、定量调研、产品研究等），推进执行与分析，输出结论清晰、可落地的研究报告，支撑产品决策；\n3、把研究发现转化为具体产品建议（功能取舍、体验优化、迭代方向），与产品、设计、研发等团队紧密协作，跟踪结论落地与后续效果；\n4、持续跟踪AI赛道及AI工具、硬件等重点新产品、产品动态，保持试用与思考，梳理市场环境、用户认知与机会点，为产品规划提供前瞻输入。",
+   "requirement": "1、本科及以上学历，3年以上用户研究经验，人类学、社会学、心理学、统计学、人机交互等相关专业优先；\n2、有独立主导完整研究项目的经验，定性、定量方法均有掌握，擅长深度访谈与场景、痛点挖掘；有出海/国际化用户研究，或AI产品、智能硬件研究经验者优先；\n3、逻辑清晰，文字表达扎实，对用户有敏锐的洞察力和共情能力，能快速理解新技术、新产品；\n4、英语可作为工作语言，能独立开展或对接国际化用户研究。"
+  },
   {
    "id": "meituan-4973446864",
    "company": "美团",
@@ -282,7 +303,7 @@
     "official"
    ],
    "dateKind": "update",
-   "postedAt": "2026-12-07",
+   "postedAt": "2026-12-08",
    "since": "2026-10-28",
    "firstSeen": "2026-10-28",
    "duty": "1）参与骑手生态体验维度的定义与拆解，能将感知转化为可度量的框架输入，产出不止于描述性结论，需落到触发条件、比较基准、颗粒度等结构化信息。\n\n2）开展骑手体验专项研究，通过深度访谈、实地观察、进线对话语义分析等方式获取骑手真实感知，校准体系中的分类框架与判断结构。\n\n3）参与定量侧的指标设计工作，包括体验水位度量、子层基线制定与波动归因，将定性发现落到可测量的指标中。\n\n4）将AI工具融入用研各环节，提升产出质量与效率，如基于大模型的进线对话批量归类与洞察提炼、调研编码自动化、报告生成等。",

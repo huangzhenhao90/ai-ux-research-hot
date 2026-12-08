@@ -1,0 +1,30 @@
+{
+  "id": "46802a82bc2841ce",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/customer-insights-platform-sample-size/",
+  "title": "Sample Size for Customer Insights: How Many Do You Need?",
+  "titleZh": "Listen Labs：客户洞察研究需要多大样本量？",
+  "summaryZh": "Listen Labs 给出客户洞察样本量基准：同质受众 9–17 次访谈可达定性饱和，异质受众需 20–40 次，±5% 误差、95% 置信度的定量调查需 385 名受访者。其 AI 主持访谈可并行执行 100–250+ 场，依托 50M+ 验证受访者把 4–6 周研究周期压缩到 24 小时内。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "招募/样本",
+    "AI 访谈",
+    "问卷/定量",
+    "定性分析"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-08T05:01:35+00:00",
+  "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

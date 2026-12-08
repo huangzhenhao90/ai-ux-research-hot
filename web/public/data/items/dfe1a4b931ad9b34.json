@@ -1,0 +1,29 @@
+{
+  "id": "dfe1a4b931ad9b34",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/faster-feedback-loops-product-teams/",
+  "title": "How to Build a Faster Product Feedback Loop",
+  "titleZh": "Listen Labs 如何构建更快的产品反馈闭环",
+  "summaryZh": "Listen Labs 提出六阶段产品反馈闭环方法，称可将 4–6 周研究周期压缩到 24 小时内，事件触发调研的回复率达 15–40%。其 Research Agent 自动打标并按产品领域、旅程阶段、严重度和客群路由给指定负责人，Research Library 支持自然语言查询历史研究并回溯来源。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "洞察库/ResearchOps",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-08T05:05:27+00:00",
+  "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

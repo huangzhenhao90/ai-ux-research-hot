@@ -3,7 +3,7 @@
   "name": "可用性测试",
   "group": "field",
   "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-  "count": 38,
+  "count": 39,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -329,6 +329,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "different"
+    },
+    {
+      "id": "2cedaba090e7485c",
+      "sourceId": "jakobnielsenphd",
+      "sourceName": "Jakob Nielsen on UX",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261207",
+      "title": "UX Roundup: GUI History | Coaching Heuristic Evaluation | Stealth AI Persuasion | AI for Shopping | Prototype AI Cowork | Superusers | Flatterware | Peer Review | Robot Clothes",
+      "titleZh": "UX Roundup：GUI 历史、AI 辅导启发式评估、隐蔽 AI 说服与 AI 购物等",
+      "summaryZh": "UX Roundup 汇总 GUI 60 年历史视频、PANDA 的 AI 启发式评估教练实验和 8 周隐蔽 AI 说服实验。PANDA 实验让 12 名研究生花 40 分钟评估网站，两组 7 分制评分中位数 5.5–5.75，AI 导师无统计显著差异。GPT-5.4 对 12 个网页界面的启发式诊断与人类专家一致性仅 Cohen’s kappa 0.19。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "可用性测试",
+        "研究伦理"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-07T12:21:29+00:00",
+      "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
     },
     {
       "id": "129e22b2618f759a",
