@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 62,
+  "count": 64,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -153,6 +153,29 @@
       "publishedAt": "2026-12-02T16:00:00+00:00",
       "discoveredAt": "2026-12-06T12:56:14.737963+00:00",
       "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "3e7c5611a3724cb1",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+      "title": "The human-centered approach designers bring to AI evals",
+      "titleZh": "设计师如何将以人为本的方法带入 AI 评测",
+      "summaryZh": "作者主张设计师应参与 AI 评测标准的制定，而不是在标准确定后才被拉进流程。文中给出三个切入点，即撰写评测标准、审查测试集、对失败排序，并以 Figma 的 Make 为例说明设计与产品人员参与评测，用约 1,000 个示例和 1 至 4 分的两套量表打分。文章还引用 Institute of AI Product Management 提出的 golden path illusion，提醒不要只用理想化的输入测试系统。",
+      "reason": "文章把设计团队熟悉的用户视角落到 AI 评测标准制定与测试集筛选上，给出可迁移的三个切入环节。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-08T05:16:33+00:00",
+      "discoveredAt": "2026-12-08T10:05:41.718863+00:00",
+      "status": "selected",
       "dupOf": null,
       "relation": "different"
     },
@@ -1590,6 +1613,32 @@
       "itemType": null,
       "publishedAt": "2026-12-01T05:06:42+00:00",
       "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f84dcc8df76d23f1",
+      "sourceId": "nngroup",
+      "sourceName": "Nielsen Norman Group",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+      "titleZh": "UX Conference 3 月场公布（2026 年 3 月 15–26 日）",
+      "summaryZh": "公布 UX Conference 3 月场将于 2026 年 3 月 15–26 日举行。参会者可参加最多 5 门深度培训课程，内容面向 UX 专业人士，聚焦最佳实践与可长期复用的技能。完整日程和价格可查看",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "NN/g"
+      ],
+      "entities": [
+        "nngroup"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T06:58:29+00:00",
+      "discoveredAt": "2026-12-08T10:05:41.718863+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

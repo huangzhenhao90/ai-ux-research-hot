@@ -3,7 +3,7 @@
   "name": "行业报告",
   "group": "genre",
   "definition": "调研公司报告、行业协会规范与市场结构变化。",
-  "count": 30,
+  "count": 31,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -533,6 +533,32 @@
       "itemType": null,
       "publishedAt": "2026-11-12T15:32:16+00:00",
       "discoveredAt": "2026-11-12T16:38:15.630649+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f84dcc8df76d23f1",
+      "sourceId": "nngroup",
+      "sourceName": "Nielsen Norman Group",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+      "titleZh": "UX Conference 3 月场公布（2026 年 3 月 15–26 日）",
+      "summaryZh": "公布 UX Conference 3 月场将于 2026 年 3 月 15–26 日举行。参会者可参加最多 5 门深度培训课程，内容面向 UX 专业人士，聚焦最佳实践与可长期复用的技能。完整日程和价格可查看",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "NN/g"
+      ],
+      "entities": [
+        "nngroup"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-08T06:58:29+00:00",
+      "discoveredAt": "2026-12-08T10:05:41.718863+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

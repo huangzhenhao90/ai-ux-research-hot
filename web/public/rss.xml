@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:28:52 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:05:41 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>设计师如何将以人为本的方法带入 AI 评测</title>
+      <link>https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4</link>
+      <guid isPermaLink="true">https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4</guid>
+      <pubDate>Tue, 08 Dec 2026 05:16:33 GMT</pubDate>
+      <description>作者主张设计师应参与 AI 评测标准的制定，而不是在标准确定后才被拉进流程。文中给出三个切入点，即撰写评测标准、审查测试集、对失败排序，并以 Figma 的 Make 为例说明设计与产品人员参与评测，用约 1,000 个示例和 1 至 4 分的两套量表打分。文章还引用 Institute of AI Product Management 提出的 golden path illusion，提醒不要只用理想化的输入测试系统。</description>
+      <category>UX Collective</category>
+      <category>opinion</category>
+    </item>
     <item>
       <title>如何把机器学习用于定性研究，Listen Labs 给出方法分工与复核建议</title>
       <link>https://listenlabs.com/articles/machine-learning-qualitative-research/</link>
@@ -448,15 +457,6 @@
       <description>Listen Labs 增长负责人 Anish Rao 发布 AI 虚拟焦点小组画像选型指南，把平台分为纯合成画像与基于真人访谈两类，主张合成画像只作筛查工具。文中引用 Pew 2026 年数字孪生测试，近 300 道题平均误差 12.4 个百分点；Bisbee 等 2024 年研究发现 48% 的回归系数与真实数据显著不同，其中 32% 符号反转。Listen Labs 自述以 50M+ 样本网络、45+ 国家和 120+ 语言开展 AI 主持访谈，24 小时内交付结果。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>一项情景研究用157名参与者评估12种人-LLM对话研究场景的参与意愿</title>
-      <link>https://doi.org/10.1016/j.ijhcs.2026.103979</link>
-      <guid isPermaLink="true">https://doi.org/10.1016/j.ijhcs.2026.103979</guid>
-      <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
-      <description>一项情景研究通过157名参与者评估12种人-LLM对话研究场景，考察数据匿名化、数据留存、模型训练、数据访问及同意机制如何影响参与意愿。结果显示，匿名化和追加同意会提高参与意愿，无限期留存会降低参与意愿，舒适度、实用性与安全感完全中介参与意愿。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
     </item>
   </channel>
 </rss>

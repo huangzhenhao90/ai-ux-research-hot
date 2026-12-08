@@ -1,0 +1,24 @@
+{
+  "id": "3e7c5611a3724cb1",
+  "sourceId": "uxdesign-cc",
+  "sourceName": "UX Collective",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+  "title": "The human-centered approach designers bring to AI evals",
+  "titleZh": "设计师如何将以人为本的方法带入 AI 评测",
+  "summaryZh": "作者主张设计师应参与 AI 评测标准的制定，而不是在标准确定后才被拉进流程。文中给出三个切入点，即撰写评测标准、审查测试集、对失败排序，并以 Figma 的 Make 为例说明设计与产品人员参与评测，用约 1,000 个示例和 1 至 4 分的两套量表打分。文章还引用 Institute of AI Product Management 提出的 golden path illusion，提醒不要只用理想化的输入测试系统。",
+  "reason": "文章把设计团队熟悉的用户视角落到 AI 评测标准制定与测试集筛选上，给出可迁移的三个切入环节。",
+  "category": "opinion",
+  "tags": [
+    "观点/讨论"
+  ],
+  "entities": [],
+  "itemType": "opinion_analysis",
+  "publishedAt": "2026-12-08T05:16:33+00:00",
+  "discoveredAt": "2026-12-08T10:05:41.718863+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}
