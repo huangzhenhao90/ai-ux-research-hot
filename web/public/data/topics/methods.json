@@ -3,7 +3,7 @@
   "name": "方法",
   "group": "genre",
   "definition": "能照着做的研究流程、模板与质检办法。",
-  "count": 245,
+  "count": 249,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -1055,6 +1055,35 @@
       "itemType": "tutorial_explainer",
       "publishedAt": "2026-10-31T05:16:28+00:00",
       "discoveredAt": "2026-10-31T09:57:33.428944+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "561cac44ee31bb4f",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/scale-qualitative-research-with-ai/",
+      "title": "Scaling Qualitative Research with AI: A Rigorous Workflow",
+      "titleZh": "Listen Labs 如何用 AI 扩展定性研究工作流",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文介绍用 AI 扩展定性研究的四阶段流程，覆盖批量招募与 AI 主持访谈、编码、质检和人工终审。文章引用 2026 年 Behavior Research Methods 的教程，其中在受控条件下人机编码的 Cohen's κ 达 0.91；JAMIA Open 的一项验证研究则显示 LLM 辅助流程精确率为 100% 但仍漏掉 12% 的人工参考编码。平台侧称 Quality Guard 依据行为与意图数据核验参与者质量，并将每位参与者限制为每月最多 3 项研究，AI 主持访谈支持 120+ 种语言的动态追问。",
+      "reason": "文中给出四阶段流程以及审计追踪、引文溯源等质检做法，可作为团队搭建 AI 辅助定性编码流程时的参照。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "转写/编码",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-09T05:06:47+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -4875,6 +4904,35 @@
       "relation": null
     },
     {
+      "id": "f12a88cbc1074e8f",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/choosing-brand-tracking-partners/",
+      "title": "How to Choose a Brand Tracking Partner",
+      "titleZh": "Listen Labs：如何选择品牌追踪合作伙伴",
+      "summaryZh": "Listen Labs 提出按决策选择品牌追踪合作伙伴，并用 Pulse 的对话式追踪在同一波次呈现指标变化与解释。Pulse 保持核心问题跨波次一致，并集成 Qualtrics、Decipher 保留 KPI。Listen Atlas 覆盖 50M+ 验证受访者，Quality Guard 实时监控欺诈与重复参与。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "招募/样本",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T05:12:30+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "04f45043023a3375",
       "sourceId": "surveycto",
       "sourceName": "SurveyCTO",
@@ -5903,6 +5961,61 @@
       "itemType": null,
       "publishedAt": "2026-11-04T05:10:49+00:00",
       "discoveredAt": "2026-11-04T11:54:10.721486+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "31ffaf69e4db548e",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/scale-qualitative-travel-research/",
+      "title": "How to Scale Qualitative Travel Research",
+      "titleZh": "Listen Labs 如何规模化定性旅行研究",
+      "summaryZh": "Listen Labs 通过覆盖 50M+ 验证网络、45+ 国家的招募和 120+ 语言的 AI 主持访谈来规模化定性旅行研究。访谈支持自适应追问与视频、音频、文本记录，Quality Guard 实时筛查欺诈和低投入回答，并限制参与者每月最多 3 项研究。平台另支持 50+ 语言情绪分析，Research Agent 生成可追溯的发现、引语和片段。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T05:07:10+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f8e30317005b8819",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/food-beverage-market-size-explained/",
+      "title": "Food and Beverage Market Size in 2026: What the Data Shows",
+      "titleZh": "2026 年食品饮料市场规模数据解读：Mordor Intelligence 估 9.79 万亿美元，口径差异导致估算分化",
+      "summaryZh": "食品饮料市场规模估算从约 7 万亿到 10.3 万亿美元不等，Mordor Intelligence 对 2026 年给出 9.79 万亿美元。差异来自是否计入餐饮服务、生鲜及零售额或制造商收入等口径。Listen Labs 称其 AI 主持访谈可在 24 小时内交付结果，覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。",
+      "reason": null,
+      "category": null,
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T05:07:01+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

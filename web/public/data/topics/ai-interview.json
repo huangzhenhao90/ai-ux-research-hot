@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 154,
+  "count": 156,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -580,6 +580,35 @@
       "publishedAt": "2026-11-03T05:05:35+00:00",
       "discoveredAt": "2026-11-03T11:40:56.435048+00:00",
       "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "561cac44ee31bb4f",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/scale-qualitative-research-with-ai/",
+      "title": "Scaling Qualitative Research with AI: A Rigorous Workflow",
+      "titleZh": "Listen Labs 如何用 AI 扩展定性研究工作流",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文介绍用 AI 扩展定性研究的四阶段流程，覆盖批量招募与 AI 主持访谈、编码、质检和人工终审。文章引用 2026 年 Behavior Research Methods 的教程，其中在受控条件下人机编码的 Cohen's κ 达 0.91；JAMIA Open 的一项验证研究则显示 LLM 辅助流程精确率为 100% 但仍漏掉 12% 的人工参考编码。平台侧称 Quality Guard 依据行为与意图数据核验参与者质量，并将每位参与者限制为每月最多 3 项研究，AI 主持访谈支持 120+ 种语言的动态追问。",
+      "reason": "文中给出四阶段流程以及审计追踪、引文溯源等质检做法，可作为团队搭建 AI 辅助定性编码流程时的参照。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "转写/编码",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-09T05:06:47+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
+      "status": "selected",
       "dupOf": null,
       "relation": "different"
     },
@@ -3486,6 +3515,35 @@
       "itemType": null,
       "publishedAt": "2026-11-04T05:10:49+00:00",
       "discoveredAt": "2026-11-04T11:54:10.721486+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "31ffaf69e4db548e",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/scale-qualitative-travel-research/",
+      "title": "How to Scale Qualitative Travel Research",
+      "titleZh": "Listen Labs 如何规模化定性旅行研究",
+      "summaryZh": "Listen Labs 通过覆盖 50M+ 验证网络、45+ 国家的招募和 120+ 语言的 AI 主持访谈来规模化定性旅行研究。访谈支持自适应追问与视频、音频、文本记录，Quality Guard 实时筛查欺诈和低投入回答，并限制参与者每月最多 3 项研究。平台另支持 50+ 语言情绪分析，Research Agent 生成可追溯的发现、引语和片段。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T05:07:10+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

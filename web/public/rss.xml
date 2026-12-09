@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:13:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:04:16 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 如何用 AI 扩展定性研究工作流</title>
+      <link>https://listenlabs.com/articles/scale-qualitative-research-with-ai/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/scale-qualitative-research-with-ai/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:06:47 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 撰文介绍用 AI 扩展定性研究的四阶段流程，覆盖批量招募与 AI 主持访谈、编码、质检和人工终审。文章引用 2026 年 Behavior Research Methods 的教程，其中在受控条件下人机编码的 Cohen's κ 达 0.91；JAMIA Open 的一项验证研究则显示 LLM 辅助流程精确率为 100% 但仍漏掉 12% 的人工参考编码。平台侧称 Quality Guard 依据行为与意图数据核验参与者质量，并将每位参与者限制为每月最多 3 项研究，AI 主持访谈支持 120+ 种语言的动态追问。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>设计师如何将以人为本的方法带入 AI 评测</title>
       <link>https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://listenlabs.com/articles/synthetic-research-brand-awareness-testing/</guid>
       <pubDate>Mon, 02 Nov 2026 05:05:32 GMT</pubDate>
       <description>Listen Labs 发文解析合成品牌认知测试，结论是合成数据只在聚合层面近似辅助认知和熟悉度，不能可靠测量无提示回忆、首选认知和跨时间认知变化。文章引用 STRAT7 2026 年对约 3,000 名英国受访者的基准测试称，总体品牌认知误差约 2–3 个百分点，但 16 个品牌的同比认知变化仅 19% 判断正确，变化方向仅 47% 判断正确。文章还列出 Verasight 对 1,500 名美国成年人的研究，子群平均绝对误差超过 10 个百分点，并给出六步验证框架，建议在预算投入前用真实受访者校验追踪指标。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
-    </item>
-    <item>
-      <title>Listen Labs 的 AI 虚拟焦点小组画像选型指南：合成画像与真人访谈如何取舍</title>
-      <link>https://listenlabs.com/articles/ai-personas-virtual-focus-groups/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/ai-personas-virtual-focus-groups/</guid>
-      <pubDate>Sun, 01 Nov 2026 05:01:59 GMT</pubDate>
-      <description>Listen Labs 增长负责人 Anish Rao 发布 AI 虚拟焦点小组画像选型指南，把平台分为纯合成画像与基于真人访谈两类，主张合成画像只作筛查工具。文中引用 Pew 2026 年数字孪生测试，近 300 道题平均误差 12.4 个百分点；Bisbee 等 2024 年研究发现 48% 的回归系数与真实数据显著不同，其中 32% 符号反转。Listen Labs 自述以 50M+ 样本网络、45+ 国家和 120+ 语言开展 AI 主持访谈，24 小时内交付结果。</description>
       <category>Listen Labs</category>
       <category>methods</category>
     </item>

@@ -1,0 +1,30 @@
+{
+  "id": "31ffaf69e4db548e",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/scale-qualitative-travel-research/",
+  "title": "How to Scale Qualitative Travel Research",
+  "titleZh": "Listen Labs 如何规模化定性旅行研究",
+  "summaryZh": "Listen Labs 通过覆盖 50M+ 验证网络、45+ 国家的招募和 120+ 语言的 AI 主持访谈来规模化定性旅行研究。访谈支持自适应追问与视频、音频、文本记录，Quality Guard 实时筛查欺诈和低投入回答，并限制参与者每月最多 3 项研究。平台另支持 50+ 语言情绪分析，Research Agent 生成可追溯的发现、引语和片段。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "定性分析",
+    "招募/样本",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-09T05:07:10+00:00",
+  "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

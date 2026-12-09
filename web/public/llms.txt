@@ -15,6 +15,7 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 
 ## 最新精选
 
+- [Listen Labs 如何用 AI 扩展定性研究工作流](https://listenlabs.com/articles/scale-qualitative-research-with-ai/)：Listen Labs 增长负责人 Anish Rao 撰文介绍用 AI 扩展定性研究的四阶段流程，覆盖批量招募与 AI 主持访谈、编码、质检和人工终审。文章引用 2026 年 Behavior Research Methods 的教程，…（Listen Labs，2026-12-09）
 - [设计师如何将以人为本的方法带入 AI 评测](https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4)：作者主张设计师应参与 AI 评测标准的制定，而不是在标准确定后才被拉进流程。文中给出三个切入点，即撰写评测标准、审查测试集、对失败排序，并以 Figma 的 Make 为例说明设计与产品人员参与评测，用约 1,000 个示例和 1 至 4…（UX Collective，2026-12-08）
 - [如何把机器学习用于定性研究，Listen Labs 给出方法分工与复核建议](https://listenlabs.com/articles/machine-learning-qualitative-research/)：Listen Labs 发布指南，说明机器学习可用于定性研究的设计、转写、初始编码与主题发现，解释与反思仍由研究者负责。文中引用 2026 年 JAMIA Open 的一项研究，称多步 LLM 辅助主题分析框架对人工参照标准达到 100%…（Listen Labs，2026-12-05）
 - [发布 UX 研究方法速查表，对应产品开发四个阶段](https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication)：的 UX 研究方法速查表把研究方法与配套活动对应到 Discover、Explore、Test、Listen 四个产品开发阶段。文章说明这些方法与活动并非某一阶段专属，同一方法可用于多个阶段，速查表标注的是它最可能发挥作用的环节，并回应了…（Nielsen Norman Group，2026-12-04）
@@ -44,6 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [Optimal Workshop 解读用户研究中的 AI 访谈员与 AI 主持](https://www.optimalworkshop.com/blog/understanding-ai-interviewers-and-ai-moderation-in-user-research)：Optimal Workshop 发布文章，解释用户研究中的 AI 访谈员与 AI 主持这两个概念。（Optimal Workshop Blog，2026-11-17）
 - [Jakob Nielsen UX Roundup：420 项研究显示人机团队未带来协同增益](https://jakobnielsenphd.substack.com/p/ux-roundup-20261116)：Jakob Nielsen 在最新一期 UX Roundup 中解读 AutoAnalysis 对 420 项研究的元分析，认为人机协作未产生协同增益。该分析由哈佛商学院 Michelle Vaccaro 与 MIT 合著者完成，合并 1…（Jakob Nielsen on UX，2026-11-16）
 - [研究审计 LLM 合成受访者的人口统计信息披露](https://arxiv.org/abs/2611.20606v1)：一项研究审计了 LLM 代替真实受访者回答调查时的人口统计信息披露，发现受访者档案对个体预测的增益有限。群体估计的收益多可由普查数据或合成角色替代。群体比较虽依赖受访者档案，却更多受人口标签驱动，并抹平真实群体差异。（ur-ai-papers（用户与交互 AI 论文库），2026-11-16）
-- [如何开展食品饮料焦点小组：一份七步操作手册](https://listenlabs.com/articles/food-beverage-focus-groups-playbook/)：Listen Labs 发布一份食品饮料焦点小组操作手册，给出七步执行流程，并区分焦点小组、训练有素的感官 panel 与 CLT 各自适用的研究问题。手册要求使用随机三位数盲码、平衡上样顺序、清水或青苹果等清口物，并在讨论开始前完成独立…（Listen Labs，2026-11-14）
 
-（更多 93 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 94 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

@@ -3,7 +3,7 @@
   "name": "Ipsos",
   "group": "company",
   "definition": "Ipsos 的市场与民意研究业务、AI 化产品与行业动作。",
-  "count": 48,
+  "count": 50,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -477,6 +477,32 @@
       "relation": null
     },
     {
+      "id": "6ce9ea02d7e6f096",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/ipsos-named-worlds-no-1-most-innovative-insights-analytics-company-grit-fourth-consecutive-year",
+      "title": "Ipsos named the world’s No. 1 Most Innovative Insights & Analytics Company by GRIT for fourth consecutive year",
+      "titleZh": "（Ipsos）连续第四年被 GRIT 评为全球最具创新性洞察与分析公司第一",
+      "summaryZh": "（Ipsos）在 Greenbook 的 2026 GRIT Top 50 中连续第四年被评为全球最具创新性洞察与分析公司第一。它在全服务研究供应商以及数据与分析供应商中排名第一。该榜单由 Greenbook 的 GRIT 发布",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T07:00:00+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "1d487c1dfdb8913f",
       "sourceId": "ipsos",
       "sourceName": "Ipsos",
@@ -556,6 +582,38 @@
       "itemType": null,
       "publishedAt": "2026-11-30T05:00:18+00:00",
       "discoveredAt": "2026-11-30T06:42:04.855338+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f3950a17bcb3903a",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-youpoll-brandindex-alternatives/",
+      "title": "The Best YouGov BrandIndex Alternatives, Compared",
+      "titleZh": "YouGov BrandIndex 最佳替代品对比：Listen Labs Pulse 等品牌追踪工具",
+      "summaryZh": "Listen Labs 对比 YouGov BrandIndex 的替代品并推荐 Listen Labs Pulse，将 KPI 追踪与开放式对话放在同一轮次，让指标变化与解释同步到达。Listen Labs 的 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，24 小时内交付，并集成 Qualtrics 与 Decipher。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量",
+        "定性分析",
+        "Kantar",
+        "Ipsos"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T05:07:23+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

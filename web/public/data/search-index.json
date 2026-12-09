@@ -1,5 +1,5 @@
 {
-  "count": 611,
+  "count": 617,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2097,6 +2097,26 @@
       "sourceName": "arXiv",
       "url": "https://arxiv.org/abs/2610.30568v1",
       "publishedAt": "2026-10-21T16:00:00+00:00"
+    },
+    {
+      "id": "561cac44ee31bb4f",
+      "title": "Scaling Qualitative Research with AI: A Rigorous Workflow",
+      "titleZh": "Listen Labs 如何用 AI 扩展定性研究工作流",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文介绍用 AI 扩展定性研究的四阶段流程，覆盖批量招募与 AI 主持访谈、编码、质检和人工终审。文章引用 2026 年 Behavior Research Methods 的教程，其中在受控条件下人机编码的 Cohen's κ 达 0.91；JAMIA Open 的一项验证研究则显示 LLM 辅助流程精确率为 100% 但仍漏掉 12% 的人工参考编码。平台侧称 Quality Guard 依据行为与意图数据核验参与者质量，并将每位参与者限制为每月最多 3 项研究，AI 主持访谈支持 120+ 种语言的动态追问。",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "转写/编码",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/scale-qualitative-research-with-ai/",
+      "publishedAt": "2026-12-09T05:06:47+00:00"
     },
     {
       "id": "5036e0b9f114cb8a",
@@ -6869,6 +6889,23 @@
       "publishedAt": "2025-08-28T00:00:00+00:00"
     },
     {
+      "id": "6ce9ea02d7e6f096",
+      "title": "Ipsos named the world’s No. 1 Most Innovative Insights & Analytics Company by GRIT for fourth consecutive year",
+      "titleZh": "（Ipsos）连续第四年被 GRIT 评为全球最具创新性洞察与分析公司第一",
+      "summaryZh": "（Ipsos）在 Greenbook 的 2026 GRIT Top 50 中连续第四年被评为全球最具创新性洞察与分析公司第一。它在全服务研究供应商以及数据与分析供应商中排名第一。该榜单由 Greenbook 的 GRIT 发布",
+      "tags": [
+        "行业动态",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": "industry",
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/ipsos-named-worlds-no-1-most-innovative-insights-analytics-company-grit-fourth-consecutive-year",
+      "publishedAt": "2026-12-09T07:00:00+00:00"
+    },
+    {
       "id": "d7804d1818b3e1e0",
       "title": "AI-Moderated Market Research: How to Choose a Platform",
       "titleZh": "Listen Labs 选型指南：如何选择 AI 主持市场研究平台",
@@ -6978,6 +7015,26 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/compare-best-software-teach-qualitative-analysis/",
       "publishedAt": "2025-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "f12a88cbc1074e8f",
+      "title": "How to Choose a Brand Tracking Partner",
+      "titleZh": "Listen Labs：如何选择品牌追踪合作伙伴",
+      "summaryZh": "Listen Labs 提出按决策选择品牌追踪合作伙伴，并用 Pulse 的对话式追踪在同一波次呈现指标变化与解释。Pulse 保持核心问题跨波次一致，并集成 Qualtrics、Decipher 保留 KPI。Listen Atlas 覆盖 50M+ 验证受访者，Quality Guard 实时监控欺诈与重复参与。",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "招募/样本",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/choosing-brand-tracking-partners/",
+      "publishedAt": "2026-12-09T05:12:30+00:00"
     },
     {
       "id": "0b77db0203d31ec8",
@@ -8189,6 +8246,29 @@
       "publishedAt": "2025-11-06T10:39:34+00:00"
     },
     {
+      "id": "f3950a17bcb3903a",
+      "title": "The Best YouGov BrandIndex Alternatives, Compared",
+      "titleZh": "YouGov BrandIndex 最佳替代品对比：Listen Labs Pulse 等品牌追踪工具",
+      "summaryZh": "Listen Labs 对比 YouGov BrandIndex 的替代品并推荐 Listen Labs Pulse，将 KPI 追踪与开放式对话放在同一轮次，让指标变化与解释同步到达。Listen Labs 的 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，24 小时内交付，并集成 Qualtrics 与 Decipher。",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量",
+        "定性分析",
+        "Kantar",
+        "Ipsos"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar",
+        "ipsos"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-youpoll-brandindex-alternatives/",
+      "publishedAt": "2026-12-09T05:07:23+00:00"
+    },
+    {
       "id": "d13250540d4281f4",
       "title": "The Best User Testing Tools for Qualitative Insight",
       "titleZh": "定性洞察最佳用户测试工具对比：Listen Labs、UserTesting、Maze 与 dscout",
@@ -8402,6 +8482,43 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/bringing-shadow-ai-out-of-the-shadows/",
       "publishedAt": "2026-10-29T12:00:00+00:00"
+    },
+    {
+      "id": "31ffaf69e4db548e",
+      "title": "How to Scale Qualitative Travel Research",
+      "titleZh": "Listen Labs 如何规模化定性旅行研究",
+      "summaryZh": "Listen Labs 通过覆盖 50M+ 验证网络、45+ 国家的招募和 120+ 语言的 AI 主持访谈来规模化定性旅行研究。访谈支持自适应追问与视频、音频、文本记录，Quality Guard 实时筛查欺诈和低投入回答，并限制参与者每月最多 3 项研究。平台另支持 50+ 语言情绪分析，Research Agent 生成可追溯的发现、引语和片段。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/scale-qualitative-travel-research/",
+      "publishedAt": "2026-12-09T05:07:10+00:00"
+    },
+    {
+      "id": "f8e30317005b8819",
+      "title": "Food and Beverage Market Size in 2026: What the Data Shows",
+      "titleZh": "2026 年食品饮料市场规模数据解读：Mordor Intelligence 估 9.79 万亿美元，口径差异导致估算分化",
+      "summaryZh": "食品饮料市场规模估算从约 7 万亿到 10.3 万亿美元不等，Mordor Intelligence 对 2026 年给出 9.79 万亿美元。差异来自是否计入餐饮服务、生鲜及零售额或制造商收入等口径。Listen Labs 称其 AI 主持访谈可在 24 小时内交付结果，覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": null,
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/food-beverage-market-size-explained/",
+      "publishedAt": "2026-12-09T05:07:01+00:00"
     },
     {
       "id": "8572d0d7907f1174",

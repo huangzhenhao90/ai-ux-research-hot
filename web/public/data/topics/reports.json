@@ -3,7 +3,7 @@
   "name": "行业报告",
   "group": "genre",
   "definition": "调研公司报告、行业协会规范与市场结构变化。",
-  "count": 31,
+  "count": 32,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -238,6 +238,32 @@
       "itemType": null,
       "publishedAt": "2026-10-27T15:26:04+00:00",
       "discoveredAt": "2026-10-27T20:28:37.686022+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "6ce9ea02d7e6f096",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/ipsos-named-worlds-no-1-most-innovative-insights-analytics-company-grit-fourth-consecutive-year",
+      "title": "Ipsos named the world’s No. 1 Most Innovative Insights & Analytics Company by GRIT for fourth consecutive year",
+      "titleZh": "（Ipsos）连续第四年被 GRIT 评为全球最具创新性洞察与分析公司第一",
+      "summaryZh": "（Ipsos）在 Greenbook 的 2026 GRIT Top 50 中连续第四年被评为全球最具创新性洞察与分析公司第一。它在全服务研究供应商以及数据与分析供应商中排名第一。该榜单由 Greenbook 的 GRIT 发布",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T07:00:00+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

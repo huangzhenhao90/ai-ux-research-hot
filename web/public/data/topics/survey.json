@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 141,
+  "count": 143,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2768,6 +2768,35 @@
       "relation": null
     },
     {
+      "id": "f12a88cbc1074e8f",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/choosing-brand-tracking-partners/",
+      "title": "How to Choose a Brand Tracking Partner",
+      "titleZh": "Listen Labs：如何选择品牌追踪合作伙伴",
+      "summaryZh": "Listen Labs 提出按决策选择品牌追踪合作伙伴，并用 Pulse 的对话式追踪在同一波次呈现指标变化与解释。Pulse 保持核心问题跨波次一致，并集成 Qualtrics、Decipher 保留 KPI。Listen Atlas 覆盖 50M+ 验证受访者，Quality Guard 实时监控欺诈与重复参与。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "招募/样本",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T05:12:30+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "04f45043023a3375",
       "sourceId": "surveycto",
       "sourceName": "SurveyCTO",
@@ -3178,6 +3207,38 @@
       "itemType": null,
       "publishedAt": "2026-11-06T07:26:49+00:00",
       "discoveredAt": "2026-11-06T18:58:55.026284+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f3950a17bcb3903a",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-youpoll-brandindex-alternatives/",
+      "title": "The Best YouGov BrandIndex Alternatives, Compared",
+      "titleZh": "YouGov BrandIndex 最佳替代品对比：Listen Labs Pulse 等品牌追踪工具",
+      "summaryZh": "Listen Labs 对比 YouGov BrandIndex 的替代品并推荐 Listen Labs Pulse，将 KPI 追踪与开放式对话放在同一轮次，让指标变化与解释同步到达。Listen Labs 的 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，24 小时内交付，并集成 Qualtrics 与 Decipher。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量",
+        "定性分析",
+        "Kantar",
+        "Ipsos"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T05:07:23+00:00",
+      "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
