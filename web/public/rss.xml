@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:32:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:18:25 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 解析品牌追踪与社媒聆听为何得出不同结论</title>
+      <link>https://listenlabs.com/articles/brand-tracking-ignores-social-signals/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/brand-tracking-ignores-social-signals/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:05:39 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 撰文分析品牌追踪与社媒聆听数据为何相互矛盾，并归纳出五项结构性原因。他指出社媒发帖者是自选少数人群、互动指标与品牌资产指标衡量的对象不同，还引用一项 2026 年针对 1,457 名意大利成年人的被动测量研究，称 45.9% 的参与者在 43 天窗口内从未接触 TikTok。文中提到 Brandwatch 称情感分析准确率通常约 60–75%，而两名人类对情感判断的一致率约 80%，最后建议用追踪器测量感知、用社媒做早期信号、用行为数据做核验。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>Listen Labs 如何用 AI 扩展定性研究工作流</title>
       <link>https://listenlabs.com/articles/scale-qualitative-research-with-ai/</link>
@@ -448,15 +457,6 @@
       <description>一篇聚焦 LLM 合成人群的研究指出，固定人格模拟难以复现具体情境中的群体行为，并提出以人在情境中为核心的评估标准与设计方法。研究区分稳定特质、情境唤起的身份与情境本身，并在 Reddit 语料及临床试验招募调查上验证。</description>
       <category>ur-ai-papers（用户与交互 AI 论文库）</category>
       <category>research</category>
-    </item>
-    <item>
-      <title>Listen Labs 解析合成品牌认知测试的准确性与局限</title>
-      <link>https://listenlabs.com/articles/synthetic-research-brand-awareness-testing/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/synthetic-research-brand-awareness-testing/</guid>
-      <pubDate>Mon, 02 Nov 2026 05:05:32 GMT</pubDate>
-      <description>Listen Labs 发文解析合成品牌认知测试，结论是合成数据只在聚合层面近似辅助认知和熟悉度，不能可靠测量无提示回忆、首选认知和跨时间认知变化。文章引用 STRAT7 2026 年对约 3,000 名英国受访者的基准测试称，总体品牌认知误差约 2–3 个百分点，但 16 个品牌的同比认知变化仅 19% 判断正确，变化方向仅 47% 判断正确。文章还列出 Verasight 对 1,500 名美国成年人的研究，子群平均绝对误差超过 10 个百分点，并给出六步验证框架，建议在预算投入前用真实受访者校验追踪指标。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
     </item>
   </channel>
 </rss>

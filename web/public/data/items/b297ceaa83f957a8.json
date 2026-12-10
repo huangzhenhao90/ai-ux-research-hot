@@ -1,0 +1,28 @@
+{
+  "id": "b297ceaa83f957a8",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-brand-tracking-tools-ai/",
+  "title": "The Best Brand Tracking Tools for the AI Era",
+  "titleZh": "AI 时代最佳品牌追踪工具：Listen Labs Pulse 对比 Otterly.AI、Profound 等",
+  "summaryZh": "Listen Labs 发布 AI 时代品牌追踪工具对比，主推将 KPI 与开放式对话配对的 Listen Labs Pulse。Pulse 从 50M+ 验证受访者网络招募，覆盖 45+ 国家和 120+ 种语言，24 小时内出结果，可与 Qualtrics、Decipher 集成。对比中 Otterly.AI 的 Lite 套餐每月 $29 覆盖约 16 个提示词，Profound 已停售自助套餐、改为定制定价企业包。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "市场研究",
+    "定性分析"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-10T05:05:45+00:00",
+  "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

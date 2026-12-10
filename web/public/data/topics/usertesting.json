@@ -3,7 +3,7 @@
   "name": "UserTesting",
   "group": "company",
   "definition": "UserTesting（含 UserZoom）的可用性测试与 AI 分析能力更新。",
-  "count": 24,
+  "count": 25,
   "items": [
     {
       "id": "50253980458a8a3a",
@@ -128,6 +128,34 @@
       "itemType": null,
       "publishedAt": "2026-11-12T05:01:45+00:00",
       "discoveredAt": "2026-11-12T16:38:15.630649+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "b2f7fad1d995bf1a",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/usertesting-ai-moderated-interviews/",
+      "title": "UserTesting AI Moderation vs. Listen Labs: What to Know",
+      "titleZh": "UserTesting AI Moderation 与 Listen Labs 对比：AI 辅助与 AI 主持访谈差异解析",
+      "summaryZh": "Listen Labs 对比其 AI 主持访谈与 UserTesting AI Moderation：前者实时追问，后者追问受预写提示限制。Listen Labs 称 50M+ 验证受访者网络覆盖 45+ 国家，支持 120+ 语言，24 小时内交付分析。UserTesting 的 Think Out Loud 每组上限 25 人，仅支持 English、Spanish、French、German。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-10T05:05:06+00:00",
+      "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

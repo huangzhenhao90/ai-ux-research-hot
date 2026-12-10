@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:32:52.387450+00:00",
+  "generatedAt": "2026-12-10T19:18:25.277981+00:00",
   "groups": [
     {
       "key": "company",
@@ -23,7 +23,7 @@
       "name": "Qualtrics",
       "group": "company",
       "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-      "count": 48
+      "count": 50
     },
     {
       "slug": "dovetail",
@@ -37,7 +37,7 @@
       "name": "UserTesting",
       "group": "company",
       "definition": "UserTesting（含 UserZoom）的可用性测试与 AI 分析能力更新。",
-      "count": 24
+      "count": 25
     },
     {
       "slug": "maze",
@@ -79,7 +79,7 @@
       "name": "Listen Labs",
       "group": "company",
       "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-      "count": 253
+      "count": 258
     },
     {
       "slug": "dscout",
@@ -93,7 +93,7 @@
       "name": "AI 访谈",
       "group": "field",
       "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-      "count": 156
+      "count": 157
     },
     {
       "slug": "synthetic-users",
@@ -107,21 +107,21 @@
       "name": "问卷与定量",
       "group": "field",
       "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-      "count": 144
+      "count": 146
     },
     {
       "slug": "qual-analysis",
       "name": "定性分析",
       "group": "field",
       "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-      "count": 169
+      "count": 170
     },
     {
       "slug": "voc",
       "name": "文本分析 / VOC",
       "group": "field",
       "definition": "用 AI 分析用户反馈、评论、开放题与客服文本。",
-      "count": 28
+      "count": 29
     },
     {
       "slug": "usability",
@@ -135,7 +135,7 @@
       "name": "洞察库与 ResearchOps",
       "group": "field",
       "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-      "count": 125
+      "count": 126
     },
     {
       "slug": "ethics",
@@ -163,7 +163,7 @@
       "name": "方法",
       "group": "genre",
       "definition": "能照着做的研究流程、模板与质检办法。",
-      "count": 249
+      "count": 251
     },
     {
       "slug": "prompts",

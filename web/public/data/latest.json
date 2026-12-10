@@ -1,8 +1,42 @@
 {
-  "generatedAt": "2026-12-10T02:32:52.387450+00:00",
+  "generatedAt": "2026-12-10T19:18:25.277981+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
+    {
+      "date": "2026-12-10",
+      "count": 1,
+      "items": [
+        {
+          "id": "c716b55f3433b485",
+          "sourceId": "listen-labs",
+          "sourceName": "Listen Labs",
+          "venue": null,
+          "tier": "T1",
+          "url": "https://listenlabs.com/articles/brand-tracking-ignores-social-signals/",
+          "title": "Why Brand Trackers and Social Listening Disagree",
+          "titleZh": "Listen Labs 解析品牌追踪与社媒聆听为何得出不同结论",
+          "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文分析品牌追踪与社媒聆听数据为何相互矛盾，并归纳出五项结构性原因。他指出社媒发帖者是自选少数人群、互动指标与品牌资产指标衡量的对象不同，还引用一项 2026 年针对 1,457 名意大利成年人的被动测量研究，称 45.9% 的参与者在 43 天窗口内从未接触 TikTok。文中提到 Brandwatch 称情感分析准确率通常约 60–75%，而两名人类对情感判断的一致率约 80%，最后建议用追踪器测量感知、用社媒做早期信号、用行为数据做核验。",
+          "reason": "文章用五项结构性差异解释品牌追踪与社媒聆听为何给出不同数据，并主张让两类数据各司其职，各自承担不同任务。",
+          "category": "methods",
+          "tags": [
+            "方法/实践",
+            "文本分析/VOC",
+            "市场研究",
+            "Qualtrics"
+          ],
+          "entities": [
+            "listen-labs"
+          ],
+          "itemType": "tutorial_explainer",
+          "publishedAt": "2026-12-10T05:05:39+00:00",
+          "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "count": 1,
@@ -32,35 +66,6 @@
           "itemType": "method_or_template",
           "publishedAt": "2026-12-09T05:06:47+00:00",
           "discoveredAt": "2026-12-09T10:04:16.933817+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "count": 1,
-      "items": [
-        {
-          "id": "3e7c5611a3724cb1",
-          "sourceId": "uxdesign-cc",
-          "sourceName": "UX Collective",
-          "venue": null,
-          "tier": "T2",
-          "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
-          "title": "The human-centered approach designers bring to AI evals",
-          "titleZh": "设计师如何将以人为本的方法带入 AI 评测",
-          "summaryZh": "作者主张设计师应参与 AI 评测标准的制定，而不是在标准确定后才被拉进流程。文中给出三个切入点，即撰写评测标准、审查测试集、对失败排序，并以 Figma 的 Make 为例说明设计与产品人员参与评测，用约 1,000 个示例和 1 至 4 分的两套量表打分。文章还引用 Institute of AI Product Management 提出的 golden path illusion，提醒不要只用理想化的输入测试系统。",
-          "reason": "文章把设计团队熟悉的用户视角落到 AI 评测标准制定与测试集筛选上，给出可迁移的三个切入环节。",
-          "category": "opinion",
-          "tags": [
-            "观点/讨论"
-          ],
-          "entities": [],
-          "itemType": "opinion_analysis",
-          "publishedAt": "2026-12-08T05:16:33+00:00",
-          "discoveredAt": "2026-12-08T10:05:41.718863+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"

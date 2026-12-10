@@ -3,7 +3,7 @@
   "label": "方法",
   "section": "方法与实践",
   "commentary": true,
-  "count": 246,
+  "count": 248,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -1256,6 +1256,34 @@
       "status": "selected",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "c716b55f3433b485",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-tracking-ignores-social-signals/",
+      "title": "Why Brand Trackers and Social Listening Disagree",
+      "titleZh": "Listen Labs 解析品牌追踪与社媒聆听为何得出不同结论",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文分析品牌追踪与社媒聆听数据为何相互矛盾，并归纳出五项结构性原因。他指出社媒发帖者是自选少数人群、互动指标与品牌资产指标衡量的对象不同，还引用一项 2026 年针对 1,457 名意大利成年人的被动测量研究，称 45.9% 的参与者在 43 天窗口内从未接触 TikTok。文中提到 Brandwatch 称情感分析准确率通常约 60–75%，而两名人类对情感判断的一致率约 80%，最后建议用追踪器测量感知、用社媒做早期信号、用行为数据做核验。",
+      "reason": "文章用五项结构性差异解释品牌追踪与社媒聆听为何给出不同数据，并主张让两类数据各司其职，各自承担不同任务。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "文本分析/VOC",
+        "市场研究",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-10T05:05:39+00:00",
+      "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "04de6ce80b992b6a",
@@ -4356,6 +4384,33 @@
       "itemType": null,
       "publishedAt": "2025-02-25T11:29:07+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "6b5661c61e9cdbf7",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/causes-declining-brand-awareness/",
+      "title": "What Causes Brand Awareness to Decline?",
+      "titleZh": "品牌知名度为何下降？Listen Labs Pulse 梳理六类原因",
+      "summaryZh": "Listen Labs Pulse 将品牌知名度下降归为广告投入减少或中断、同质化、信息不一致、竞争与媒介碎片化、代际偏好变化、分销可得性下降。Ehrenberg-Bass 研究 57 个停投品牌显示，1/2/3 年后平均销售额下降 16%/25%/36%。Listen Labs 支持 45+ 国家和 120+ 种语言。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-10T05:05:30+00:00",
+      "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

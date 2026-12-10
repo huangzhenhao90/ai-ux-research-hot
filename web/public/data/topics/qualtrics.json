@@ -3,7 +3,7 @@
   "name": "Qualtrics",
   "group": "company",
   "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-  "count": 48,
+  "count": 50,
   "items": [
     {
       "id": "513d0bb28edb882c",
@@ -31,6 +31,34 @@
       "itemType": "tutorial_explainer",
       "publishedAt": "2026-10-28T05:10:50+00:00",
       "discoveredAt": "2026-10-28T07:19:26.672389+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "c716b55f3433b485",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-tracking-ignores-social-signals/",
+      "title": "Why Brand Trackers and Social Listening Disagree",
+      "titleZh": "Listen Labs 解析品牌追踪与社媒聆听为何得出不同结论",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文分析品牌追踪与社媒聆听数据为何相互矛盾，并归纳出五项结构性原因。他指出社媒发帖者是自选少数人群、互动指标与品牌资产指标衡量的对象不同，还引用一项 2026 年针对 1,457 名意大利成年人的被动测量研究，称 45.9% 的参与者在 43 天窗口内从未接触 TikTok。文中提到 Brandwatch 称情感分析准确率通常约 60–75%，而两名人类对情感判断的一致率约 80%，最后建议用追踪器测量感知、用社媒做早期信号、用行为数据做核验。",
+      "reason": "文章用五项结构性差异解释品牌追踪与社媒聆听为何给出不同数据，并主张让两类数据各司其职，各自承担不同任务。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "文本分析/VOC",
+        "市场研究",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-10T05:05:39+00:00",
+      "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -390,6 +418,35 @@
       "itemType": null,
       "publishedAt": "2026-11-24T05:00:17+00:00",
       "discoveredAt": "2026-11-24T19:23:45.825561+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "07e3ccb9d36cf664",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-latana-alternatives-brand-tracking/",
+      "title": "Latana Alternatives: 7 Brand Tracking Tools Compared",
+      "titleZh": "Latana 替代方案：7 款品牌追踪工具对比",
+      "summaryZh": "Listen Labs 对比 7 款 Latana 替代品牌追踪工具，称 Pulse 在同一波次结合 KPI 追踪与开放对话。Latana Essential 约 €7,900/市场/年，至少 12 个月合约且无免费方案。Pulse 覆盖 45+ 国家、120+ 语言和 50M+ 验证受访者，结果少于 24 小时返回。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "kantar"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-10T05:05:12+00:00",
+      "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 143,
+  "count": 146,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1158,6 +1158,33 @@
       "relation": null
     },
     {
+      "id": "b297ceaa83f957a8",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-brand-tracking-tools-ai/",
+      "title": "The Best Brand Tracking Tools for the AI Era",
+      "titleZh": "AI 时代最佳品牌追踪工具：Listen Labs Pulse 对比 Otterly.AI、Profound 等",
+      "summaryZh": "Listen Labs 发布 AI 时代品牌追踪工具对比，主推将 KPI 与开放式对话配对的 Listen Labs Pulse。Pulse 从 50M+ 验证受访者网络招募，覆盖 45+ 国家和 120+ 种语言，24 小时内出结果，可与 Qualtrics、Decipher 集成。对比中 Otterly.AI 的 Lite 套餐每月 $29 覆盖约 16 个提示词，Profound 已停售自助套餐、改为定制定价企业包。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-10T05:05:45+00:00",
+      "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "f9a2a97e29ddd614",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1259,6 +1286,34 @@
       "itemType": null,
       "publishedAt": "2026-11-02T05:05:25+00:00",
       "discoveredAt": "2026-11-02T17:55:39.509478+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "b2f7fad1d995bf1a",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/usertesting-ai-moderated-interviews/",
+      "title": "UserTesting AI Moderation vs. Listen Labs: What to Know",
+      "titleZh": "UserTesting AI Moderation 与 Listen Labs 对比：AI 辅助与 AI 主持访谈差异解析",
+      "summaryZh": "Listen Labs 对比其 AI 主持访谈与 UserTesting AI Moderation：前者实时追问，后者追问受预写提示限制。Listen Labs 称 50M+ 验证受访者网络覆盖 45+ 国家，支持 120+ 语言，24 小时内交付分析。UserTesting 的 Think Out Loud 每组上限 25 人，仅支持 English、Spanish、French、German。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-10T05:05:06+00:00",
+      "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -1401,6 +1456,35 @@
       "itemType": null,
       "publishedAt": "2026-11-10T05:03:04+00:00",
       "discoveredAt": "2026-11-10T12:14:19.339820+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "07e3ccb9d36cf664",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-latana-alternatives-brand-tracking/",
+      "title": "Latana Alternatives: 7 Brand Tracking Tools Compared",
+      "titleZh": "Latana 替代方案：7 款品牌追踪工具对比",
+      "summaryZh": "Listen Labs 对比 7 款 Latana 替代品牌追踪工具，称 Pulse 在同一波次结合 KPI 追踪与开放对话。Latana Essential 约 €7,900/市场/年，至少 12 个月合约且无免费方案。Pulse 覆盖 45+ 国家、120+ 语言和 50M+ 验证受访者，结果少于 24 小时返回。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "kantar"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-10T05:05:12+00:00",
+      "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
