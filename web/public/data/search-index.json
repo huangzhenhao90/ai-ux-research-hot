@@ -1,5 +1,5 @@
 {
-  "count": 617,
+  "count": 618,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -9640,6 +9640,26 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/voc-program-fragmentation-problem/",
       "publishedAt": "2026-06-22T23:00:00+00:00"
+    },
+    {
+      "id": "7f08e87ee9cf3276",
+      "title": "quantilope's Third Year as the Most Innovative Technology Supplier!",
+      "titleZh": "quantilope 连续第三年获评 Greenbook 2026 GRIT 最具创新技术供应商",
+      "summaryZh": "quantilope 连续第三年获评 Greenbook 2026 GRIT 最具创新技术供应商，技术供应商排名第 1、总榜第 6。其 quinn 已覆盖自主建题与 QA、全方法分析和 quinn Search 洞察搜索，2026 年推出基于自有数据的 Category Twins，Ad Optimizer 可在 60 秒内逐帧分析素材并测量 CEP。",
+      "tags": [
+        "行业动态",
+        "合成用户",
+        "问卷/定量",
+        "市场研究",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "quantilope"
+      ],
+      "category": "industry",
+      "sourceName": "quantilope",
+      "url": "https://www.quantilope.com/resources/quantilopes-third-year-as-the-most-innovative-technology-supplier",
+      "publishedAt": "2026-12-09T13:44:59+00:00"
     },
     {
       "id": "33ceb4bbfc040e9f",

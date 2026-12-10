@@ -1,0 +1,35 @@
+{
+  "id": "2336551f7a7ec119",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.10342v1",
+  "title": "LLM人格在人类政治分歧最大处呈相反趋势",
+  "titleZh": "10个LLM的108万次模拟对比1785名美国成人，发现合成受访者在政治分歧最大处呈相反趋势",
+  "summaryZh": "一项研究以10个LLM的108万次模拟回答对比1785名美国成年人的调查结果，检验议题敏感度、逻辑否定和人口政治人格的影响。人类在敏感议题上的自由派与保守派差距近乎翻倍，而所有LLM人格均反转该模式，且组内差异显著更低。即使做人格匹配，合成受访者也可能导出相反结论。",
+  "reason": "对照108万次LLM模拟与1785名美国成人调查，可看清合成受访者在政治敏感议题上的偏差方向。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "问卷/定量"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-12-06T16:00:00+00:00",
+  "discoveredAt": "2026-12-10T02:32:52.387450+00:00",
+  "status": "duplicate",
+  "dupOf": "58304595711e057e",
+  "relation": "same",
+  "related": [
+    {
+      "id": "58304595711e057e",
+      "title": "How to Use Machine Learning in Qualitative Research",
+      "titleZh": "如何把机器学习用于定性研究，Listen Labs 给出方法分工与复核建议",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/machine-learning-qualitative-research/",
+      "publishedAt": "2026-12-05T05:05:36+00:00"
+    }
+  ]
+}

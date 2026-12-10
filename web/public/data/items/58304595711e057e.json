@@ -25,5 +25,14 @@
   "status": "selected",
   "dupOf": null,
   "relation": "different",
-  "related": []
+  "related": [
+    {
+      "id": "2336551f7a7ec119",
+      "title": "LLM人格在人类政治分歧最大处呈相反趋势",
+      "titleZh": "10个LLM的108万次模拟对比1785名美国成人，发现合成受访者在政治分歧最大处呈相反趋势",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.10342v1",
+      "publishedAt": "2026-12-06T16:00:00+00:00"
+    }
+  ]
 }

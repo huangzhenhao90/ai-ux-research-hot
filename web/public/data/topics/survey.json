@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 143,
+  "count": 144,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -3650,6 +3650,35 @@
       "itemType": null,
       "publishedAt": "2026-08-20T19:53:22+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "7f08e87ee9cf3276",
+      "sourceId": "quantilope",
+      "sourceName": "quantilope",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.quantilope.com/resources/quantilopes-third-year-as-the-most-innovative-technology-supplier",
+      "title": "quantilope's Third Year as the Most Innovative Technology Supplier!",
+      "titleZh": "quantilope 连续第三年获评 Greenbook 2026 GRIT 最具创新技术供应商",
+      "summaryZh": "quantilope 连续第三年获评 Greenbook 2026 GRIT 最具创新技术供应商，技术供应商排名第 1、总榜第 6。其 quinn 已覆盖自主建题与 QA、全方法分析和 quinn Search 洞察搜索，2026 年推出基于自有数据的 Category Twins，Ad Optimizer 可在 60 秒内逐帧分析素材并测量 CEP。",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "合成用户",
+        "问卷/定量",
+        "市场研究",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "quantilope"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-09T13:44:59+00:00",
+      "discoveredAt": "2026-12-10T02:32:52.387450+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
