@@ -1,0 +1,29 @@
+{
+  "id": "c9308e19afb1db8d",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/close-loop-voice-of-customer/",
+  "title": "How to Close the Customer Feedback Loop",
+  "titleZh": "Listen Labs 如何实现客户反馈闭环",
+  "summaryZh": "Listen Labs 用 AI 主持访谈在不到 24 小时内产出客户反馈，并以内外双环和 Research Library 完成闭环。内环规定具名负责人在负面反馈后 24 至 48 小时内联系客户，外环把复现主题交给职能负责人修复并跟踪完成。Research Library 可检索过往研究并附完整来源，Research Agent 提供原话与片段用于个性化跟进。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "提示词/模板",
+    "AI 访谈",
+    "洞察库/ResearchOps"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-11T05:16:19+00:00",
+  "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

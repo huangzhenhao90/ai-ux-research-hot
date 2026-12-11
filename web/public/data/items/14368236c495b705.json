@@ -1,0 +1,30 @@
+{
+  "id": "14368236c495b705",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/consumer-insights-automation-with-ai/",
+  "title": "Consumer Insights Automation With AI: A Practical Guide",
+  "titleZh": "Listen Labs：AI 消费者洞察自动化的实用指南",
+  "summaryZh": "Listen Labs 发布 AI 消费者洞察自动化实用指南，把研究流程拆解为研究设计、招募、访谈、分析、报告与持续监测六个环节。其 AI 主持访谈靠动态追问让回答长度约为平均水平的 3 倍，样本来自 50M+ 受访者网络，Quality Guard 限制每人每月最多参与三项研究。企业可用一个平台以约传统成本三分之一运行更多研究。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "定性分析",
+    "招募/样本",
+    "洞察库/ResearchOps"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-11T05:16:32+00:00",
+  "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

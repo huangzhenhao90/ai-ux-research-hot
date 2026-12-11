@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 126,
+  "count": 129,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -804,6 +804,34 @@
       "itemType": null,
       "publishedAt": "2026-10-24T05:04:39+00:00",
       "discoveredAt": "2026-10-24T15:31:22.793456+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "c9308e19afb1db8d",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/close-loop-voice-of-customer/",
+      "title": "How to Close the Customer Feedback Loop",
+      "titleZh": "Listen Labs 如何实现客户反馈闭环",
+      "summaryZh": "Listen Labs 用 AI 主持访谈在不到 24 小时内产出客户反馈，并以内外双环和 Research Library 完成闭环。内环规定具名负责人在负面反馈后 24 至 48 小时内联系客户，外环把复现主题交给职能负责人修复并跟踪完成。Research Library 可检索过往研究并附完整来源，Research Agent 提供原话与片段用于个性化跟进。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "提示词/模板",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:16:19+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2249,6 +2277,64 @@
       "itemType": null,
       "publishedAt": "2026-11-23T05:04:29+00:00",
       "discoveredAt": "2026-11-23T19:54:58.272782+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "14368236c495b705",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/consumer-insights-automation-with-ai/",
+      "title": "Consumer Insights Automation With AI: A Practical Guide",
+      "titleZh": "Listen Labs：AI 消费者洞察自动化的实用指南",
+      "summaryZh": "Listen Labs 发布 AI 消费者洞察自动化实用指南，把研究流程拆解为研究设计、招募、访谈、分析、报告与持续监测六个环节。其 AI 主持访谈靠动态追问让回答长度约为平均水平的 3 倍，样本来自 50M+ 受访者网络，Quality Guard 限制每人每月最多参与三项研究。企业可用一个平台以约传统成本三分之一运行更多研究。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:16:32+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "dda05892be96cca6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/scaling-qualitative-brand-insights-ai/",
+      "title": "How to Scale Brand Insights Without Losing Depth",
+      "titleZh": "Listen Labs 如何规模化品牌洞察而不失深度",
+      "summaryZh": "Listen Labs 拆解出用 AI 主持访谈规模化品牌洞察的六步流程，交付 24 小时内完成，成本约为传统定性研究的三分之一。其 AI 访谈官同时跟进数百名受访者，92% 对 AI 主持评价最舒适，32% 表示更少感到被评判。Quality Guard 按行为与意图信号筛人，Pulse 把 KPI 变化与开放式回答关联。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "问卷/定量",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:16:26+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

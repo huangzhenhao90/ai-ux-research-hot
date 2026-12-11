@@ -3,7 +3,7 @@
   "name": "Maze",
   "group": "company",
   "definition": "Maze 的快速研究平台、AI 功能与研究方法内容。",
-  "count": 20,
+  "count": 21,
   "items": [
     {
       "id": "ddda8effcf446274",
@@ -307,6 +307,36 @@
       "itemType": null,
       "publishedAt": "2026-11-12T05:00:30+00:00",
       "discoveredAt": "2026-11-12T16:38:15.630649+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "9a72c1dc91edb811",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-user-testing-tools-comparison/",
+      "title": "Best User Testing Tools: How to Choose the Right One",
+      "titleZh": "最佳用户测试工具怎么选：Listen Labs、UserTesting、Maze 等对比",
+      "summaryZh": "Listen Labs 在指南中对比自家平台与 UserTesting、Maze、Lookback 等用户测试工具。Listen Labs 称 50M+ 受访者网络和 AI 主持访谈可在不到 24 小时内完成数百场访谈。UserTesting 年合同约 $12,000-$114,000，动态追问使回答长度达平均 3x。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "maze",
+        "optimal-workshop"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:05:37+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

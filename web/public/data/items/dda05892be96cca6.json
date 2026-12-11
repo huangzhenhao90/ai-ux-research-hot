@@ -1,0 +1,30 @@
+{
+  "id": "dda05892be96cca6",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/scaling-qualitative-brand-insights-ai/",
+  "title": "How to Scale Brand Insights Without Losing Depth",
+  "titleZh": "Listen Labs 如何规模化品牌洞察而不失深度",
+  "summaryZh": "Listen Labs 拆解出用 AI 主持访谈规模化品牌洞察的六步流程，交付 24 小时内完成，成本约为传统定性研究的三分之一。其 AI 访谈官同时跟进数百名受访者，92% 对 AI 主持评价最舒适，32% 表示更少感到被评判。Quality Guard 按行为与意图信号筛人，Pulse 把 KPI 变化与开放式回答关联。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "问卷/定量",
+    "招募/样本",
+    "洞察库/ResearchOps"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-11T05:16:26+00:00",
+  "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

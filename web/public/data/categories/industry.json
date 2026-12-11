@@ -3,7 +3,7 @@
   "label": "行业",
   "section": "行业动态",
   "commentary": false,
-  "count": 29,
+  "count": 30,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -740,6 +740,32 @@
       "itemType": null,
       "publishedAt": "2026-10-20T05:15:31+00:00",
       "discoveredAt": "2026-10-21T14:44:20.522731+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "da6e751c54407bee",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/flair-collection/flair-brazil-2027-where-future-meets-reality",
+      "title": "Flair Brazil 2027: Where the Future Meets Reality",
+      "titleZh": "Flair Brazil 2027：未来与现实交汇",
+      "summaryZh": "最新版 Flair Brazil 2027 探讨巴西：许多与未来相关的力量已经在该国到来。该版本以“未来与现实交汇”为视角，呈现这些力量已在该国成为现实的图景",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T09:12:46+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

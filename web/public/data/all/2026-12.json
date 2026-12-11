@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 85,
+  "count": 92,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -486,6 +486,34 @@
       "itemType": null,
       "publishedAt": "2026-12-08T14:00:00+00:00",
       "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "c9308e19afb1db8d",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/close-loop-voice-of-customer/",
+      "title": "How to Close the Customer Feedback Loop",
+      "titleZh": "Listen Labs 如何实现客户反馈闭环",
+      "summaryZh": "Listen Labs 用 AI 主持访谈在不到 24 小时内产出客户反馈，并以内外双环和 Research Library 完成闭环。内环规定具名负责人在负面反馈后 24 至 48 小时内联系客户，外环把复现主题交给职能负责人修复并跟踪完成。Research Library 可检索过往研究并附完整来源，Research Agent 提供原话与片段用于个性化跟进。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "提示词/模板",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:16:19+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -1330,6 +1358,64 @@
       "relation": null
     },
     {
+      "id": "14368236c495b705",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/consumer-insights-automation-with-ai/",
+      "title": "Consumer Insights Automation With AI: A Practical Guide",
+      "titleZh": "Listen Labs：AI 消费者洞察自动化的实用指南",
+      "summaryZh": "Listen Labs 发布 AI 消费者洞察自动化实用指南，把研究流程拆解为研究设计、招募、访谈、分析、报告与持续监测六个环节。其 AI 主持访谈靠动态追问让回答长度约为平均水平的 3 倍，样本来自 50M+ 受访者网络，Quality Guard 限制每人每月最多参与三项研究。企业可用一个平台以约传统成本三分之一运行更多研究。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:16:32+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "dda05892be96cca6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/scaling-qualitative-brand-insights-ai/",
+      "title": "How to Scale Brand Insights Without Losing Depth",
+      "titleZh": "Listen Labs 如何规模化品牌洞察而不失深度",
+      "summaryZh": "Listen Labs 拆解出用 AI 主持访谈规模化品牌洞察的六步流程，交付 24 小时内完成，成本约为传统定性研究的三分之一。其 AI 访谈官同时跟进数百名受访者，92% 对 AI 主持评价最舒适，32% 表示更少感到被评判。Quality Guard 按行为与意图信号筛人，Pulse 把 KPI 变化与开放式回答关联。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "问卷/定量",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:16:26+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "6ce9ea02d7e6f096",
       "sourceId": "ipsos",
       "sourceName": "Ipsos",
@@ -1637,6 +1723,32 @@
       "relation": null
     },
     {
+      "id": "2cc8ad4885dd4c3e",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/ipsos-launches-product-studio-new-era-product-testing",
+      "title": "Ipsos Launches Product Studio: A New Era of Product Testing",
+      "titleZh": "Ipsos 推出 Product Studio：产品测试新纪元",
+      "summaryZh": "Ipsos 推出 Product Studio，面向产品测试，将 AI 速度、科学严谨性与深度人类洞察结合。该产品被定位为产品测试的新阶段。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "工具发布",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-10T17:27:53+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "f8f1c9eef1c5fb9c",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1716,6 +1828,36 @@
       "itemType": null,
       "publishedAt": "2026-12-01T13:30:46+00:00",
       "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "9a72c1dc91edb811",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-user-testing-tools-comparison/",
+      "title": "Best User Testing Tools: How to Choose the Right One",
+      "titleZh": "最佳用户测试工具怎么选：Listen Labs、UserTesting、Maze 等对比",
+      "summaryZh": "Listen Labs 在指南中对比自家平台与 UserTesting、Maze、Lookback 等用户测试工具。Listen Labs 称 50M+ 受访者网络和 AI 主持访谈可在不到 24 小时内完成数百场访谈。UserTesting 年合同约 $12,000-$114,000，动态追问使回答长度达平均 3x。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "maze",
+        "optimal-workshop"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:05:37+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -1862,6 +2004,39 @@
       "itemType": null,
       "publishedAt": "2026-12-03T18:12:23+00:00",
       "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f2419b9cda72a969",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-market-research-platforms/",
+      "title": "The Best Market Research Platforms of 2026",
+      "titleZh": "2026 年最佳市场研究平台盘点：Listen Labs 居首",
+      "summaryZh": "Listen Labs 在 2026 年最佳市场研究平台盘点中位列首选，称其把研究设计、招募、AI 主持访谈、分析和交付整合到一个平台。其验证受访者网络覆盖 50M+ 人、45+ 个国家与 120+ 种语言，可在不到 24 小时内交付结果，成本约为传统方式的三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "定性分析",
+        "AI 访谈",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "surveymonkey",
+        "ipsos",
+        "kantar"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T05:05:30+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2321,6 +2496,32 @@
       "itemType": null,
       "publishedAt": "2026-12-08T21:13:38+00:00",
       "discoveredAt": "2026-12-08T23:13:24.493513+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "da6e751c54407bee",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/flair-collection/flair-brazil-2027-where-future-meets-reality",
+      "title": "Flair Brazil 2027: Where the Future Meets Reality",
+      "titleZh": "Flair Brazil 2027：未来与现实交汇",
+      "summaryZh": "最新版 Flair Brazil 2027 探讨巴西：许多与未来相关的力量已经在该国到来。该版本以“未来与现实交汇”为视角，呈现这些力量已在该国成为现实的图景",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T09:12:46+00:00",
+      "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
