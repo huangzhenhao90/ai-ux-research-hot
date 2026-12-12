@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 146,
+  "count": 147,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -3288,6 +3288,33 @@
       "itemType": null,
       "publishedAt": "2026-10-28T23:23:05+00:00",
       "discoveredAt": "2026-10-29T03:46:48.732266+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "24d1cb6098b53864",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-turnaround-time/",
+      "title": "How Fast Is a Customer Insights Platform, Really?",
+      "titleZh": "Listen Labs：客户洞察平台到底有多快？",
+      "summaryZh": "Listen Labs 称其客户洞察平台把完整研究周期从传统 4–6 周压缩到 24 小时内。平台将研究设计、招募、AI 主持访谈和交付整合到一个工作流，依托 50M+ 验证受访者网络、覆盖 45+ 国家和 120+ 语言，并已进行逾 100 万次 AI 客户访谈。其 Research Agent 可在不到一分钟内生成幻灯、备忘录、高光片段和图表。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-12T05:23:01+00:00",
+      "discoveredAt": "2026-12-12T23:44:53.248523+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

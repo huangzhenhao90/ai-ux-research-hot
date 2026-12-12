@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-12T05:19:03.094975+00:00",
+  "generatedAt": "2026-12-12T23:44:53.248523+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "count": 1,
       "items": [
         {
-          "id": "c716b55f3433b485",
+          "id": "5608927c96ef325f",
           "sourceId": "listen-labs",
           "sourceName": "Listen Labs",
           "venue": null,
           "tier": "T1",
-          "url": "https://listenlabs.com/articles/brand-tracking-ignores-social-signals/",
-          "title": "Why Brand Trackers and Social Listening Disagree",
-          "titleZh": "Listen Labs 解析品牌追踪与社媒聆听为何得出不同结论",
-          "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文分析品牌追踪与社媒聆听数据为何相互矛盾，并归纳出五项结构性原因。他指出社媒发帖者是自选少数人群、互动指标与品牌资产指标衡量的对象不同，还引用一项 2026 年针对 1,457 名意大利成年人的被动测量研究，称 45.9% 的参与者在 43 天窗口内从未接触 TikTok。文中提到 Brandwatch 称情感分析准确率通常约 60–75%，而两名人类对情感判断的一致率约 80%，最后建议用追踪器测量感知、用社媒做早期信号、用行为数据做核验。",
-          "reason": "文章用五项结构性差异解释品牌追踪与社媒聆听为何给出不同数据，并主张让两类数据各司其职，各自承担不同任务。",
+          "url": "https://listenlabs.com/articles/why-brand-awareness-metrics-plateau/",
+          "title": "Why Brand Awareness Metrics Plateau and What to Do",
+          "titleZh": "Listen Labs 解析品牌知名度指标停滞原因与排查方法",
+          "summaryZh": "Listen Labs 的 Anish Rao 撰文解释品牌知名度指标为何会在多轮追踪中停滞，并给出按指标梯度、触达饱和、创意疲劳和测量偏差逐项排查的六步检查。文章以每波 300 次访谈为例说明单次结果误差约 ±5.7 个百分点、波间变化约 ±8.0 个百分点，并提到辅助认知题放在无提示回忆前可能抬高后者 20 至 30 个百分点。",
+          "reason": "文章把品牌知名度指标停滞拆成自然上限、触达饱和、创意疲劳和测量偏差，并给出可复用的排查步骤。",
           "category": "methods",
           "tags": [
             "方法/实践",
-            "文本分析/VOC",
             "市场研究",
+            "问卷/定量",
             "Qualtrics"
           ],
           "entities": [
             "listen-labs"
           ],
           "itemType": "tutorial_explainer",
-          "publishedAt": "2026-12-10T05:05:39+00:00",
-          "discoveredAt": "2026-12-10T19:18:25.277981+00:00",
+          "publishedAt": "2026-12-12T05:24:32+00:00",
+          "discoveredAt": "2026-12-12T23:44:53.248523+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"

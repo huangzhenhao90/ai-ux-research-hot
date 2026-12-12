@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:19:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:44:53 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 解析品牌知名度指标停滞原因与排查方法</title>
+      <link>https://listenlabs.com/articles/why-brand-awareness-metrics-plateau/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/why-brand-awareness-metrics-plateau/</guid>
+      <pubDate>Sat, 12 Dec 2026 05:24:32 GMT</pubDate>
+      <description>Listen Labs 的 Anish Rao 撰文解释品牌知名度指标为何会在多轮追踪中停滞，并给出按指标梯度、触达饱和、创意疲劳和测量偏差逐项排查的六步检查。文章以每波 300 次访谈为例说明单次结果误差约 ±5.7 个百分点、波间变化约 ±8.0 个百分点，并提到辅助认知题放在无提示回忆前可能抬高后者 20 至 30 个百分点。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>Listen Labs 解析品牌追踪与社媒聆听为何得出不同结论</title>
       <link>https://listenlabs.com/articles/brand-tracking-ignores-social-signals/</link>
@@ -448,15 +457,6 @@
       <description>在 Deck 负责计算机使用智能体的作者根据数千次智能体运行记录提出，智能体卡住的地方几乎都是人也卡住的地方，只是人会用猜测、重试和问同事把它掩盖过去。失败集中在标签含糊、状态隐藏、弹窗打断、会话超时和成功没有提示这几类，与屏幕阅读器等辅助技术所需的修复方向一致。作者据此给出可用于设计评审的自查问题，例如不会猜测的人能否走完流程、成功是否会明确告知。</description>
       <category>UX Collective</category>
       <category>opinion</category>
-    </item>
-    <item>
-      <title>Listen Labs 详解合成受访者虚拟焦点小组的四类失效模式与五步验证流程</title>
-      <link>https://listenlabs.com/articles/virtual-focus-groups-synthetic-respondents/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/virtual-focus-groups-synthetic-respondents/</guid>
-      <pubDate>Tue, 03 Nov 2026 05:05:53 GMT</pubDate>
-      <description>Listen Labs 发布指南，拆解合成受访者虚拟焦点小组的三步运行方式、四类失效模式与五步验证流程。指南引用 Pew Research Center 2026 年 9 月 30 日的方法学研究，称 AI 数字孪生受访者在个体层面约 55% 的回答与真实样本库受访者一致，与真人调查估计平均相差约 12 个百分点；另引 Political Analysis 2024 年 Bisbee 等人的研究，48% 的合成回答回归系数与真人基准存在显著差异，其中 32% 符号相反。验证流程要求用同一刺激材料、10–20 名已验证真实受访者独立执行，比较偏好方向与用词，并在定价、发布等高风险决策前以真人样本重新验证。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
     </item>
   </channel>
 </rss>

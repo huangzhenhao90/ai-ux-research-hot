@@ -1,5 +1,5 @@
 {
-  "count": 634,
+  "count": 639,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1718,6 +1718,25 @@
       "publishedAt": "2026-10-28T05:10:50+00:00"
     },
     {
+      "id": "5608927c96ef325f",
+      "title": "Why Brand Awareness Metrics Plateau and What to Do",
+      "titleZh": "Listen Labs 解析品牌知名度指标停滞原因与排查方法",
+      "summaryZh": "Listen Labs 的 Anish Rao 撰文解释品牌知名度指标为何会在多轮追踪中停滞，并给出按指标梯度、触达饱和、创意疲劳和测量偏差逐项排查的六步检查。文章以每波 300 次访谈为例说明单次结果误差约 ±5.7 个百分点、波间变化约 ±8.0 个百分点，并提到辅助认知题放在无提示回忆前可能抬高后者 20 至 30 个百分点。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/why-brand-awareness-metrics-plateau/",
+      "publishedAt": "2026-12-12T05:24:32+00:00"
+    },
+    {
       "id": "15545c0e8aff21c7",
       "title": "双层情感框架：网页搜索中可扩展的多模态UX归因",
       "titleZh": "双层情感框架：网页搜索中可扩展的多模态UX归因",
@@ -2050,6 +2069,24 @@
       "sourceName": "arXiv cs.HC",
       "url": "https://arxiv.org/abs/2610.28929",
       "publishedAt": "2026-10-27T04:00:00+00:00"
+    },
+    {
+      "id": "484bbe8ae9205be8",
+      "title": "How to Set Brand Tracking Benchmarks That Work",
+      "titleZh": "Listen Labs 介绍如何设置有效的品牌追踪基准",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文介绍如何设置有效的品牌追踪基准。文章建议锁定 5 至 8 个核心指标，并保持定义、问题措辞、量表和答案顺序在各波次间一致。建立基线时使用自有波次历史和三到五个主要竞品，目标按基线加阈值设定，阈值不低于历史波动的噪声带。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/set-brand-tracking-benchmarks/",
+      "publishedAt": "2026-12-12T05:24:37+00:00"
     },
     {
       "id": "9d346b4459670577",
@@ -2594,6 +2631,25 @@
       "sourceName": "Cint",
       "url": "https://www.cint.com/blog/tmre-2026-ai-moderated-interviews/",
       "publishedAt": "2026-10-20T20:46:56+00:00"
+    },
+    {
+      "id": "f53cb6c13dd94a9a",
+      "title": "How to Run a Market Research Survey for Your Startup",
+      "titleZh": "Listen Labs 介绍创业公司开展市场调研问卷的五步流程",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 发布创业公司市场调研问卷的五步操作指南，从锚定一个决策、甄别能回答的人，到样本量和结果呈现逐条给出做法。文中引用 Sheeran 2002 年覆盖 422 项研究的元分析，指出行为意向只解释后续行为约 28% 的方差，并提到一次 Verasight 随机试验中 AI 主持访谈的受访者人均字数是书面问卷开放题的 4.8 倍。指南建议每个需要单独分析的细分至少约 100 份样本，少于 30 份时细分结论只具提示性，并列出五类把答案锚定到过往行为、数字或具体条件的问题模板。",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "AI 访谈",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/use-surveys-startup-market-research/",
+      "publishedAt": "2026-12-12T05:24:25+00:00"
     },
     {
       "id": "c716b55f3433b485",
@@ -7948,6 +8004,24 @@
       "publishedAt": "2025-01-07T13:37:33+00:00"
     },
     {
+      "id": "a4a35df1b9f6f1ba",
+      "title": "Food and Beverage Market Segmentation Guide",
+      "titleZh": "Listen Labs 食品饮料市场细分指南",
+      "summaryZh": "Listen Labs 的食品饮料市场细分指南梳理六种细分基础，强调细分定义需由消费者验证。其平台用 AI 主持访谈、Emotional Intelligence 分析和 MaxDiff 检验人口统计与行为假设，Research Agent 能在不到一分钟内整理数百场访谈。指南还以 McDonald’s 的日段、Coca-Cola 的六种消费使命和 Oatly 的价值观细分说明应用。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/food-beverage-market-segmentation/",
+      "publishedAt": "2026-12-12T05:23:06+00:00"
+    },
+    {
       "id": "c264e7cb95d140d4",
       "title": "SOC 2 Compliant AI Research Platforms for Consumer Insights",
       "titleZh": "面向消费洞察的 SOC 2 合规 AI 研究平台盘点：Listen Labs 将自家平台列为最强选择",
@@ -9845,6 +9919,24 @@
       "sourceName": "UX Collective",
       "url": "https://uxdesign.cc/designing-for-ai-deep-research-lessons-from-google-perplexity-and-microsoft-b32fa2f21e7e?source=rss----138adf9c44c---4",
       "publishedAt": "2026-10-28T23:23:05+00:00"
+    },
+    {
+      "id": "24d1cb6098b53864",
+      "title": "How Fast Is a Customer Insights Platform, Really?",
+      "titleZh": "Listen Labs：客户洞察平台到底有多快？",
+      "summaryZh": "Listen Labs 称其客户洞察平台把完整研究周期从传统 4–6 周压缩到 24 小时内。平台将研究设计、招募、AI 主持访谈和交付整合到一个工作流，依托 50M+ 验证受访者网络、覆盖 45+ 国家和 120+ 语言，并已进行逾 100 万次 AI 客户访谈。其 Research Agent 可在不到一分钟内生成幻灯、备忘录、高光片段和图表。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-turnaround-time/",
+      "publishedAt": "2026-12-12T05:23:01+00:00"
     },
     {
       "id": "55c53529f9f55413",

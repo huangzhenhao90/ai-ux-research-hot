@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 129,
+  "count": 131,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -583,6 +583,34 @@
       "publishedAt": "2026-11-20T05:01:43+00:00",
       "discoveredAt": "2026-11-20T16:45:54.869086+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "f53cb6c13dd94a9a",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/use-surveys-startup-market-research/",
+      "title": "How to Run a Market Research Survey for Your Startup",
+      "titleZh": "Listen Labs 介绍创业公司开展市场调研问卷的五步流程",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 发布创业公司市场调研问卷的五步操作指南，从锚定一个决策、甄别能回答的人，到样本量和结果呈现逐条给出做法。文中引用 Sheeran 2002 年覆盖 422 项研究的元分析，指出行为意向只解释后续行为约 28% 的方差，并提到一次 Verasight 随机试验中 AI 主持访谈的受访者人均字数是书面问卷开放题的 4.8 倍。指南建议每个需要单独分析的细分至少约 100 份样本，少于 30 份时细分结论只具提示性，并列出五类把答案锚定到过往行为、数字或具体条件的问题模板。",
+      "reason": "文中给出五类锚定真实行为的问题模板、分段样本量下限和结果呈现顺序，可直接用来改造创业期问卷流程。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "AI 访谈",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-12T05:24:25+00:00",
+      "discoveredAt": "2026-12-12T23:44:53.248523+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },
@@ -3369,6 +3397,33 @@
       "itemType": null,
       "publishedAt": "2026-11-24T05:00:23+00:00",
       "discoveredAt": "2026-11-24T19:23:45.825561+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "24d1cb6098b53864",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/customer-insights-platform-turnaround-time/",
+      "title": "How Fast Is a Customer Insights Platform, Really?",
+      "titleZh": "Listen Labs：客户洞察平台到底有多快？",
+      "summaryZh": "Listen Labs 称其客户洞察平台把完整研究周期从传统 4–6 周压缩到 24 小时内。平台将研究设计、招募、AI 主持访谈和交付整合到一个工作流，依托 50M+ 验证受访者网络、覆盖 45+ 国家和 120+ 语言，并已进行逾 100 万次 AI 客户访谈。其 Research Agent 可在不到一分钟内生成幻灯、备忘录、高光片段和图表。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-12T05:23:01+00:00",
+      "discoveredAt": "2026-12-12T23:44:53.248523+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

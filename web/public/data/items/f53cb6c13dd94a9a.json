@@ -1,0 +1,29 @@
+{
+  "id": "f53cb6c13dd94a9a",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/use-surveys-startup-market-research/",
+  "title": "How to Run a Market Research Survey for Your Startup",
+  "titleZh": "Listen Labs 介绍创业公司开展市场调研问卷的五步流程",
+  "summaryZh": "Listen Labs 增长负责人 Anish Rao 发布创业公司市场调研问卷的五步操作指南，从锚定一个决策、甄别能回答的人，到样本量和结果呈现逐条给出做法。文中引用 Sheeran 2002 年覆盖 422 项研究的元分析，指出行为意向只解释后续行为约 28% 的方差，并提到一次 Verasight 随机试验中 AI 主持访谈的受访者人均字数是书面问卷开放题的 4.8 倍。指南建议每个需要单独分析的细分至少约 100 份样本，少于 30 份时细分结论只具提示性，并列出五类把答案锚定到过往行为、数字或具体条件的问题模板。",
+  "reason": "文中给出五类锚定真实行为的问题模板、分段样本量下限和结果呈现顺序，可直接用来改造创业期问卷流程。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "问卷/定量",
+    "AI 访谈",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "method_or_template",
+  "publishedAt": "2026-12-12T05:24:25+00:00",
+  "discoveredAt": "2026-12-12T23:44:53.248523+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}
