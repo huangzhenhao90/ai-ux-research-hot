@@ -1,0 +1,25 @@
+{
+  "id": "eaa60011ad2430be",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.08240v1",
+  "title": "用户模拟中错误的统一分解",
+  "titleZh": "LLM 用户模拟误差的统一分解",
+  "summaryZh": "该论文提出一种 LLM 用户模拟误差的统一分解，从潜在人格、构造表征、人类及 LLM 行为分布一直拆到测量结果。其主张逐轴报告保真度，区分人格可控性、样本代表性、行为真实性、评判可靠性与覆盖范围等失效来源。保真度与下游预测效度需分开评估。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "合成用户"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-03T16:00:00+00:00",
+  "discoveredAt": "2026-12-12T05:19:03.094975+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -1,5 +1,5 @@
 {
-  "count": 630,
+  "count": 634,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -884,6 +884,22 @@
       "publishedAt": "2026-07-24T00:00:00+00:00"
     },
     {
+      "id": "e6b36b210b30480b",
+      "title": "角色画像编码态度，人口统计特征编码属性：探查语言模型中的调查受访者表征",
+      "titleZh": "研究探测LLM对895名调查受访者的表征，人格文本提示优于人口属性",
+      "summaryZh": "一项研究比较了用人口属性与社交媒体叙事人格提示LLM来模拟895名调查受访者时的内部表征，发现人格文本对意识形态和投票选择的利用显著优于人口属性。模型答案可由隐藏状态部分解码，人口属性带来的增益甚微，但年龄与性别仍可被推断。",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09065v1",
+      "publishedAt": "2026-12-04T16:00:00+00:00"
+    },
+    {
       "id": "ed58590e2894389a",
       "title": "讲述并非看见：文本人物画像很少使视觉语言模型如被描述者般作答",
       "titleZh": "14 个视觉语言模型测试显示文本人物画像难以复现被描述者的作答",
@@ -1752,6 +1768,21 @@
       "publishedAt": "2026-10-28T23:24:01+00:00"
     },
     {
+      "id": "eaa60011ad2430be",
+      "title": "用户模拟中错误的统一分解",
+      "titleZh": "LLM 用户模拟误差的统一分解",
+      "summaryZh": "该论文提出一种 LLM 用户模拟误差的统一分解，从潜在人格、构造表征、人类及 LLM 行为分布一直拆到测量结果。其主张逐轴报告保真度，区分人格可控性、样本代表性、行为真实性、评判可靠性与覆盖范围等失效来源。保真度与下游预测效度需分开评估。",
+      "tags": [
+        "方法/实践",
+        "合成用户"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.08240v1",
+      "publishedAt": "2026-12-03T16:00:00+00:00"
+    },
+    {
       "id": "129e22b2618f759a",
       "title": "Sycamore: Grounded Synthetic Evaluation for Visualization Systems",
       "titleZh": "Sycamore：用基于访谈证据的合成用户评估可视化系统",
@@ -2219,6 +2250,21 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/explanatory-sequential-research-design-delvetool/",
       "publishedAt": "2026-08-04T00:00:00+00:00"
+    },
+    {
+      "id": "dddbe3fde7164536",
+      "title": "从提示工程到上下文工程：当代 AI 工具实践指南",
+      "titleZh": "从提示工程到上下文工程：当代 AI 工具实践指南提出 CONTEXT 七层框架",
+      "summaryZh": "面向 AI 工具用户的实践指南提出 CONTEXT 七层框架、5C 跨会话生命周期和 L0—L6 成熟度模型，强调回答质量不仅取决于提示词，还取决于模型行动时可用的记忆、文件、工具与环境信息。指南还梳理上下文失效类型，并比较 ChatGPT、Claude、Gemini 等工具的上下文能力。",
+      "tags": [
+        "方法/实践",
+        "Agent"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12444v1",
+      "publishedAt": "2026-12-07T16:00:00+00:00"
     },
     {
       "id": "706403dd4b30e52f",
@@ -6393,6 +6439,23 @@
       "sourceName": "Quirkos",
       "url": "https://www.quirkos.com/blog/post/qualitative-codes-themes-names-uncertainty/",
       "publishedAt": "2025-02-25T11:29:07+00:00"
+    },
+    {
+      "id": "f293966fae3fa76c",
+      "title": "Quirkos Unwrapped 2026: Highlighting amazing research by Quirkos users",
+      "titleZh": "Quirkos Unwrapped 2026：盘点 Quirkos 用户的定性研究",
+      "summaryZh": "Quirkos Unwrapped 2026 盘点了今年使用 Quirkos 的定性研究，仅免费数据库就找到 250+ 篇期刊论文、200+ 篇学位论文、10+ 个书籍章节和 10+ 篇会议论文。Quirkos 今年8月还宣布不会加入任何“AI”分析，并至少两年不涨价。",
+      "tags": [
+        "行业动态",
+        "定性分析"
+      ],
+      "entities": [
+        "quirkos"
+      ],
+      "category": "industry",
+      "sourceName": "Quirkos",
+      "url": "https://www.quirkos.com/blog/post/quirkos-unwrapped-2026-highlighting-amazing-research-by-quirkos-users/",
+      "publishedAt": "2026-12-11T12:00:04+00:00"
     },
     {
       "id": "6b5661c61e9cdbf7",

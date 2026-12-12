@@ -3,7 +3,7 @@
   "name": "方法",
   "group": "genre",
   "definition": "能照着做的研究流程、模板与质检办法。",
-  "count": 256,
+  "count": 258,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -831,6 +831,30 @@
       "relation": null
     },
     {
+      "id": "eaa60011ad2430be",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.08240v1",
+      "title": "用户模拟中错误的统一分解",
+      "titleZh": "LLM 用户模拟误差的统一分解",
+      "summaryZh": "该论文提出一种 LLM 用户模拟误差的统一分解，从潜在人格、构造表征、人类及 LLM 行为分布一直拆到测量结果。其主张逐轴报告保真度，区分人格可控性、样本代表性、行为真实性、评判可靠性与覆盖范围等失效来源。保真度与下游预测效度需分开评估。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "合成用户"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-03T16:00:00+00:00",
+      "discoveredAt": "2026-12-12T05:19:03.094975+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "64c8d6b14fcc84d0",
       "sourceId": "delve",
       "sourceName": "Delve",
@@ -1167,6 +1191,30 @@
       "publishedAt": "2026-08-04T00:00:00+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "dddbe3fde7164536",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.12444v1",
+      "title": "从提示工程到上下文工程：当代 AI 工具实践指南",
+      "titleZh": "从提示工程到上下文工程：当代 AI 工具实践指南提出 CONTEXT 七层框架",
+      "summaryZh": "面向 AI 工具用户的实践指南提出 CONTEXT 七层框架、5C 跨会话生命周期和 L0—L6 成熟度模型，强调回答质量不仅取决于提示词，还取决于模型行动时可用的记忆、文件、工具与环境信息。指南还梳理上下文失效类型，并比较 ChatGPT、Claude、Gemini 等工具的上下文能力。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "Agent"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-07T16:00:00+00:00",
+      "discoveredAt": "2026-12-12T05:19:03.094975+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": null
     },

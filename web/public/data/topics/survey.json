@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 148,
+  "count": 149,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -576,6 +576,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "same"
+    },
+    {
+      "id": "e6b36b210b30480b",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.09065v1",
+      "title": "角色画像编码态度，人口统计特征编码属性：探查语言模型中的调查受访者表征",
+      "titleZh": "研究探测LLM对895名调查受访者的表征，人格文本提示优于人口属性",
+      "summaryZh": "一项研究比较了用人口属性与社交媒体叙事人格提示LLM来模拟895名调查受访者时的内部表征，发现人格文本对意识形态和投票选择的利用显著优于人口属性。模型答案可由隐藏状态部分解码，人口属性带来的增益甚微，但年龄与性别仍可被推断。",
+      "reason": "研究对比人口属性与人格文本两类提示方式，并用隐藏状态解码模型答案，为合成受访者的构建方式提供了可比较的参照。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-04T16:00:00+00:00",
+      "discoveredAt": "2026-12-12T05:19:03.094975+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "1a72219b0e296b0c",

@@ -5,7 +5,7 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:59:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:19:03 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
     <item>
@@ -52,6 +52,15 @@
       <description>的 UX 研究方法速查表把研究方法与配套活动对应到 Discover、Explore、Test、Listen 四个产品开发阶段。文章说明这些方法与活动并非某一阶段专属，同一方法可用于多个阶段，速查表标注的是它最可能发挥作用的环节，并回应了何时做用户研究这一问题</description>
       <category>Nielsen Norman Group</category>
       <category>methods</category>
+    </item>
+    <item>
+      <title>研究探测LLM对895名调查受访者的表征，人格文本提示优于人口属性</title>
+      <link>https://arxiv.org/abs/2612.09065v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.09065v1</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一项研究比较了用人口属性与社交媒体叙事人格提示LLM来模拟895名调查受访者时的内部表征，发现人格文本对意识形态和投票选择的利用显著优于人口属性。模型答案可由隐藏状态部分解码，人口属性带来的增益甚微，但年龄与性别仍可被推断。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
+      <category>research</category>
     </item>
     <item>
       <title>作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属</title>
@@ -448,15 +457,6 @@
       <description>Listen Labs 发布指南，拆解合成受访者虚拟焦点小组的三步运行方式、四类失效模式与五步验证流程。指南引用 Pew Research Center 2026 年 9 月 30 日的方法学研究，称 AI 数字孪生受访者在个体层面约 55% 的回答与真实样本库受访者一致，与真人调查估计平均相差约 12 个百分点；另引 Political Analysis 2024 年 Bisbee 等人的研究，48% 的合成回答回归系数与真人基准存在显著差异，其中 32% 符号相反。验证流程要求用同一刺激材料、10–20 名已验证真实受访者独立执行，比较偏好方向与用词，并在定价、发布等高风险决策前以真人样本重新验证。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>LLM 合成人群研究：人物角色并非人，身份是状态而非属性</title>
-      <link>https://arxiv.org/abs/2611.05292v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.05292v1</guid>
-      <pubDate>Mon, 02 Nov 2026 16:00:00 GMT</pubDate>
-      <description>一篇聚焦 LLM 合成人群的研究指出，固定人格模拟难以复现具体情境中的群体行为，并提出以人在情境中为核心的评估标准与设计方法。研究区分稳定特质、情境唤起的身份与情境本身，并在 Reddit 语料及临床试验招募调查上验证。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
     </item>
   </channel>
 </rss>

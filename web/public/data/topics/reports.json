@@ -3,7 +3,7 @@
   "name": "行业报告",
   "group": "genre",
   "definition": "调研公司报告、行业协会规范与市场结构变化。",
-  "count": 34,
+  "count": 35,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -238,6 +238,32 @@
       "itemType": null,
       "publishedAt": "2026-10-27T15:26:04+00:00",
       "discoveredAt": "2026-10-27T20:28:37.686022+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f293966fae3fa76c",
+      "sourceId": "quirkos",
+      "sourceName": "Quirkos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.quirkos.com/blog/post/quirkos-unwrapped-2026-highlighting-amazing-research-by-quirkos-users/",
+      "title": "Quirkos Unwrapped 2026: Highlighting amazing research by Quirkos users",
+      "titleZh": "Quirkos Unwrapped 2026：盘点 Quirkos 用户的定性研究",
+      "summaryZh": "Quirkos Unwrapped 2026 盘点了今年使用 Quirkos 的定性研究，仅免费数据库就找到 250+ 篇期刊论文、200+ 篇学位论文、10+ 个书籍章节和 10+ 篇会议论文。Quirkos 今年8月还宣布不会加入任何“AI”分析，并至少两年不涨价。",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "定性分析"
+      ],
+      "entities": [
+        "quirkos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-11T12:00:04+00:00",
+      "discoveredAt": "2026-12-12T05:19:03.094975+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
