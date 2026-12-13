@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 163,
+  "count": 165,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -300,6 +300,36 @@
       "status": "selected",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "83dba5ed31d9096b",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+      "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+      "titleZh": "AI 不会告诉你需要听到的话，合成用户只会复述你的假设",
+      "summaryZh": "作者批评合成用户和 AI 主持访谈难以承担深度发现研究，因为前者倾向附和假设，后者不会追问脚本外回答。文章提到 Nielsen Norman Group 用合成用户复现三项真实研究，合成参与者回答过浅，部分还声称完成了所有课程。作者还以一位母亲因儿童医院遭勒索软件攻击而拒绝绑定账户的访谈片段，说明真人对话能触及脚本外信息。",
+      "reason": "文章把合成用户、AI 主持访谈与真人访谈并置，用具体访谈片段说明脚本外信息为何难以被自动化捕获。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "AI 访谈",
+        "定性分析",
+        "NN/g"
+      ],
+      "entities": [
+        "listen-labs",
+        "nngroup"
+      ],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-13T00:26:12+00:00",
+      "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "6351ee1e8263ba02",
@@ -913,6 +943,35 @@
       "itemType": "method_or_template",
       "publishedAt": "2026-11-13T05:07:04+00:00",
       "discoveredAt": "2026-11-13T11:55:09.288756+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "5ef3900af5a1efb6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/user-testing-sample-size/",
+      "title": "How Many Participants Do You Need for Your Study?",
+      "titleZh": "Listen Labs 样本量指南：不同研究方法需要多少参与者",
+      "summaryZh": "Listen Labs 在样本量指南中按定性可用性测试、定量研究、问卷和 A/B 测试列出参与者数量经验值，其中定性可用性测试常从每轮 5 人起步，定量可用性研究至少 20 人。问卷在 95% 置信度和 ±5% 误差下约需 385 名受访者，样本低于 30 时文章建议把任务成功率和满意度等定量结果表述为方向性。",
+      "reason": "文章把定性、定量、问卷与 A/B 测试的样本量经验值放在一处对照，便于研究者按研究问题选择人数。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "问卷/定量",
+        "可用性测试",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-13T05:02:45+00:00",
+      "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": "different"

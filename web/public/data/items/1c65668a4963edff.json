@@ -1,0 +1,30 @@
+{
+  "id": "1c65668a4963edff",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/measure-brand-awareness-decline/",
+  "title": "How to Measure a Decline in Brand Awareness",
+  "titleZh": "Listen Labs Pulse 如何衡量品牌认知度下滑",
+  "summaryZh": "Listen Labs 增长负责人 Anish Rao 发文介绍如何衡量品牌认知度下滑，并给出从建立一致基线到判断变化显著性的分步方法。文章建议用月度、季度、年度三种节奏追踪，并先排查季节性、投放暂停、平台变化、方法漂移和样本漂移等误报；Listen Labs Pulse 会把每个数字链接到对应访谈、原话和音视频片段。文中以 48% 到 44% 的未提示认知为例，说明这是 4 个百分点绝对下降和 8.3% 相对下降；在 95% 置信度、接近 50% 的分数下，每波 200、400、1,000 名受访者分别约需 9.8、6.9、4.4 个百分点的变化才能越过抽样误差。",
+  "reason": "文章把品牌认知度下滑拆成基线设定、误报排查和显著性判断，并给出用开放式访谈补充原因的可复用流程。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "问卷/定量",
+    "定性分析",
+    "Qualtrics"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-13T05:04:01+00:00",
+  "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

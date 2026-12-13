@@ -1,0 +1,31 @@
+{
+  "id": "83dba5ed31d9096b",
+  "sourceId": "uxdesign-cc",
+  "sourceName": "UX Collective",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+  "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+  "titleZh": "AI 不会告诉你需要听到的话，合成用户只会复述你的假设",
+  "summaryZh": "作者批评合成用户和 AI 主持访谈难以承担深度发现研究，因为前者倾向附和假设，后者不会追问脚本外回答。文章提到 Nielsen Norman Group 用合成用户复现三项真实研究，合成参与者回答过浅，部分还声称完成了所有课程。作者还以一位母亲因儿童医院遭勒索软件攻击而拒绝绑定账户的访谈片段，说明真人对话能触及脚本外信息。",
+  "reason": "文章把合成用户、AI 主持访谈与真人访谈并置，用具体访谈片段说明脚本外信息为何难以被自动化捕获。",
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "合成用户",
+    "AI 访谈",
+    "定性分析",
+    "NN/g"
+  ],
+  "entities": [
+    "listen-labs",
+    "nngroup"
+  ],
+  "itemType": "opinion_analysis",
+  "publishedAt": "2026-12-13T00:26:12+00:00",
+  "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

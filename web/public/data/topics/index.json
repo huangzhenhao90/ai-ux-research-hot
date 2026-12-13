@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:44:53.248523+00:00",
+  "generatedAt": "2026-12-13T12:00:39.523205+00:00",
   "groups": [
     {
       "key": "company",
@@ -23,7 +23,7 @@
       "name": "Qualtrics",
       "group": "company",
       "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-      "count": 52
+      "count": 53
     },
     {
       "slug": "dovetail",
@@ -51,7 +51,7 @@
       "name": "Nielsen Norman Group",
       "group": "company",
       "definition": "NN/g 的 UX 研究方法文章与 AI 对设计研究影响的判断。",
-      "count": 22
+      "count": 23
     },
     {
       "slug": "ipsos",
@@ -79,7 +79,7 @@
       "name": "Listen Labs",
       "group": "company",
       "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-      "count": 268
+      "count": 274
     },
     {
       "slug": "dscout",
@@ -93,28 +93,28 @@
       "name": "AI 访谈",
       "group": "field",
       "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-      "count": 163
+      "count": 165
     },
     {
       "slug": "synthetic-users",
       "name": "合成用户",
       "group": "field",
       "definition": "合成受访者、虚拟用户与数字孪生在研究中的用法与效度争论。",
-      "count": 121
+      "count": 122
     },
     {
       "slug": "survey",
       "name": "问卷与定量",
       "group": "field",
       "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-      "count": 152
+      "count": 155
     },
     {
       "slug": "qual-analysis",
       "name": "定性分析",
       "group": "field",
       "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-      "count": 175
+      "count": 179
     },
     {
       "slug": "voc",
@@ -128,14 +128,14 @@
       "name": "可用性测试",
       "group": "field",
       "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-      "count": 40
+      "count": 41
     },
     {
       "slug": "research-ops",
       "name": "洞察库与 ResearchOps",
       "group": "field",
       "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-      "count": 131
+      "count": 133
     },
     {
       "slug": "ethics",
@@ -163,14 +163,14 @@
       "name": "方法",
       "group": "genre",
       "definition": "能照着做的研究流程、模板与质检办法。",
-      "count": 262
+      "count": 267
     },
     {
       "slug": "prompts",
       "name": "提示词与模板",
       "group": "genre",
       "definition": "可直接复用的研究用提示词与模板。",
-      "count": 4
+      "count": 6
     },
     {
       "slug": "cases",

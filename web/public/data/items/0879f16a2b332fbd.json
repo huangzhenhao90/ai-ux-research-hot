@@ -1,0 +1,25 @@
+{
+  "id": "0879f16a2b332fbd",
+  "sourceId": "uxdesign-cc",
+  "sourceName": "UX Collective",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+  "title": "Every blocker is a tool you haven’t built yet",
+  "titleZh": "每个阻塞都是尚未构建的工具：设计师用 Claude 自建微工具",
+  "summaryZh": "一位设计师用 Claude 把设计流程中的阻塞做成自用微工具，过去两个月内建了十个，包括对照组件主题、尺寸与状态的 Component Inspector，以及扫描组件出现位置和迁移风险的 Migration map。对 24 名 UX 从业者的访谈发现，AI 仍弱于线框图和原型；跟踪 187,000 名使用 GitHub Copilot 的开发者的研究则称 AI 让人转向核心工作。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "提示词/模板"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-13T00:33:57+00:00",
+  "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

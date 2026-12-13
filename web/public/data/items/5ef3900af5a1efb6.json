@@ -1,0 +1,30 @@
+{
+  "id": "5ef3900af5a1efb6",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/user-testing-sample-size/",
+  "title": "How Many Participants Do You Need for Your Study?",
+  "titleZh": "Listen Labs 样本量指南：不同研究方法需要多少参与者",
+  "summaryZh": "Listen Labs 在样本量指南中按定性可用性测试、定量研究、问卷和 A/B 测试列出参与者数量经验值，其中定性可用性测试常从每轮 5 人起步，定量可用性研究至少 20 人。问卷在 95% 置信度和 ±5% 误差下约需 385 名受访者，样本低于 30 时文章建议把任务成功率和满意度等定量结果表述为方向性。",
+  "reason": "文章把定性、定量、问卷与 A/B 测试的样本量经验值放在一处对照，便于研究者按研究问题选择人数。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "招募/样本",
+    "问卷/定量",
+    "可用性测试",
+    "AI 访谈"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-13T05:02:45+00:00",
+  "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

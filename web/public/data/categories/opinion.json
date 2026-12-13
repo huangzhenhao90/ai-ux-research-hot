@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 147,
+  "count": 149,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -203,6 +203,36 @@
       "itemType": "opinion_analysis",
       "publishedAt": "2026-10-25T12:31:45+00:00",
       "discoveredAt": "2026-10-25T15:41:00.844252+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "83dba5ed31d9096b",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+      "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+      "titleZh": "AI 不会告诉你需要听到的话，合成用户只会复述你的假设",
+      "summaryZh": "作者批评合成用户和 AI 主持访谈难以承担深度发现研究，因为前者倾向附和假设，后者不会追问脚本外回答。文章提到 Nielsen Norman Group 用合成用户复现三项真实研究，合成参与者回答过浅，部分还声称完成了所有课程。作者还以一位母亲因儿童医院遭勒索软件攻击而拒绝绑定账户的访谈片段，说明真人对话能触及脚本外信息。",
+      "reason": "文章把合成用户、AI 主持访谈与真人访谈并置，用具体访谈片段说明脚本外信息为何难以被自动化捕获。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "AI 访谈",
+        "定性分析",
+        "NN/g"
+      ],
+      "entities": [
+        "listen-labs",
+        "nngroup"
+      ],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-13T00:26:12+00:00",
+      "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -2337,6 +2367,33 @@
       "itemType": null,
       "publishedAt": "2026-05-19T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "e1f8caecacde67e2",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/bera-ai-brand-tracking-review/",
+      "title": "BERA.ai Brand Tracking: What It Measures and What It Misses",
+      "titleZh": "BERA.ai 品牌追踪：测量了什么，又漏掉了什么",
+      "summaryZh": "BERA.ai 品牌追踪以 BERA Score 搭配 Familiarity、Regard、Meaningfulness、Uniqueness 四项 FRMU 指标，并把指标变动与销售、收入等财务结果挂钩。其分析数十个营销组合模型发现，品牌资产平均贡献 15% 的总销售额。但该平台只报告指标变动，解释原因需另做定性研究；Listen Labs Pulse 在固定核心问题的追踪中加入开放式对话，把答案主题与 KPI 并列呈现。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-13T05:11:15+00:00",
+      "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

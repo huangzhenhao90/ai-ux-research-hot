@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 131,
+  "count": 133,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -697,6 +697,35 @@
       "relation": "different"
     },
     {
+      "id": "5ef3900af5a1efb6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/user-testing-sample-size/",
+      "title": "How Many Participants Do You Need for Your Study?",
+      "titleZh": "Listen Labs 样本量指南：不同研究方法需要多少参与者",
+      "summaryZh": "Listen Labs 在样本量指南中按定性可用性测试、定量研究、问卷和 A/B 测试列出参与者数量经验值，其中定性可用性测试常从每轮 5 人起步，定量可用性研究至少 20 人。问卷在 95% 置信度和 ±5% 误差下约需 385 名受访者，样本低于 30 时文章建议把任务成功率和满意度等定量结果表述为方向性。",
+      "reason": "文章把定性、定量、问卷与 A/B 测试的样本量经验值放在一处对照，便于研究者按研究问题选择人数。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "问卷/定量",
+        "可用性测试",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-13T05:02:45+00:00",
+      "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "e8eabdc0ab7d672c",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1335,6 +1364,34 @@
       "itemType": null,
       "publishedAt": "2026-10-23T05:01:24+00:00",
       "discoveredAt": "2026-10-23T09:09:32.171281+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "b54b81f812ca0cce",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/reduce-qualitative-research-cycle-time/",
+      "title": "How to Shorten Your Qualitative Research Cycle Time",
+      "titleZh": "Listen Labs 如何缩短定性研究周期",
+      "summaryZh": "Listen Labs 提出用覆盖研究设计到交付的连续工作流缩短定性研究周期，让招募、AI 主持访谈和分析并行推进。其 Listen Atlas 覆盖 50M+ 已验证受访者、45+ 国家和 120+ 语言，AI 主持访谈可同时运行数百场。Research Agent 在应答到达时梳理主题与证据，并不到一分钟生成幻灯片、备忘录和图表。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-13T05:02:51+00:00",
+      "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
