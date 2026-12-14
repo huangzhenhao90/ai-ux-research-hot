@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-13T12:00:39.523205+00:00",
+  "generatedAt": "2026-12-14T06:08:24.440858+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "items": [
+        {
+          "id": "7bb292f331f078b7",
+          "sourceId": "listen-labs",
+          "sourceName": "Listen Labs",
+          "venue": null,
+          "tier": "T1",
+          "url": "https://listenlabs.com/articles/conjoint-vs-maxdiff-feature-prioritization/",
+          "title": "MaxDiff vs. Conjoint: Which Method Fits Your Roadmap?",
+          "titleZh": "Listen Labs 对比 MaxDiff 与 conjoint 各自适用的路线图决策",
+          "summaryZh": "Listen Labs 发文对比 MaxDiff 与 conjoint 两种方法各自能支撑的路线图决策。MaxDiff 通过最佳最差选择把 15 到 40 个独立功能排出无并列次序，conjoint 则以属性和水平建模价格、档位与打包取舍并估算付费意愿。文章给出先用 MaxDiff 筛到五六个功能、再用 conjoint 测定价的两阶段流程，并以 22 个功能、400 名受访者的算例演示，其中价格设为 $12、$16、$20 per user per month。",
+          "reason": "文章把 MaxDiff 与 conjoint 的适用条件放进同一份路线图决策里对照，并用 22 个功能的算例说明两阶段流程如何落地。",
+          "category": "methods",
+          "tags": [
+            "方法/实践",
+            "问卷/定量",
+            "市场研究"
+          ],
+          "entities": [
+            "listen-labs"
+          ],
+          "itemType": "tutorial_explainer",
+          "publishedAt": "2026-12-14T05:02:16+00:00",
+          "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "count": 2,

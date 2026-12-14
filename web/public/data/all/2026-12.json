@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 108,
+  "count": 114,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -231,6 +231,60 @@
       "publishedAt": "2026-12-08T05:16:33+00:00",
       "discoveredAt": "2026-12-08T10:05:41.718863+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "7bb292f331f078b7",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/conjoint-vs-maxdiff-feature-prioritization/",
+      "title": "MaxDiff vs. Conjoint: Which Method Fits Your Roadmap?",
+      "titleZh": "Listen Labs 对比 MaxDiff 与 conjoint 各自适用的路线图决策",
+      "summaryZh": "Listen Labs 发文对比 MaxDiff 与 conjoint 两种方法各自能支撑的路线图决策。MaxDiff 通过最佳最差选择把 15 到 40 个独立功能排出无并列次序，conjoint 则以属性和水平建模价格、档位与打包取舍并估算付费意愿。文章给出先用 MaxDiff 筛到五六个功能、再用 conjoint 测定价的两阶段流程，并以 22 个功能、400 名受访者的算例演示，其中价格设为 $12、$16、$20 per user per month。",
+      "reason": "文章把 MaxDiff 与 conjoint 的适用条件放进同一份路线图决策里对照，并用 22 个功能的算例说明两阶段流程如何落地。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-14T05:02:16+00:00",
+      "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "54567c7f12ccf43b",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/run-conjoint-study-with-price/",
+      "title": "How to Use Price as an Attribute in Conjoint Analysis",
+      "titleZh": "如何在联合分析中把价格作为属性",
+      "summaryZh": "Listen Labs 发布指南，讲解如何在联合分析中把价格作为属性并给出五步设计流程。文章建议设置3到5个价格档位，覆盖预期价格区间，并用条件定价或禁止组合避免不现实的套餐。文中还说明可用分层贝叶斯或多项 logit 估计效用与支付意愿，并提醒陈述支付意愿在约束测试中比实际支付高约21%。",
+      "reason": "文章按属性、价格档位、套餐组合与选择集拆解价格型联合分析的设计步骤，并点出常见偏差和可迁移的定价研究做法。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-14T05:06:28+00:00",
+      "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },
@@ -470,6 +524,33 @@
       "status": "listed",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "61cfecfa475b9bad",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/measure-price-premiums-conjoint-analysis/",
+      "title": "How to Calculate Price Premiums from Conjoint Analysis",
+      "titleZh": "Listen Labs 如何用联合分析计算价格溢价",
+      "summaryZh": "Listen Labs 的 Anish Rao 发文讲解如何用联合分析测算价格溢价，给出效用比值法与市场模拟器法两条计算路径。比值法以 WTP = −β(feature) ÷ β(price) 计算，示例中 +1.20 的效用与 −0.08 的价格系数得出 $15.00；模拟器法则逐步提价至模拟份额回到基线，通常得到更小的结果。文中引用的 2020 年 77 项研究元分析显示，联合分析等间接方法把 WTP 高估约 19%，直接提问约 9%，并列出价格响应非线性、假设性偏差、区间偏差与分群平均四类陷阱的修正做法。",
+      "reason": "原文给出从价格系数和份额模拟两条路径计算价格溢价的步骤，并列出四类偏差的修正做法，可供定价研究复用。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-14T05:13:10+00:00",
+      "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "dddbe3fde7164536",
@@ -1543,6 +1624,67 @@
       "relation": null
     },
     {
+      "id": "597441295b9960e7",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-concept-testing-platforms-24-hours/",
+      "title": "Concept Testing Results in 24 Hours: What to Expect",
+      "titleZh": "Listen Labs：24 小时概念测试结果能期待什么",
+      "summaryZh": "Listen Labs 称可在 24 小时内完成从招募、AI 主持访谈到分析、交付的完整定性概念测试，而传统定性研究需 4 到 6 周。其平台并行运行数百场 AI 主持访谈，依托 50M+ 验证受访者网络和 120+ 语言支持，分析及交付物可在不到一分钟内生成。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "市场研究",
+        "问卷/定量",
+        "Kantar"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar",
+        "surveymonkey",
+        "maze",
+        "quantilope",
+        "usertesting",
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-14T05:02:10+00:00",
+      "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "420c34ec6850a346",
+      "sourceId": "surveycto",
+      "sourceName": "SurveyCTO",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.surveycto.com/press-releases/workflow-profiles-survey-reminders/",
+      "title": "Enhance user experience and customize field apps with workflow profiles and survey reminders",
+      "titleZh": "SurveyCTO 用 workflow profiles 与 survey reminders 自定义现场应用并改善用户体验",
+      "summaryZh": "SurveyCTO 通过 workflow profiles 和 survey reminders 支持构建自定义现场应用，并对终端用户体验进行细粒度控制。用户可应用个性化品牌，同时借助这些功能提升表单完成率。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "功能更新",
+        "问卷/定量"
+      ],
+      "entities": [
+        "surveycto"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-13T23:49:23+00:00",
+      "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "f293966fae3fa76c",
       "sourceId": "quirkos",
       "sourceName": "Quirkos",
@@ -2440,6 +2582,35 @@
       "itemType": null,
       "publishedAt": "2026-12-11T05:05:30+00:00",
       "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "86cfe84c91195e28",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-conjoint-analysis-software/",
+      "title": "The Best Conjoint Analysis Software in 2026",
+      "titleZh": "2026 年最佳联合分析软件盘点：Listen Labs、Sawtooth Software、Conjointly 等",
+      "summaryZh": "Listen Labs 在 2026 年联合分析软件盘点中将 Conjoint Analysis 列为首选，称其结合选择任务与 AI 主持追问。支持 conjoint、MaxDiff 与 Hierarchical Bayes，样本来自 50M+ 网络，覆盖 45+ 国家。Conjointly Professional 年费 $2,895。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "问卷/定量",
+        "AI 访谈",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-14T05:13:03+00:00",
+      "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

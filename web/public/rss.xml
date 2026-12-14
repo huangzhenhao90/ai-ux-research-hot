@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:00:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:08:24 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 对比 MaxDiff 与 conjoint 各自适用的路线图决策</title>
+      <link>https://listenlabs.com/articles/conjoint-vs-maxdiff-feature-prioritization/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/conjoint-vs-maxdiff-feature-prioritization/</guid>
+      <pubDate>Mon, 14 Dec 2026 05:02:16 GMT</pubDate>
+      <description>Listen Labs 发文对比 MaxDiff 与 conjoint 两种方法各自能支撑的路线图决策。MaxDiff 通过最佳最差选择把 15 到 40 个独立功能排出无并列次序，conjoint 则以属性和水平建模价格、档位与打包取舍并估算付费意愿。文章给出先用 MaxDiff 筛到五六个功能、再用 conjoint 测定价的两阶段流程，并以 22 个功能、400 名受访者的算例演示，其中价格设为 $12、$16、$20 per user per month。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>Listen Labs Pulse 如何衡量品牌认知度下滑</title>
       <link>https://listenlabs.com/articles/measure-brand-awareness-decline/</link>
@@ -446,15 +455,6 @@
       <guid isPermaLink="true">https://listenlabs.com/articles/ai-qualitative-coding-customer-research/</guid>
       <pubDate>Wed, 04 Nov 2026 05:10:44 GMT</pubDate>
       <description>Listen Labs 增长负责人 Anish Rao 发布一份 AI 定性编码操作指南，把流程拆成转写清洗、编码本构建、演绎编码、归纳编码、主题聚类与逐条溯源六步，并规定由人工负责编码本定稿和结果核验。文中列出编码本六要素，包括定义、纳入与排除标准、正反例、浅层层级和版本日志，建议抽样 10% 的编码片段对照原始录音核查。文章引用 2026 年多项研究，例如 Brown University 研究中 LLM 对描述性编码的归类正确率为 80.6%（29/36），对解释性编码为 36.4%（20/55），并列出了过度概括、编造引文和自造编码三类失败模式的应对办法。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
-    </item>
-    <item>
-      <title>Listen Labs 解读 AI 生成人物画像的可靠性与构建方法</title>
-      <link>https://listenlabs.com/articles/ai-generated-personas-market-research/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/ai-generated-personas-market-research/</guid>
-      <pubDate>Wed, 04 Nov 2026 05:10:39 GMT</pubDate>
-      <description>Listen Labs 梳理多项研究指出，基于真实访谈构建的 AI 人物画像可用于假设生成与方案探索，但不适合定价等高风险决策。Stanford 的 Park 等人用 1,052 名美国人的两小时访谈构建智能体，达到参与者自身重测一致性的 83%，仅按人口统计特征构建的为 74%；Ipsos 在 260 次产品测试验证中，人类加合成样本在 92% 的情况下与全人类样本得出同一预设决策。文章还归纳谄媚、刻板印象坍缩与言行差距三种失败模式，并给出从行为数据划分人群到用留出样本验证的五步构建流程。</description>
       <category>Listen Labs</category>
       <category>methods</category>
     </item>

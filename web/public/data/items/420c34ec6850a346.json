@@ -1,0 +1,27 @@
+{
+  "id": "420c34ec6850a346",
+  "sourceId": "surveycto",
+  "sourceName": "SurveyCTO",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.surveycto.com/press-releases/workflow-profiles-survey-reminders/",
+  "title": "Enhance user experience and customize field apps with workflow profiles and survey reminders",
+  "titleZh": "SurveyCTO 用 workflow profiles 与 survey reminders 自定义现场应用并改善用户体验",
+  "summaryZh": "SurveyCTO 通过 workflow profiles 和 survey reminders 支持构建自定义现场应用，并对终端用户体验进行细粒度控制。用户可应用个性化品牌，同时借助这些功能提升表单完成率。",
+  "reason": null,
+  "category": "tools",
+  "tags": [
+    "功能更新",
+    "问卷/定量"
+  ],
+  "entities": [
+    "surveycto"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-13T23:49:23+00:00",
+  "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "61cfecfa475b9bad",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/measure-price-premiums-conjoint-analysis/",
+  "title": "How to Calculate Price Premiums from Conjoint Analysis",
+  "titleZh": "Listen Labs 如何用联合分析计算价格溢价",
+  "summaryZh": "Listen Labs 的 Anish Rao 发文讲解如何用联合分析测算价格溢价，给出效用比值法与市场模拟器法两条计算路径。比值法以 WTP = −β(feature) ÷ β(price) 计算，示例中 +1.20 的效用与 −0.08 的价格系数得出 $15.00；模拟器法则逐步提价至模拟份额回到基线，通常得到更小的结果。文中引用的 2020 年 77 项研究元分析显示，联合分析等间接方法把 WTP 高估约 19%，直接提问约 9%，并列出价格响应非线性、假设性偏差、区间偏差与分群平均四类陷阱的修正做法。",
+  "reason": "原文给出从价格系数和份额模拟两条路径计算价格溢价的步骤，并列出四类偏差的修正做法，可供定价研究复用。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "问卷/定量",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "method_or_template",
+  "publishedAt": "2026-12-14T05:13:10+00:00",
+  "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

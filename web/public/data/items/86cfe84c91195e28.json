@@ -1,0 +1,30 @@
+{
+  "id": "86cfe84c91195e28",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-conjoint-analysis-software/",
+  "title": "The Best Conjoint Analysis Software in 2026",
+  "titleZh": "2026 年最佳联合分析软件盘点：Listen Labs、Sawtooth Software、Conjointly 等",
+  "summaryZh": "Listen Labs 在 2026 年联合分析软件盘点中将 Conjoint Analysis 列为首选，称其结合选择任务与 AI 主持追问。支持 conjoint、MaxDiff 与 Hierarchical Bayes，样本来自 50M+ 网络，覆盖 45+ 国家。Conjointly Professional 年费 $2,895。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "问卷/定量",
+    "AI 访谈",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs",
+    "qualtrics"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-14T05:13:03+00:00",
+  "discoveredAt": "2026-12-14T06:08:24.440858+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
