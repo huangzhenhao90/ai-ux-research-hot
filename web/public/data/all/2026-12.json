@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 114,
+  "count": 118,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -787,6 +787,31 @@
       "relation": null
     },
     {
+      "id": "f4190d08132d0be1",
+      "sourceId": "jakobnielsenphd",
+      "sourceName": "Jakob Nielsen on UX",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261214",
+      "title": "UX Roundup: Ragnarök | New AI Heuristics | AI Still Early | Stated vs. Revealed Preferences for AI Features | AI Simulating Users as Practice | Nano Banana 3 | GPT-6.3 Astra",
+      "titleZh": "UX Roundup：Ragnarök 影片、AI 启发式、AI 模拟患者及 Nano Banana 3、GPT-6.3 Astra",
+      "summaryZh": "Jakob Nielsen 发布 26 分钟 Ragnarök 影片，并指出新提出的 8 条 AI 启发式中 7 条沿用其 1994 年经典 10 条。AI 模拟患者使护士语言考试失败率从 67% 降至 25%。Google 的 Nano Banana 3 编辑表现好但生成新图令人失望，GPT-6.3 Astra 视频精致却在叙事与教学上不合格。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "多模态"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-14T12:21:33+00:00",
+      "discoveredAt": "2026-12-15T04:36:13.738250+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "5ef3900af5a1efb6",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -839,6 +864,30 @@
       "itemType": null,
       "publishedAt": "2026-12-11T05:16:19+00:00",
       "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "5461ef816a8d600b",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.18193v1",
+      "title": "“我懂方法，却不知如何呈现”：人机协同渐进式意图规约与方法论图示创作",
+      "titleZh": "“我懂方法，却不知如何呈现”：HiFigure 以渐进式意图规约支持方法论图示创作",
+      "summaryZh": "HiFigure 基于 5 名研究者的形成性研究提炼“渐进式意图表达”，并支持方法论图示的构思、外化与迭代决策。30 人对比实验显示，其相较纯提示式生成 AI 提升创造力感知、可用性、所有权与主体性，图件质量也获更高评价。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "discoveredAt": "2026-12-15T04:36:13.738250+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2587,6 +2636,29 @@
       "relation": null
     },
     {
+      "id": "fdbc7f1f904db0d5",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+      "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+      "titleZh": "UX Collective 每周精选：AI 评估的人本方法、“形式追随提示词”与打破写作规则",
+      "summaryZh": "UX Collective 发布本周设计资源精选，内容涵盖 AI 评估中的人本方法、设计系统如何服务智能体，以及写作规则的失效。编辑精选包括 Raoul Flaminzeanu 的《Form follows prompt》、Arin Bhowmick 对设计师参与 AI 评估的呼吁，以及 Mathieu Poli 对 de-slopping 的反思。赞助书目《The Designer's Guide to the Buttons》收录 180 个应用的 500 多幅插图，并附设计系统指南。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-14T12:10:16+00:00",
+      "discoveredAt": "2026-12-15T04:36:13.738250+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "86cfe84c91195e28",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3049,6 +3121,32 @@
       "itemType": null,
       "publishedAt": "2026-12-02T12:00:00+00:00",
       "discoveredAt": "2026-12-02T13:38:05.880708+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "40fcc7ff5b41d71f",
+      "sourceId": "prodege",
+      "sourceName": "Prodege",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.prodege.com/resources/blog/insights/automotive-brand-tracking-research/",
+      "title": "Automotive Brand Tracking Research Company (Full-Service)",
+      "titleZh": "汽车品牌追踪研究公司盘点：Prodege 全服务方案与 Pollfish",
+      "summaryZh": "这份汽车品牌追踪研究公司盘点覆盖 Prodege、YouGov 和 IMR，其中 Prodege 提供全服务品牌追踪，并拥有 120M+ 受访者、覆盖 100+ 国家的自有样本库。其案例显示，Prodege 与 Brand Health Gurus 合作 9 年，支持美国、墨西哥及拉美和加勒比 10 国等汽车品牌健康追踪项目。Pollfish 则提供 DIY 调研平台，采用按回答付费定价，可免费注册且无需信用卡。",
+      "reason": null,
+      "category": null,
+      "tags": [
+        "其他",
+        "市场研究"
+      ],
+      "entities": [
+        "prodege"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-14T20:42:47+00:00",
+      "discoveredAt": "2026-12-15T04:36:13.738250+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

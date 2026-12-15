@@ -1,0 +1,25 @@
+{
+  "id": "5461ef816a8d600b",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.18193v1",
+  "title": "“我懂方法，却不知如何呈现”：人机协同渐进式意图规约与方法论图示创作",
+  "titleZh": "“我懂方法，却不知如何呈现”：HiFigure 以渐进式意图规约支持方法论图示创作",
+  "summaryZh": "HiFigure 基于 5 名研究者的形成性研究提炼“渐进式意图表达”，并支持方法论图示的构思、外化与迭代决策。30 人对比实验显示，其相较纯提示式生成 AI 提升创造力感知、可用性、所有权与主体性，图件质量也获更高评价。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-10T16:00:00+00:00",
+  "discoveredAt": "2026-12-15T04:36:13.738250+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

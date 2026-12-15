@@ -1,0 +1,26 @@
+{
+  "id": "f4190d08132d0be1",
+  "sourceId": "jakobnielsenphd",
+  "sourceName": "Jakob Nielsen on UX",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261214",
+  "title": "UX Roundup: Ragnarök | New AI Heuristics | AI Still Early | Stated vs. Revealed Preferences for AI Features | AI Simulating Users as Practice | Nano Banana 3 | GPT-6.3 Astra",
+  "titleZh": "UX Roundup：Ragnarök 影片、AI 启发式、AI 模拟患者及 Nano Banana 3、GPT-6.3 Astra",
+  "summaryZh": "Jakob Nielsen 发布 26 分钟 Ragnarök 影片，并指出新提出的 8 条 AI 启发式中 7 条沿用其 1994 年经典 10 条。AI 模拟患者使护士语言考试失败率从 67% 降至 25%。Google 的 Nano Banana 3 编辑表现好但生成新图令人失望，GPT-6.3 Astra 视频精致却在叙事与教学上不合格。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "合成用户",
+    "多模态"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-14T12:21:33+00:00",
+  "discoveredAt": "2026-12-15T04:36:13.738250+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
