@@ -5,9 +5,27 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:08:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:55:31 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>作者为耶鲁研讨会搭建 Signal Archive，以四条规则约束 AI 归档发言</title>
+      <link>https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4</link>
+      <guid isPermaLink="true">https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4</guid>
+      <pubDate>Wed, 16 Dec 2026 22:42:22 GMT</pubDate>
+      <description>作者为 2026 年 10 月 29 至 31 日在耶鲁举办的 World-Ecologies in Formation（J. Irwin Miller Symposium）搭建了名为 Signal Archive 的 AI 归档系统，并公开它遵循的四条区分规则。系统要求审核者先播放过某段录音才能把名字绑定到那个声音，未通过审核的材料根本不进入检索索引，仅凭文档得出的回答会明确标注，每个论断都能指向具体页面、幻灯片或录音时刻。作者认为处理人的话语的 AI 需要人在环，但介入点放在只有人才能回答的节点上，而非对机器产出做最后签核。</description>
+      <category>UX Collective</category>
+      <category>cases</category>
+    </item>
+    <item>
+      <title>AAPOR 呼吁 USPS 重新考虑可能削弱调查研究的拟议变更</title>
+      <link>https://aapor.org/announcements/aapor-urges-usps-to-reconsider-proposed-changes-that-could-undermine-survey-research/</link>
+      <guid isPermaLink="true">https://aapor.org/announcements/aapor-urges-usps-to-reconsider-proposed-changes-that-could-undermine-survey-research/</guid>
+      <pubDate>Wed, 16 Dec 2026 22:16:34 GMT</pubDate>
+      <description>美国民意研究协会（AAPOR）呼吁美国邮政（USPS）重新考虑可能削弱调查研究的拟议变更。该协会就邮政服务调整对调查研究的影响公开表态。</description>
+      <category>AAPOR（美国民意研究协会）</category>
+      <category>industry</category>
+    </item>
     <item>
       <title>Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步</title>
       <link>https://www.producttalk.org/where-discovery-starts/</link>
@@ -439,24 +457,6 @@
       <description>Listen Labs 增长负责人 Anish Rao 撰写 AI 问卷工具选购对比指南，把 Listen Labs 列为首选，并引用 Pew Research 2026 年 9 月 30 日的独立基准作为依据。Pew 让一个 AI 模型套用真实 American Trends Panel 成员的人设回答 2026 年上半年三轮调查近 300 道题，合成估算与真人平均相差 12 个百分点，约 28% 的题目差距超过 15 个百分点，个体层面匹配率约 55%。文中还给出六项采购验证清单，涉及真人数据基础、个体层面输出与答案可追溯性，并对比了 PersonaPanels 与 Delve AI。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>研究评估LLM人格模拟中的分级认知多样性</title>
-      <link>https://arxiv.org/abs/2611.10508v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.10508v1</guid>
-      <pubDate>Fri, 06 Nov 2026 16:00:00 GMT</pubDate>
-      <description>一项研究检验LLM人格模拟能否复现人类认知差异，并以473名成年人作为对照。团队用认知反思、认知需求与大五人格设定代理，让模型完成同一套测验；模型能再现自陈人格分布，却难以反映推理任务和行为差异。Claude Sonnet 4.6无论人格设定均获CRT满分，显著偏离人类。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
-    </item>
-    <item>
-      <title>Dovetail 推出统一客户上下文平台 Dovetail One</title>
-      <link>https://dovetail.com/blog/introducing-dovetail-one/</link>
-      <guid isPermaLink="true">https://dovetail.com/blog/introducing-dovetail-one/</guid>
-      <pubDate>Thu, 05 Nov 2026 17:00:00 GMT</pubDate>
-      <description>Dovetail 发布 Dovetail One，把 VoC、产品与设计、用户研究和收入智能整合到同一个客户上下文平台上。按其描述，该平台面向各类团队共用同一份客户上下文。</description>
-      <category>Dovetail Blog</category>
-      <category>tools</category>
     </item>
   </channel>
 </rss>

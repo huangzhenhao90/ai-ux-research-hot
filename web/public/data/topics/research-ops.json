@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 134,
+  "count": 135,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -781,6 +781,32 @@
       "status": "selected",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "609b123fdbd1a73d",
+      "sourceId": "aapor",
+      "sourceName": "AAPOR（美国民意研究协会）",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://aapor.org/wp-content/uploads/2026/12/AAPOR-Position-on-USPS-Changes-Federal-Register-Document-2026-24110.pdf",
+      "title": "AAPOR Submits Comments on Proposed USPS Changes to Exceptional Addressing",
+      "titleZh": "AAPOR 就美国邮政拟调整 Exceptional Addressing 规则提交意见",
+      "summaryZh": "AAPOR 已就美国邮政（USPS）拟对 Exceptional Addressing 规则作出的调整提交公开意见。该变更目前为 USPS 的拟议方案，AAPOR 以书面意见作出回应。",
+      "reason": "AAPOR 已就美国邮政拟调整的异常地址处理规则提交意见，这类规则变动关系到邮寄调查的地址使用。",
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "招募/样本"
+      ],
+      "entities": [
+        "aapor"
+      ],
+      "itemType": "industry_event",
+      "publishedAt": "2026-12-16T19:33:21+00:00",
+      "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "a6c4c0a5817a306b",

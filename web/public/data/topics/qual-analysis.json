@@ -3,7 +3,7 @@
   "name": "定性分析",
   "group": "field",
   "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-  "count": 180,
+  "count": 181,
   "items": [
     {
       "id": "17aa5dce6e93a86c",
@@ -402,6 +402,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "a597fcdd1b18fd34",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4",
+      "title": "Keeping a conversation honest",
+      "titleZh": "作者为耶鲁研讨会搭建 Signal Archive，以四条规则约束 AI 归档发言",
+      "summaryZh": "作者为 2026 年 10 月 29 至 31 日在耶鲁举办的 World-Ecologies in Formation（J. Irwin Miller Symposium）搭建了名为 Signal Archive 的 AI 归档系统，并公开它遵循的四条区分规则。系统要求审核者先播放过某段录音才能把名字绑定到那个声音，未通过审核的材料根本不进入检索索引，仅凭文档得出的回答会明确标注，每个论断都能指向具体页面、幻灯片或录音时刻。作者认为处理人的话语的 AI 需要人在环，但介入点放在只有人才能回答的节点上，而非对机器产出做最后签核。",
+      "reason": "作者以一场三天研讨会的归档系统为例，说明 AI 处理录音时如何判定发言归属与出处，供需要人工审核的定性资料流程参考。",
+      "category": "cases",
+      "tags": [
+        "案例",
+        "转写/编码",
+        "研究伦理"
+      ],
+      "entities": [],
+      "itemType": "case_study",
+      "publishedAt": "2026-12-16T22:42:22+00:00",
+      "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "6351ee1e8263ba02",

@@ -3,7 +3,7 @@
   "label": "行业",
   "section": "行业动态",
   "commentary": false,
-  "count": 32,
+  "count": 34,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -27,6 +27,32 @@
       "itemType": "industry_event",
       "publishedAt": "2026-11-17T09:52:09+00:00",
       "discoveredAt": "2026-11-17T12:50:23.835182+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "2c1881702bae0650",
+      "sourceId": "aapor",
+      "sourceName": "AAPOR（美国民意研究协会）",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://aapor.org/announcements/aapor-urges-usps-to-reconsider-proposed-changes-that-could-undermine-survey-research/",
+      "title": "AAPOR Urges USPS to Reconsider Proposed Changes That Could Undermine Survey Research",
+      "titleZh": "AAPOR 呼吁 USPS 重新考虑可能削弱调查研究的拟议变更",
+      "summaryZh": "美国民意研究协会（AAPOR）呼吁美国邮政（USPS）重新考虑可能削弱调查研究的拟议变更。该协会就邮政服务调整对调查研究的影响公开表态。",
+      "reason": "行业协会针对邮政服务拟议调整公开表态，说明其可能削弱调查研究，关注调研执行环境的研究者可了解这一动向。",
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "问卷/定量"
+      ],
+      "entities": [
+        "aapor"
+      ],
+      "itemType": "industry_event",
+      "publishedAt": "2026-12-16T22:16:34+00:00",
+      "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -106,6 +132,32 @@
       "publishedAt": "2026-10-23T05:50:34+00:00",
       "discoveredAt": "2026-10-23T09:09:32.171281+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "609b123fdbd1a73d",
+      "sourceId": "aapor",
+      "sourceName": "AAPOR（美国民意研究协会）",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://aapor.org/wp-content/uploads/2026/12/AAPOR-Position-on-USPS-Changes-Federal-Register-Document-2026-24110.pdf",
+      "title": "AAPOR Submits Comments on Proposed USPS Changes to Exceptional Addressing",
+      "titleZh": "AAPOR 就美国邮政拟调整 Exceptional Addressing 规则提交意见",
+      "summaryZh": "AAPOR 已就美国邮政（USPS）拟对 Exceptional Addressing 规则作出的调整提交公开意见。该变更目前为 USPS 的拟议方案，AAPOR 以书面意见作出回应。",
+      "reason": "AAPOR 已就美国邮政拟调整的异常地址处理规则提交意见，这类规则变动关系到邮寄调查的地址使用。",
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "招募/样本"
+      ],
+      "entities": [
+        "aapor"
+      ],
+      "itemType": "industry_event",
+      "publishedAt": "2026-12-16T19:33:21+00:00",
+      "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },

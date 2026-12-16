@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 155,
+  "count": 156,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1651,6 +1651,29 @@
       "itemType": null,
       "publishedAt": "2026-06-09T23:00:00+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "bc7f35e468612b1c",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4",
+      "title": "AI made our prototypes look finished before anyone decided anything",
+      "titleZh": "AI 让我们的原型在没人做决定前就显得已完成",
+      "summaryZh": "一位研究者叫停了一项自家规则看似胜出的测试，因为 AI 让原型在任何人做出决定前就显得已完成。作者转而尝试替代做法，而不是去换一个更好的模型。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-16T22:41:46+00:00",
+      "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

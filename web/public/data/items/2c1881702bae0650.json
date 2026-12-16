@@ -1,0 +1,27 @@
+{
+  "id": "2c1881702bae0650",
+  "sourceId": "aapor",
+  "sourceName": "AAPOR（美国民意研究协会）",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://aapor.org/announcements/aapor-urges-usps-to-reconsider-proposed-changes-that-could-undermine-survey-research/",
+  "title": "AAPOR Urges USPS to Reconsider Proposed Changes That Could Undermine Survey Research",
+  "titleZh": "AAPOR 呼吁 USPS 重新考虑可能削弱调查研究的拟议变更",
+  "summaryZh": "美国民意研究协会（AAPOR）呼吁美国邮政（USPS）重新考虑可能削弱调查研究的拟议变更。该协会就邮政服务调整对调查研究的影响公开表态。",
+  "reason": "行业协会针对邮政服务拟议调整公开表态，说明其可能削弱调查研究，关注调研执行环境的研究者可了解这一动向。",
+  "category": "industry",
+  "tags": [
+    "行业动态",
+    "问卷/定量"
+  ],
+  "entities": [
+    "aapor"
+  ],
+  "itemType": "industry_event",
+  "publishedAt": "2026-12-16T22:16:34+00:00",
+  "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}
