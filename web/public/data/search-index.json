@@ -1,5 +1,5 @@
 {
-  "count": 666,
+  "count": 675,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1621,6 +1621,20 @@
       "publishedAt": "2026-07-14T12:00:00+00:00"
     },
     {
+      "id": "0785f34b46d06eef",
+      "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "titleZh": "Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步",
+      "summaryZh": "Teresa Torres 撰文说明发现习惯可以在任何范围上使用，即便领导者直接指定了要做的方案，团队也能从故事地图起步开展发现。她回顾两期 All Things Product 播客，认为发现习惯在个人和团队层面有产品市场匹配，在组织层面匹配不佳，并指出领导者与相关方指定方案的情况会一直存在。文中给出从方案、机会空间到结果各个起点的对应做法，建议与提出方案的领导或相关方一起做故事地图和假设映射，让他们自己看到缺口与风险。",
+      "tags": [
+        "方法/实践"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "Product Talk（Teresa Torres）",
+      "url": "https://www.producttalk.org/where-discovery-starts/",
+      "publishedAt": "2026-12-16T14:00:00+00:00"
+    },
+    {
       "id": "54567c7f12ccf43b",
       "title": "How to Use Price as an Attribute in Conjoint Analysis",
       "titleZh": "如何在联合分析中把价格作为属性",
@@ -1842,6 +1856,21 @@
       "sourceName": "UX Collective",
       "url": "https://uxdesign.cc/how-i-stopped-dreading-ai-and-started-studying-it-full-time-fee7afc2b967?source=rss----138adf9c44c---4",
       "publishedAt": "2026-10-28T23:24:01+00:00"
+    },
+    {
+      "id": "8ce103d84e5e4bcf",
+      "title": "生成式AI如何改进科学研究设计：人类与AI协作机制",
+      "titleZh": "生成式AI如何改进科学研究设计：人类与AI协作机制",
+      "summaryZh": "一项混合方法研究比较29组由生成式AI辅助的科研方案，并结合研究者访谈与25名专家盲评。结果显示，AI主要通过清晰表达、探索和方案优化改进研究设计。资深研究者以及先向AI披露既有方案的研究者获益更大，但披露效应对统计调整较敏感。",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.23752v1",
+      "publishedAt": "2026-12-14T16:00:00+00:00"
     },
     {
       "id": "eaa60011ad2430be",
@@ -2724,6 +2753,21 @@
       "publishedAt": "2026-10-20T20:46:56+00:00"
     },
     {
+      "id": "3e0009367ac5994e",
+      "title": "False doors, dead ends, and AI agents: a framework for evaluating agentic research workflows",
+      "titleZh": "假门、死胡同与 AI 智能体：评估智能体研究流程的框架",
+      "summaryZh": "文章提出一个用于评估 AI 智能体研究流程的框架，标题把假门、死胡同与 AI 智能体并列，指向这类流程中的失败情形。",
+      "tags": [
+        "方法/实践",
+        "Agent"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "User Interviews Blog",
+      "url": "https://www.userinterviews.com/blog/an-agentic-ai-research-framework",
+      "publishedAt": "2026-12-15T16:00:00+00:00"
+    },
+    {
       "id": "1c65668a4963edff",
       "title": "How to Measure a Decline in Brand Awareness",
       "titleZh": "Listen Labs Pulse 如何衡量品牌认知度下滑",
@@ -3338,6 +3382,24 @@
       "publishedAt": "2026-10-25T05:04:18+00:00"
     },
     {
+      "id": "52b63127d6861b71",
+      "title": "How to Use ChatGPT for Market Research",
+      "titleZh": "如何用 ChatGPT 做市场研究，以及它的局限与核查办法",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文梳理 ChatGPT 做市场研究的可行范围，涵盖 Web Search、Deep Research 与 Data Analysis 三类功能。文中引用 First Page Sage 2026 年 11 月的研究称 ChatGPT 整体回答幻觉率为 10.8%、引用错误率 9.2%，并提到 Pew Research Center 2026 年 9 月发现合成受访者选择 not sure 的比例为 4%，真实样本库受访者为 16%。文章建议逐条核对引用来源，并推介 Listen Labs 的 AI 主持访谈与 50M+ 受访者网络。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/chatgpt-market-research-guide/",
+      "publishedAt": "2026-12-16T05:02:50+00:00"
+    },
+    {
       "id": "d4ab619cb5496679",
       "title": "引出可解释性需求：方法比较与分类体系使用的作用",
       "titleZh": "焦点小组、访谈与在线问卷获取可解释性需求的方法比较及分类体系使用时机",
@@ -3525,6 +3587,25 @@
       "sourceName": "Strella Blog",
       "url": "https://www.strella.io/blog/open-ended-questions-for-surveys-examples",
       "publishedAt": "2026-10-30T16:00:00+00:00"
+    },
+    {
+      "id": "90d7238bc14a6071",
+      "title": "How to Track Brand Sentiment in AI-Generated Answers",
+      "titleZh": "如何追踪 AI 生成答案中的品牌情绪：工具对比与抽样做法",
+      "summaryZh": "Listen Labs 发布指南，介绍如何追踪大语言模型在 ChatGPT、Perplexity、Gemini 和 Google AI Overviews 中描述、推荐和引用品牌的方式，并说明 AI 品牌监测的分析单元是 prompt-response 对，与社交聆听不同。文章建议按情绪极性与语气、推荐率、各引擎声量份额、事实准确性与引用来源等维度来衡量，并以固定节奏重复采样，避免中途改变采样频率。文中引用数据称，在一次 320 场购物者对话的测试中，Bose 在 82 条 AI 答案里被提及但未被推荐，一项 Searchable 研究则发现品牌将 9.2% 的 AI 陈述判为错误、价格错误达 13.5%。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "文本分析/VOC",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-tools-ai-brand-sentiment/",
+      "publishedAt": "2026-12-16T05:03:30+00:00"
     },
     {
       "id": "7ae02e4e640e5d4e",
@@ -4198,6 +4279,23 @@
       "publishedAt": "2026-10-20T05:15:18+00:00"
     },
     {
+      "id": "25859e5a3dcd3d84",
+      "title": "AI智能体时代的无线通信研究者：在线调查结果分析",
+      "titleZh": "AI 智能体时代的无线通信研究者：在线调查结果分析",
+      "summaryZh": "一项在线问卷调查了310名无线与移动通信研究者，考察对话式助手和AI智能体的使用、收益、隐患及科研角色变化。调查显示，这类工具的常规辅助作用，会与研究者在可靠性、独立研究能力和问责方面的顾虑并存。基于此，研究者提出验证流程、能力培养与责任规范三方面的建议。",
+      "tags": [
+        "论文/研究",
+        "问卷/定量",
+        "Agent",
+        "岗位/职业"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.22136v1",
+      "publishedAt": "2026-12-13T16:00:00+00:00"
+    },
+    {
       "id": "dfe1a4b931ad9b34",
       "title": "How to Build a Faster Product Feedback Loop",
       "titleZh": "Listen Labs 如何构建更快的产品反馈闭环",
@@ -4300,6 +4398,24 @@
       "sourceName": "Product Talk（Teresa Torres）",
       "url": "https://www.producttalk.org/discovery-the-4-risks-all-things-product-podcast-with-teresa-torres-petra-wille/",
       "publishedAt": "2026-11-10T14:00:00+00:00"
+    },
+    {
+      "id": "1d299d72aa6a1587",
+      "title": "How to Build a Brand Conversation Tracker in 2027",
+      "titleZh": "Listen Labs：如何搭建 2027 年品牌对话追踪器",
+      "summaryZh": "Listen Labs 给出搭建 2027 年品牌对话追踪器的指南，建议用 Listen Labs Pulse 跨波次重复同一项研究并加入开放式对话。指南要求每周在 ChatGPT、Google 的 AI 功能与 Perplexity 上运行固定的 10–15 条提示词。两个 AI 引擎回答同一问题时，引用网站平均仅重合 6.7%，Pulse 可与 Qualtrics 和 Decipher 集成，也能与现有追踪器并用。",
+      "tags": [
+        "方法/实践",
+        "提示词/模板",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/brand-conversation-tracker-guide/",
+      "publishedAt": "2026-12-16T05:03:24+00:00"
     },
     {
       "id": "7ec64c599e95e72f",
@@ -7600,6 +7716,24 @@
       "publishedAt": "2025-12-09T00:00:00+00:00"
     },
     {
+      "id": "674922d0d5ac3f81",
+      "title": "Retail Consumer Insights Trends to Watch in 2027",
+      "titleZh": "Listen Labs 列出 2027 年值得关注的六大零售消费者洞察趋势",
+      "summaryZh": "Listen Labs 梳理 2027 年零售消费者洞察六大趋势，称可用 AI 主持访谈按品类验证。仅 19% 消费者视 AI 为高度可信购物信息源；2026 年 8 月至 10 月书店到店同比增长 9.7%、12.1% 和 12.5%。21%-30% 的 AI 用户表示愿意让 AI 完成购买，约为实际完成者的 1.5 倍。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/retail-consumer-insights-trends-2027/",
+      "publishedAt": "2026-12-16T05:03:18+00:00"
+    },
+    {
       "id": "f64321bc11b0efac",
       "title": "Media Market Research Trends to Watch in 2027",
       "titleZh": "Listen Labs 展望 2027 年媒体市场研究趋势",
@@ -10231,6 +10365,25 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/should-i-use-nvivo-dissertation/",
       "publishedAt": "2026-04-28T00:00:00+00:00"
+    },
+    {
+      "id": "8620f29d045787d7",
+      "title": "The Best Retail Shopper Insights Platforms for 2027",
+      "titleZh": "2027 年最佳零售购物者洞察平台：Listen Labs 等四类平台对比",
+      "summaryZh": "Listen Labs 在 2027 年零售购物者洞察平台对比中，将自家 AI 主持访谈平台列为首选，并称可在 24 小时内完成定性研究。该平台依赖 50M+ 受访者网络、45+ 国家和 120+ 语言，Quality Guard 将每人每月参与上限设为 3 项研究；文章另涵盖样本库与市场份额、零售商门户与全渠道数据聚合、门店行为与情绪追踪三类。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-retail-shopper-insights-platforms/",
+      "publishedAt": "2026-12-16T05:02:56+00:00"
     },
     {
       "id": "ce738febf32e27fd",

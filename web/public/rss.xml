@@ -5,9 +5,36 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:30:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:08:02 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步</title>
+      <link>https://www.producttalk.org/where-discovery-starts/</link>
+      <guid isPermaLink="true">https://www.producttalk.org/where-discovery-starts/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Teresa Torres 撰文说明发现习惯可以在任何范围上使用，即便领导者直接指定了要做的方案，团队也能从故事地图起步开展发现。她回顾两期 All Things Product 播客，认为发现习惯在个人和团队层面有产品市场匹配，在组织层面匹配不佳，并指出领导者与相关方指定方案的情况会一直存在。文中给出从方案、机会空间到结果各个起点的对应做法，建议与提出方案的领导或相关方一起做故事地图和假设映射，让他们自己看到缺口与风险。</description>
+      <category>Product Talk（Teresa Torres）</category>
+      <category>methods</category>
+    </item>
+    <item>
+      <title>如何用 ChatGPT 做市场研究，以及它的局限与核查办法</title>
+      <link>https://listenlabs.com/articles/chatgpt-market-research-guide/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/chatgpt-market-research-guide/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:02:50 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 撰文梳理 ChatGPT 做市场研究的可行范围，涵盖 Web Search、Deep Research 与 Data Analysis 三类功能。文中引用 First Page Sage 2026 年 11 月的研究称 ChatGPT 整体回答幻觉率为 10.8%、引用错误率 9.2%，并提到 Pew Research Center 2026 年 9 月发现合成受访者选择 not sure 的比例为 4%，真实样本库受访者为 16%。文章建议逐条核对引用来源，并推介 Listen Labs 的 AI 主持访谈与 50M+ 受访者网络。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
+    <item>
+      <title>假门、死胡同与 AI 智能体：评估智能体研究流程的框架</title>
+      <link>https://www.userinterviews.com/blog/an-agentic-ai-research-framework</link>
+      <guid isPermaLink="true">https://www.userinterviews.com/blog/an-agentic-ai-research-framework</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <description>文章提出一个用于评估 AI 智能体研究流程的框架，标题把假门、死胡同与 AI 智能体并列，指向这类流程中的失败情形。</description>
+      <category>User Interviews Blog</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>MRS 就安全事件发布声明，说明客户需要了解的事项</title>
       <link>https://www.mrs.org.uk/article/mrs/mrs-statement-on-a-security-incident-and-what-customers-need-to-know</link>
@@ -429,33 +456,6 @@
       <pubDate>Thu, 05 Nov 2026 17:00:00 GMT</pubDate>
       <description>Dovetail 发布 Dovetail One，把 VoC、产品与设计、用户研究和收入智能整合到同一个客户上下文平台上。按其描述，该平台面向各类团队共用同一份客户上下文。</description>
       <category>Dovetail Blog</category>
-      <category>tools</category>
-    </item>
-    <item>
-      <title>Listen Labs 盘点 AI 数字孪生案例：测了什么、哪些站得住</title>
-      <link>https://listenlabs.com/articles/ai-digital-twin-case-studies/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/ai-digital-twin-case-studies/</guid>
-      <pubDate>Thu, 05 Nov 2026 05:09:03 GMT</pubDate>
-      <description>Listen Labs 盘点了 6 个 AI 数字孪生案例，并按通用人设、人群混合模型、消费者数字孪生、已验证数字孪生四层分类标注各自的验证方式。文中引用 Columbia Business School 团队 19 项预注册研究，Science Advances 的“funhouse mirrors”研究报告孪生与真人在个体层面的平均相关性仅 r = 0.20，全人设孪生为 0.748，仅含人口统计信息的孪生为 0.746，两者差异不具统计显著性。MarketTwin、Delve AI 等方法的结果由厂商自报，未经独立验证，作者建议只作方向性参考。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
-    </item>
-    <item>
-      <title>TACT：用 AI 委员会做大规模定性主题分析的实用流程</title>
-      <link>https://arxiv.org/abs/2611.05702</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.05702</guid>
-      <pubDate>Thu, 05 Nov 2026 05:00:00 GMT</pubDate>
-      <description>论文提出 TACT（Traceable AI Council for Thematic analysis），用 AI 委员会在规模上完成定性主题分析，同时让团队保留对解读与判断的控制。TACT-Lite 为核心流程，TACT-Full 额外加入来自其他模型族的对抗模型，以及标出高不确定性编码的判定模型。在 256 条由其他研究者编码的 Stack Overflow 帖子数据集上，候选码本 F1 为 0.75-0.77，最终编码 F1 为 0.71-0.72；留出样本上作者人工编码与 TACT 编码的 Cohen's κ 为 0.79-0.85；每 100 条帖子的模型调用成本为 $13.77（TACT-Lite）至 $33.59（TACT-Full）。</description>
-      <category>arXiv cs.HC</category>
-      <category>research</category>
-    </item>
-    <item>
-      <title>Maze MCP 支持在 AI 工具内直接创建研究项目</title>
-      <link>https://maze.co/blog/maze-mcp-create-research-studies/</link>
-      <guid isPermaLink="true">https://maze.co/blog/maze-mcp-create-research-studies/</guid>
-      <pubDate>Wed, 04 Nov 2026 15:11:21 GMT</pubDate>
-      <description>Maze 在其 MCP 中新增能力，研究者无需离开所用的 AI 工具即可创建研究项目。</description>
-      <category>Maze Blog</category>
       <category>tools</category>
     </item>
   </channel>

@@ -3,7 +3,7 @@
   "name": "岗位与职业",
   "group": "field",
   "definition": "AI 对用研岗位需求、技能结构与团队组织的影响。",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "821d7c7df70ddb3f",
@@ -79,6 +79,32 @@
       "itemType": null,
       "publishedAt": "2026-11-17T23:26:24+00:00",
       "discoveredAt": "2026-11-18T06:18:27.541236+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "25859e5a3dcd3d84",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.22136v1",
+      "title": "AI智能体时代的无线通信研究者：在线调查结果分析",
+      "titleZh": "AI 智能体时代的无线通信研究者：在线调查结果分析",
+      "summaryZh": "一项在线问卷调查了310名无线与移动通信研究者，考察对话式助手和AI智能体的使用、收益、隐患及科研角色变化。调查显示，这类工具的常规辅助作用，会与研究者在可靠性、独立研究能力和问责方面的顾虑并存。基于此，研究者提出验证流程、能力培养与责任规范三方面的建议。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "问卷/定量",
+        "Agent",
+        "岗位/职业"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-13T16:00:00+00:00",
+      "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

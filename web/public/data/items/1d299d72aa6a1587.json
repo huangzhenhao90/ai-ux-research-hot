@@ -1,0 +1,28 @@
+{
+  "id": "1d299d72aa6a1587",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/brand-conversation-tracker-guide/",
+  "title": "How to Build a Brand Conversation Tracker in 2027",
+  "titleZh": "Listen Labs：如何搭建 2027 年品牌对话追踪器",
+  "summaryZh": "Listen Labs 给出搭建 2027 年品牌对话追踪器的指南，建议用 Listen Labs Pulse 跨波次重复同一项研究并加入开放式对话。指南要求每周在 ChatGPT、Google 的 AI 功能与 Perplexity 上运行固定的 10–15 条提示词。两个 AI 引擎回答同一问题时，引用网站平均仅重合 6.7%，Pulse 可与 Qualtrics 和 Decipher 集成，也能与现有追踪器并用。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "提示词/模板",
+    "文本分析/VOC"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-16T05:03:24+00:00",
+  "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 171,
+  "count": 174,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -1056,6 +1056,33 @@
       "publishedAt": "2026-10-25T05:04:18+00:00",
       "discoveredAt": "2026-10-25T08:59:22.984155+00:00",
       "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "52b63127d6861b71",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/chatgpt-market-research-guide/",
+      "title": "How to Use ChatGPT for Market Research",
+      "titleZh": "如何用 ChatGPT 做市场研究，以及它的局限与核查办法",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文梳理 ChatGPT 做市场研究的可行范围，涵盖 Web Search、Deep Research 与 Data Analysis 三类功能。文中引用 First Page Sage 2026 年 11 月的研究称 ChatGPT 整体回答幻觉率为 10.8%、引用错误率 9.2%，并提到 Pew Research Center 2026 年 9 月发现合成受访者选择 not sure 的比例为 4%，真实样本库受访者为 16%。文章建议逐条核对引用来源，并推介 Listen Labs 的 AI 主持访谈与 50M+ 受访者网络。",
+      "reason": "原文把 ChatGPT 可用于准备性调研的三种功能与幻觉率、合成受访者偏差并置，便于团队分清桌面研究与一手证据的边界。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-16T05:02:50+00:00",
+      "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+      "status": "selected",
       "dupOf": null,
       "relation": "different"
     },
@@ -2800,6 +2827,33 @@
       "itemType": null,
       "publishedAt": "2026-10-25T05:04:25+00:00",
       "discoveredAt": "2026-10-25T08:59:22.984155+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "674922d0d5ac3f81",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/retail-consumer-insights-trends-2027/",
+      "title": "Retail Consumer Insights Trends to Watch in 2027",
+      "titleZh": "Listen Labs 列出 2027 年值得关注的六大零售消费者洞察趋势",
+      "summaryZh": "Listen Labs 梳理 2027 年零售消费者洞察六大趋势，称可用 AI 主持访谈按品类验证。仅 19% 消费者视 AI 为高度可信购物信息源；2026 年 8 月至 10 月书店到店同比增长 9.7%、12.1% 和 12.5%。21%-30% 的 AI 用户表示愿意让 AI 完成购买，约为实际完成者的 1.5 倍。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-16T05:03:18+00:00",
+      "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -4606,6 +4660,34 @@
       "itemType": null,
       "publishedAt": "2026-10-21T05:03:24+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "8620f29d045787d7",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-retail-shopper-insights-platforms/",
+      "title": "The Best Retail Shopper Insights Platforms for 2027",
+      "titleZh": "2027 年最佳零售购物者洞察平台：Listen Labs 等四类平台对比",
+      "summaryZh": "Listen Labs 在 2027 年零售购物者洞察平台对比中，将自家 AI 主持访谈平台列为首选，并称可在 24 小时内完成定性研究。该平台依赖 50M+ 受访者网络、45+ 国家和 120+ 语言，Quality Guard 将每人每月参与上限设为 3 项研究；文章另涵盖样本库与市场份额、零售商门户与全渠道数据聚合、门店行为与情绪追踪三类。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-16T05:02:56+00:00",
+      "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

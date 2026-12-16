@@ -3,7 +3,7 @@
   "name": "文本分析 / VOC",
   "group": "field",
   "definition": "用 AI 分析用户反馈、评论、开放题与客服文本。",
-  "count": 30,
+  "count": 32,
   "items": [
     {
       "id": "791883e6a4cafac0",
@@ -299,6 +299,34 @@
       "relation": "different"
     },
     {
+      "id": "90d7238bc14a6071",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-tools-ai-brand-sentiment/",
+      "title": "How to Track Brand Sentiment in AI-Generated Answers",
+      "titleZh": "如何追踪 AI 生成答案中的品牌情绪：工具对比与抽样做法",
+      "summaryZh": "Listen Labs 发布指南，介绍如何追踪大语言模型在 ChatGPT、Perplexity、Gemini 和 Google AI Overviews 中描述、推荐和引用品牌的方式，并说明 AI 品牌监测的分析单元是 prompt-response 对，与社交聆听不同。文章建议按情绪极性与语气、推荐率、各引擎声量份额、事实准确性与引用来源等维度来衡量，并以固定节奏重复采样，避免中途改变采样频率。文中引用数据称，在一次 320 场购物者对话的测试中，Bose 在 82 条 AI 答案里被提及但未被推荐，一项 Searchable 研究则发现品牌将 9.2% 的 AI 陈述判为错误、价格错误达 13.5%。",
+      "reason": "文章梳理了 AI 答案中的品牌情绪指标，并给出固定节奏与重复次数的抽样做法，可供团队复用到监测方案。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "文本分析/VOC",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-16T05:03:30+00:00",
+      "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "8bacf35e712e9e66",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -427,6 +455,33 @@
       "itemType": null,
       "publishedAt": "2026-12-05T05:07:30+00:00",
       "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "1d299d72aa6a1587",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-conversation-tracker-guide/",
+      "title": "How to Build a Brand Conversation Tracker in 2027",
+      "titleZh": "Listen Labs：如何搭建 2027 年品牌对话追踪器",
+      "summaryZh": "Listen Labs 给出搭建 2027 年品牌对话追踪器的指南，建议用 Listen Labs Pulse 跨波次重复同一项研究并加入开放式对话。指南要求每周在 ChatGPT、Google 的 AI 功能与 Perplexity 上运行固定的 10–15 条提示词。两个 AI 引擎回答同一问题时，引用网站平均仅重合 6.7%，Pulse 可与 Qualtrics 和 Decipher 集成，也能与现有追踪器并用。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "提示词/模板",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-16T05:03:24+00:00",
+      "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

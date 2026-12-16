@@ -3,7 +3,7 @@
   "label": "论文",
   "section": "研究与证据",
   "commentary": false,
-  "count": 136,
+  "count": 138,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -1167,6 +1167,30 @@
       "relation": null
     },
     {
+      "id": "8ce103d84e5e4bcf",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.23752v1",
+      "title": "生成式AI如何改进科学研究设计：人类与AI协作机制",
+      "titleZh": "生成式AI如何改进科学研究设计：人类与AI协作机制",
+      "summaryZh": "一项混合方法研究比较29组由生成式AI辅助的科研方案，并结合研究者访谈与25名专家盲评。结果显示，AI主要通过清晰表达、探索和方案优化改进研究设计。资深研究者以及先向AI披露既有方案的研究者获益更大，但披露效应对统计调整较敏感。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-14T16:00:00+00:00",
+      "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "129e22b2618f759a",
       "sourceId": "arxiv-cs-hc",
       "sourceName": "arXiv cs.HC",
@@ -2046,6 +2070,32 @@
       "itemType": null,
       "publishedAt": "2026-11-03T16:00:00+00:00",
       "discoveredAt": "2026-11-05T11:56:25.802047+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "25859e5a3dcd3d84",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.22136v1",
+      "title": "AI智能体时代的无线通信研究者：在线调查结果分析",
+      "titleZh": "AI 智能体时代的无线通信研究者：在线调查结果分析",
+      "summaryZh": "一项在线问卷调查了310名无线与移动通信研究者，考察对话式助手和AI智能体的使用、收益、隐患及科研角色变化。调查显示，这类工具的常规辅助作用，会与研究者在可靠性、独立研究能力和问责方面的顾虑并存。基于此，研究者提出验证流程、能力培养与责任规范三方面的建议。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "问卷/定量",
+        "Agent",
+        "岗位/职业"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-13T16:00:00+00:00",
+      "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

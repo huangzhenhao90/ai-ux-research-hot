@@ -1,0 +1,28 @@
+{
+  "id": "52b63127d6861b71",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/chatgpt-market-research-guide/",
+  "title": "How to Use ChatGPT for Market Research",
+  "titleZh": "如何用 ChatGPT 做市场研究，以及它的局限与核查办法",
+  "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文梳理 ChatGPT 做市场研究的可行范围，涵盖 Web Search、Deep Research 与 Data Analysis 三类功能。文中引用 First Page Sage 2026 年 11 月的研究称 ChatGPT 整体回答幻觉率为 10.8%、引用错误率 9.2%，并提到 Pew Research Center 2026 年 9 月发现合成受访者选择 not sure 的比例为 4%，真实样本库受访者为 16%。文章建议逐条核对引用来源，并推介 Listen Labs 的 AI 主持访谈与 50M+ 受访者网络。",
+  "reason": "原文把 ChatGPT 可用于准备性调研的三种功能与幻觉率、合成受访者偏差并置，便于团队分清桌面研究与一手证据的边界。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "合成用户"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-16T05:02:50+00:00",
+  "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

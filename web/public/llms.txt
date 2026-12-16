@@ -15,6 +15,9 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 
 ## 最新精选
 
+- [Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步](https://www.producttalk.org/where-discovery-starts/)：Teresa Torres 撰文说明发现习惯可以在任何范围上使用，即便领导者直接指定了要做的方案，团队也能从故事地图起步开展发现。她回顾两期 All Things Product 播客，认为发现习惯在个人和团队层面有产品市场匹配，在组织层…（Product Talk（Teresa Torres），2026-12-16）
+- [如何用 ChatGPT 做市场研究，以及它的局限与核查办法](https://listenlabs.com/articles/chatgpt-market-research-guide/)：Listen Labs 增长负责人 Anish Rao 撰文梳理 ChatGPT 做市场研究的可行范围，涵盖 Web Search、Deep Research 与 Data Analysis 三类功能。文中引用 First Page Sa…（Listen Labs，2026-12-16）
+- [假门、死胡同与 AI 智能体：评估智能体研究流程的框架](https://www.userinterviews.com/blog/an-agentic-ai-research-framework)：文章提出一个用于评估 AI 智能体研究流程的框架，标题把假门、死胡同与 AI 智能体并列，指向这类流程中的失败情形。（User Interviews Blog，2026-12-16）
 - [MRS 就安全事件发布声明，说明客户需要了解的事项](https://www.mrs.org.uk/article/mrs/mrs-statement-on-a-security-incident-and-what-customers-need-to-know)：MRS 就一起安全事件发布声明，向客户说明需要了解的相关事项。（MRS（英国市场研究协会）新闻，2026-12-15）
 - [Listen Labs 对比 MaxDiff 与 conjoint 各自适用的路线图决策](https://listenlabs.com/articles/conjoint-vs-maxdiff-feature-prioritization/)：Listen Labs 发文对比 MaxDiff 与 conjoint 两种方法各自能支撑的路线图决策。MaxDiff 通过最佳最差选择把 15 到 40 个独立功能排出无并列次序，conjoint 则以属性和水平建模价格、档位与打包取舍…（Listen Labs，2026-12-14）
 - [Listen Labs Pulse 如何衡量品牌认知度下滑](https://listenlabs.com/articles/measure-brand-awareness-decline/)：Listen Labs 增长负责人 Anish Rao 发文介绍如何衡量品牌认知度下滑，并给出从建立一致基线到判断变化显著性的分步方法。文章建议用月度、季度、年度三种节奏追踪，并先排查季节性、投放暂停、平台变化、方法漂移和样本漂移等误报；…（Listen Labs，2026-12-13）
@@ -42,8 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [研究 AI 仅凭原始用户评论能否生成好设计](https://www.nngroup.com/articles/raw-data-vs-synthesized-data/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication)：让 AI 模型完成两个设计任务，比较把原始用户评论与整合后的发现和建议作为研究上下文时，哪种情况下生成的设计更好，结果发现后者更好。两个任务分别是重新预订已取消航班的一页表单和在线商店的多步骤结账流程；每个任务的提示词和设计系统信息保持不…（Nielsen Norman Group，2026-11-20）
 - [Listen Labs 梳理受访者报酬区间与支付实践](https://listenlabs.com/articles/user-testing-participant-incentives/)：Listen Labs 增长负责人 Anish Rao 撰写指南，汇总不同研究类型与受众的受访者报酬区间，并梳理支付方式和缺席预留预算。文中列出的区间包括短时非主持式任务 $5–$75、主持式消费者访谈 $60–$125/小时，以及 B2…（Listen Labs，2026-11-20）
 - [quantilope 宣布 quinn 进化为全智能体问卷搭建引擎](https://www.quantilope.com/resources/quinns-evolution-to-fully-agentic-survey-creation)：quantilope 宣布其 AI 研究伙伴 quinn 从辅助助手进化为全智能体引擎，用户只需给出业务目标，quinn 即可自主设计并搭建可直接投放的研究。文中列出自动配置的范围，包括受众甄别、复杂路由与逻辑自检、循环与分组管理、答案带…（quantilope，2026-11-19）
-- [研究构建1.4万个LLM合成受访者，发现其更贴近画像均值而非真实个体](https://arxiv.org/abs/2611.27449v1)：一项研究以欧洲社会调查画像构建1.4万个LLM合成受访者回答态度题，发现其回答更贴近画像条件均值，却难以追踪真实个体。画像属性所解释的方差远高于人类，个体维度也更少，重复生成仍难补足残余差异，作者据此认为人格提示会造成过度决定并削弱个体真…（ur-ai-papers（用户与交互 AI 论文库），2026-11-20）
-- [研究提出 Chiron 基础模型，测量并预测人类行为](https://arxiv.org/abs/2611.24830)：研究团队提出 Chiron 基础模型，通过对 LLM 联合微调来表征心理构念、预测个体行为并对齐群体响应分布。训练与评估数据覆盖 36 个行为领域、78 个社会科学实验，含 288,307 条个人记录、1,411,750 条原子行为决策和…（arXiv cs.HC，2026-11-19）
-- [Listen Labs 介绍如何在有限预算下开展初创公司客户研究](https://listenlabs.com/articles/startup-market-research-on-budget/)：Listen Labs 增长负责人 Anish Rao 撰文介绍一套有限预算下的初创公司客户研究流程，主张先写清要做的决策，再匹配成本最低的可信方法，并预先设定停止标准。文章列出 US Census Business Builder、BL…（Listen Labs，2026-11-18）
 
-（更多 101 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 104 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

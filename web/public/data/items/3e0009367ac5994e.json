@@ -1,0 +1,25 @@
+{
+  "id": "3e0009367ac5994e",
+  "sourceId": "userinterviews-blog",
+  "sourceName": "User Interviews Blog",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.userinterviews.com/blog/an-agentic-ai-research-framework",
+  "title": "False doors, dead ends, and AI agents: a framework for evaluating agentic research workflows",
+  "titleZh": "假门、死胡同与 AI 智能体：评估智能体研究流程的框架",
+  "summaryZh": "文章提出一个用于评估 AI 智能体研究流程的框架，标题把假门、死胡同与 AI 智能体并列，指向这类流程中的失败情形。",
+  "reason": "文章提出评估智能体研究流程的框架，把假门与死胡同等情形纳入判断范围，便于团队审视这类流程的可靠性。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "Agent"
+  ],
+  "entities": [],
+  "itemType": "method_or_template",
+  "publishedAt": "2026-12-15T16:00:00+00:00",
+  "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

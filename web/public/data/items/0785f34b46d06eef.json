@@ -1,0 +1,24 @@
+{
+  "id": "0785f34b46d06eef",
+  "sourceId": "producttalk",
+  "sourceName": "Product Talk（Teresa Torres）",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://www.producttalk.org/where-discovery-starts/",
+  "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+  "titleZh": "Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步",
+  "summaryZh": "Teresa Torres 撰文说明发现习惯可以在任何范围上使用，即便领导者直接指定了要做的方案，团队也能从故事地图起步开展发现。她回顾两期 All Things Product 播客，认为发现习惯在个人和团队层面有产品市场匹配，在组织层面匹配不佳，并指出领导者与相关方指定方案的情况会一直存在。文中给出从方案、机会空间到结果各个起点的对应做法，建议与提出方案的领导或相关方一起做故事地图和假设映射，让他们自己看到缺口与风险。",
+  "reason": "原文把发现习惯拆成可从方案、机会空间或结果切入的多个起点，并给出每个起点对应的具体做法。",
+  "category": "methods",
+  "tags": [
+    "方法/实践"
+  ],
+  "entities": [],
+  "itemType": "method_or_template",
+  "publishedAt": "2026-12-16T14:00:00+00:00",
+  "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}
