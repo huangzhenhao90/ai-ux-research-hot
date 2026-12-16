@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 167,
+  "count": 171,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -2690,6 +2690,35 @@
       "relation": null
     },
     {
+      "id": "32ee984d7f8a68f1",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/cpg-consumer-insights-trends/",
+      "title": "What Consumer Shifts Will Shape CPG in 2027?",
+      "titleZh": "Listen Labs 解读：哪些消费者变化将塑造 2027 年 CPG？",
+      "summaryZh": "Listen Labs 将 2027 年 CPG 的四大变化归纳为高端/价值两极分化、主动健康、AI 驱动发现和跨渠道精打细算。其 AI 主持访谈把 4–6 周研究压缩到 24 小时内，网络覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。Circana 预测 2027 年美国食品饮料美元增长 1.5%–3.5%。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "合成用户",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:05:26+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "14368236c495b705",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2771,6 +2800,34 @@
       "itemType": null,
       "publishedAt": "2026-10-25T05:04:25+00:00",
       "discoveredAt": "2026-10-25T08:59:22.984155+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f64321bc11b0efac",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/media-market-research-trends/",
+      "title": "Media Market Research Trends to Watch in 2027",
+      "titleZh": "Listen Labs 展望 2027 年媒体市场研究趋势",
+      "summaryZh": "Listen Labs 展望 2027 年媒体市场研究，认为研究团队需应对 AI 主持访谈、答案引擎优化（AEO）与智能体购买带来的变化。其平台称覆盖 50M+ 受访者、45+ 国家和 120+ 语言，可将 4-6 周研究周期压缩至 24 小时内。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:04:37+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -3326,6 +3383,35 @@
       "itemType": null,
       "publishedAt": "2026-11-06T07:26:44+00:00",
       "discoveredAt": "2026-11-06T18:58:55.026284+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "7612fc59f38162b0",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-social-listening-ai-brand-tracking/",
+      "title": "Social Listening and AI Search Brand Tracking: A Guide",
+      "titleZh": "Listen Labs：社交聆听与 AI 搜索品牌追踪指南",
+      "summaryZh": "Listen Labs 的社交聆听与 AI 搜索品牌追踪指南对多个平台排序，并将 Listen Labs 列为整合两类信号与对话研究的首选。Brand24 的 Chatbeat AI Visibility 附加模块每月 $99，按年付费最低全包配置为 $298/月。Listen Labs Pulse 支持每周、每月或每季度波次追踪，并连接 50M+ 已验证受访者网络。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "AI 访谈",
+        "洞察库/ResearchOps",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:05:21+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -4057,6 +4143,34 @@
       "itemType": null,
       "publishedAt": "2026-10-22T05:00:45+00:00",
       "discoveredAt": "2026-10-22T08:59:56.976067+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f534aca5415623df",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/cpg-ai-consumer-insights/",
+      "title": "How CPG Brands Are Using AI for Consumer Insights",
+      "titleZh": "CPG 品牌如何用 AI 获取消费者洞察",
+      "summaryZh": "CPG 品牌正用 AI 智能体、AI 主持访谈和数字孪生等七项能力重构消费者洞察，Listen Labs 将其整合到一个平台。其 AI 主持访谈覆盖 50M+ 验证受访者、45+ 国家和 120+ 种语言，称研究周期可从 4–6 周缩到 24 小时内。合成样本实验平均绝对误差 12.4 个百分点，Listen Twins 用真实一对一访谈提供可追溯答案。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "其他",
+        "AI 访谈",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:04:42+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

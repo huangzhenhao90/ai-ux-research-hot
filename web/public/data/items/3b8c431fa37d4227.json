@@ -1,0 +1,27 @@
+{
+  "id": "3b8c431fa37d4227",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-multilingual-ai-interview-tools/",
+  "title": "Choosing a Multilingual, Secure Enterprise AI Interview Tool",
+  "titleZh": "Listen Labs 指南：如何选择多语言、安全合规的企业级 AI 访谈工具",
+  "summaryZh": "Listen Labs 发布企业级 AI 访谈工具选型指南，区分招聘筛查与 UX 研究两类平台。指南将多语言能力拆为界面翻译、语言内访谈与语言内评估三层，Listen Labs 称其 AI 主持访谈支持 120+ 语言。安全侧要求 SOC 2 Type II、ISO 27001、ISO 27701、ISO 42001 与 GDPR 合规，Listen Labs 称已持有上述认证且不用客户数据训练模型。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "研究伦理"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-15T05:04:32+00:00",
+  "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

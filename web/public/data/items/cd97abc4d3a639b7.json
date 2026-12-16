@@ -1,0 +1,26 @@
+{
+  "id": "cd97abc4d3a639b7",
+  "sourceId": "mrs-news",
+  "sourceName": "MRS（英国市场研究协会）新闻",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.mrs.org.uk/article/mrs/mrs-statement-on-a-security-incident-and-what-customers-need-to-know",
+  "title": "MRS statement on a security incident and what customers need to know",
+  "titleZh": "MRS 就安全事件发布声明，说明客户需要了解的事项",
+  "summaryZh": "MRS 就一起安全事件发布声明，向客户说明需要了解的相关事项。",
+  "reason": "行业协会就安全事件发布声明，交代客户需要了解的事项，使用其服务的机构可据此了解事件背景与应对信息。",
+  "category": "industry",
+  "tags": [
+    "行业动态"
+  ],
+  "entities": [
+    "mrs"
+  ],
+  "itemType": "industry_event",
+  "publishedAt": "2026-12-14T16:00:00+00:00",
+  "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

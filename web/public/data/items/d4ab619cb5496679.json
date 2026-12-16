@@ -1,0 +1,27 @@
+{
+  "id": "d4ab619cb5496679",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.19366v1",
+  "title": "引出可解释性需求：方法比较与分类体系使用的作用",
+  "titleZh": "焦点小组、访谈与在线问卷获取可解释性需求的方法比较及分类体系使用时机",
+  "summaryZh": "一项研究比较了焦点小组、访谈和在线问卷在企业人事软件中获取可解释性（XAI）需求的差异，并考察分类体系引入时机的影响。访谈的独特需求和单位投入产出最高，问卷总量最大但重复较多。延迟引入分类体系与更多独特需求及略高的一致性相关，支持先开放式获取需求再分类提示与整理。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "问卷/定量",
+    "定性分析",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-10T16:00:00+00:00",
+  "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

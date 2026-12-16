@@ -1,0 +1,30 @@
+{
+  "id": "7612fc59f38162b0",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-social-listening-ai-brand-tracking/",
+  "title": "Social Listening and AI Search Brand Tracking: A Guide",
+  "titleZh": "Listen Labs：社交聆听与 AI 搜索品牌追踪指南",
+  "summaryZh": "Listen Labs 的社交聆听与 AI 搜索品牌追踪指南对多个平台排序，并将 Listen Labs 列为整合两类信号与对话研究的首选。Brand24 的 Chatbeat AI Visibility 附加模块每月 $99，按年付费最低全包配置为 $298/月。Listen Labs Pulse 支持每周、每月或每季度波次追踪，并连接 50M+ 已验证受访者网络。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "AI 访谈",
+    "洞察库/ResearchOps",
+    "文本分析/VOC"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-15T05:05:21+00:00",
+  "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

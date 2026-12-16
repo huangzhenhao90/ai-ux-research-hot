@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 152,
+  "count": 153,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1841,6 +1841,34 @@
       "itemType": null,
       "publishedAt": "2026-10-25T05:04:25+00:00",
       "discoveredAt": "2026-10-25T08:59:22.984155+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f64321bc11b0efac",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/media-market-research-trends/",
+      "title": "Media Market Research Trends to Watch in 2027",
+      "titleZh": "Listen Labs 展望 2027 年媒体市场研究趋势",
+      "summaryZh": "Listen Labs 展望 2027 年媒体市场研究，认为研究团队需应对 AI 主持访谈、答案引擎优化（AEO）与智能体购买带来的变化。其平台称覆盖 50M+ 受访者、45+ 国家和 120+ 语言，可将 4-6 周研究周期压缩至 24 小时内。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:04:37+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

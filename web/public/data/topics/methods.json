@@ -3,7 +3,7 @@
   "name": "方法",
   "group": "genre",
   "definition": "能照着做的研究流程、模板与质检办法。",
-  "count": 271,
+  "count": 274,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -2459,6 +2459,32 @@
       "itemType": null,
       "publishedAt": "2026-11-20T05:02:01+00:00",
       "discoveredAt": "2026-11-20T16:45:54.869086+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "3b8c431fa37d4227",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-multilingual-ai-interview-tools/",
+      "title": "Choosing a Multilingual, Secure Enterprise AI Interview Tool",
+      "titleZh": "Listen Labs 指南：如何选择多语言、安全合规的企业级 AI 访谈工具",
+      "summaryZh": "Listen Labs 发布企业级 AI 访谈工具选型指南，区分招聘筛查与 UX 研究两类平台。指南将多语言能力拆为界面翻译、语言内访谈与语言内评估三层，Listen Labs 称其 AI 主持访谈支持 120+ 语言。安全侧要求 SOC 2 Type II、ISO 27001、ISO 27701、ISO 42001 与 GDPR 合规，Listen Labs 称已持有上述认证且不用客户数据训练模型。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "研究伦理"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:04:32+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -5263,6 +5289,35 @@
       "relation": null
     },
     {
+      "id": "32ee984d7f8a68f1",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/cpg-consumer-insights-trends/",
+      "title": "What Consumer Shifts Will Shape CPG in 2027?",
+      "titleZh": "Listen Labs 解读：哪些消费者变化将塑造 2027 年 CPG？",
+      "summaryZh": "Listen Labs 将 2027 年 CPG 的四大变化归纳为高端/价值两极分化、主动健康、AI 驱动发现和跨渠道精打细算。其 AI 主持访谈把 4–6 周研究压缩到 24 小时内，网络覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。Circana 预测 2027 年美国食品饮料美元增长 1.5%–3.5%。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "合成用户",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:05:26+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "14368236c495b705",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -6221,6 +6276,35 @@
       "itemType": null,
       "publishedAt": "2026-03-31T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:46:35.751493+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "7612fc59f38162b0",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-social-listening-ai-brand-tracking/",
+      "title": "Social Listening and AI Search Brand Tracking: A Guide",
+      "titleZh": "Listen Labs：社交聆听与 AI 搜索品牌追踪指南",
+      "summaryZh": "Listen Labs 的社交聆听与 AI 搜索品牌追踪指南对多个平台排序，并将 Listen Labs 列为整合两类信号与对话研究的首选。Brand24 的 Chatbeat AI Visibility 附加模块每月 $99，按年付费最低全包配置为 $298/月。Listen Labs Pulse 支持每周、每月或每季度波次追踪，并连接 50M+ 已验证受访者网络。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "AI 访谈",
+        "洞察库/ResearchOps",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:05:21+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 161,
+  "count": 163,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1548,6 +1548,32 @@
       "status": "listed",
       "dupOf": null,
       "relation": "different"
+    },
+    {
+      "id": "d4ab619cb5496679",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.19366v1",
+      "title": "引出可解释性需求：方法比较与分类体系使用的作用",
+      "titleZh": "焦点小组、访谈与在线问卷获取可解释性需求的方法比较及分类体系使用时机",
+      "summaryZh": "一项研究比较了焦点小组、访谈和在线问卷在企业人事软件中获取可解释性（XAI）需求的差异，并考察分类体系引入时机的影响。访谈的独特需求和单位投入产出最高，问卷总量最大但重复较多。延迟引入分类体系与更多独特需求及略高的一致性相关，支持先开放式获取需求再分类提示与整理。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "问卷/定量",
+        "定性分析",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
     },
     {
       "id": "511d44f4a53ac4ba",
@@ -3099,6 +3125,35 @@
       "itemType": null,
       "publishedAt": "2026-11-05T17:13:34+00:00",
       "discoveredAt": "2026-11-05T19:42:20.545393+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "32ee984d7f8a68f1",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/cpg-consumer-insights-trends/",
+      "title": "What Consumer Shifts Will Shape CPG in 2027?",
+      "titleZh": "Listen Labs 解读：哪些消费者变化将塑造 2027 年 CPG？",
+      "summaryZh": "Listen Labs 将 2027 年 CPG 的四大变化归纳为高端/价值两极分化、主动健康、AI 驱动发现和跨渠道精打细算。其 AI 主持访谈把 4–6 周研究压缩到 24 小时内，网络覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。Circana 预测 2027 年美国食品饮料美元增长 1.5%–3.5%。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "合成用户",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T05:05:26+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

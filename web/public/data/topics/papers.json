@@ -3,7 +3,7 @@
   "name": "论文",
   "group": "genre",
   "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-  "count": 130,
+  "count": 132,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -1802,6 +1802,32 @@
       "relation": null
     },
     {
+      "id": "d4ab619cb5496679",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.19366v1",
+      "title": "引出可解释性需求：方法比较与分类体系使用的作用",
+      "titleZh": "焦点小组、访谈与在线问卷获取可解释性需求的方法比较及分类体系使用时机",
+      "summaryZh": "一项研究比较了焦点小组、访谈和在线问卷在企业人事软件中获取可解释性（XAI）需求的差异，并考察分类体系引入时机的影响。访谈的独特需求和单位投入产出最高，问卷总量最大但重复较多。延迟引入分类体系与更多独特需求及略高的一致性相关，支持先开放式获取需求再分类提示与整理。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "问卷/定量",
+        "定性分析",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "f960e9756785f2f5",
       "sourceId": "ur-ai-papers",
       "sourceName": "arXiv",
@@ -3071,6 +3097,32 @@
       "itemType": null,
       "publishedAt": "2024-10-04T05:36:52+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "ce738febf32e27fd",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/travelers-will-stay-close-home-summer-their-confidence-travel-internationally-will-return-2021",
+      "title": "Travelers will stay close to home this summer but their confidence to travel internationally will return in 2021",
+      "titleZh": "Europ Assistance 与 Ipsos 的 Future of Travel 调查：旅行者今夏将就近出行，2021 年国际旅行信心将回升",
+      "summaryZh": "Europ Assistance 公布了由 Ipsos 执行的 Future of Travel 调查全球结果，该调查于 6 月 5 日至 26 日访问 11 个国家的 11,000 名旅行者。调查发现，旅行者今年夏天将选择离家较近的目的地，但国际旅行的信心将在 2021 年回升。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-15T15:42:08+00:00",
+      "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

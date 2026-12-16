@@ -1,0 +1,29 @@
+{
+  "id": "f534aca5415623df",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/cpg-ai-consumer-insights/",
+  "title": "How CPG Brands Are Using AI for Consumer Insights",
+  "titleZh": "CPG 品牌如何用 AI 获取消费者洞察",
+  "summaryZh": "CPG 品牌正用 AI 智能体、AI 主持访谈和数字孪生等七项能力重构消费者洞察，Listen Labs 将其整合到一个平台。其 AI 主持访谈覆盖 50M+ 验证受访者、45+ 国家和 120+ 种语言，称研究周期可从 4–6 周缩到 24 小时内。合成样本实验平均绝对误差 12.4 个百分点，Listen Twins 用真实一对一访谈提供可追溯答案。",
+  "reason": null,
+  "category": "tools",
+  "tags": [
+    "其他",
+    "AI 访谈",
+    "合成用户",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-15T05:04:42+00:00",
+  "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
