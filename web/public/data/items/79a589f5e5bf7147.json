@@ -1,0 +1,26 @@
+{
+  "id": "79a589f5e5bf7147",
+  "sourceId": "medallia",
+  "sourceName": "Medallia",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.medallia.com/blog/why-enterprise-architecture-is-under-pressure/",
+  "title": "Why Enterprise Architecture is Under Pressure",
+  "titleZh": "为什么企业架构正承受压力：Medallia 解读客户智能规模化、数据治理与安全启用 AI",
+  "summaryZh": "Medallia 解释企业架构为何承受压力，并称其企业架构能帮助组织扩展客户智能、加强数据治理、安全地启用 AI。内容聚焦客户数据规模化与 AI 应用对架构提出的要求。",
+  "reason": null,
+  "category": null,
+  "tags": [
+    "非用研/通用"
+  ],
+  "entities": [
+    "medallia"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-17T18:29:04+00:00",
+  "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

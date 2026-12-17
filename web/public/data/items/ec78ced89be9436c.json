@@ -1,0 +1,26 @@
+{
+  "id": "ec78ced89be9436c",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.25484",
+  "title": "Automating a Content-Analysis Codebook for Bodily Exposure in Brand Imagery: Post-Grouped Splits, Codebook-Aligned Person Gating, and Held-Out-Brand Evaluation",
+  "titleZh": "品牌图像身体暴露内容分析编码本的自动化：按帖子分组划分、与编码本对齐的人物门控与留出品牌评估",
+  "summaryZh": "研究在 4,005 张 Instagram 品牌图像上自动化身体暴露编码本，采用按帖子分组划分、人物门控与留出品牌评估。带门控的 ConvNeXt-Tiny 四级准确率为 85.1%，在两个留出品牌上为 77.2% 和 77.0%，较最大类别基线高 15.2 至 52.1 个百分点。门控未提升准确率，域内损失 1.7 至 2.0 个百分点，每个种子下均显著。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "多模态",
+    "定性分析"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-17T05:00:00+00:00",
+  "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -1,5 +1,5 @@
 {
-  "count": 682,
+  "count": 689,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1384,6 +1384,23 @@
       "publishedAt": "2026-10-21T16:00:00+00:00"
     },
     {
+      "id": "7baa672ba15a3984",
+      "title": "How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos",
+      "titleZh": "细粒度受众画像如何影响 LLM 受众模拟：中国文化短视频研究",
+      "summaryZh": "一项针对中国文化短视频的研究借助人类受众评价，考察细粒度受众画像如何影响 LLM 受众模拟的表现。研究比较五种 LLM 在完整画像、画像消融、Chain of Thought 提示与粗粒度基线等条件下的表现，并用平均绝对误差、标量评分精确匹配率、±1 容忍率和情绪类型准确率评估。结果显示，细粒度画像降低了多数模型的预测误差，人口统计信息是最重要且一致的预测线索，人格信息影响有限，个体主义得分未带来明显改善；模型评估视频内容的能力强于还原受众情绪体验和行为意向。",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "市场研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.25202",
+      "publishedAt": "2026-12-17T05:00:00+00:00"
+    },
+    {
       "id": "5b6a37fb7cc8f451",
       "title": "Does AI Assistance Preserve or Collapse Disagreement? A Study of Pre-Annotations in Ambiguous Video Labeling",
       "titleZh": "一项 arXiv 研究考察 AI 预标注会保留还是压缩模糊视频标注中的分歧",
@@ -1752,6 +1769,22 @@
       "publishedAt": "2026-10-01T16:00:00+00:00"
     },
     {
+      "id": "ec78ced89be9436c",
+      "title": "Automating a Content-Analysis Codebook for Bodily Exposure in Brand Imagery: Post-Grouped Splits, Codebook-Aligned Person Gating, and Held-Out-Brand Evaluation",
+      "titleZh": "品牌图像身体暴露内容分析编码本的自动化：按帖子分组划分、与编码本对齐的人物门控与留出品牌评估",
+      "summaryZh": "研究在 4,005 张 Instagram 品牌图像上自动化身体暴露编码本，采用按帖子分组划分、人物门控与留出品牌评估。带门控的 ConvNeXt-Tiny 四级准确率为 85.1%，在两个留出品牌上为 77.2% 和 77.0%，较最大类别基线高 15.2 至 52.1 个百分点。门控未提升准确率，域内损失 1.7 至 2.0 个百分点，每个种子下均显著。",
+      "tags": [
+        "论文/研究",
+        "多模态",
+        "定性分析"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.25484",
+      "publishedAt": "2026-12-17T05:00:00+00:00"
+    },
+    {
       "id": "2cedaba090e7485c",
       "title": "UX Roundup: GUI History | Coaching Heuristic Evaluation | Stealth AI Persuasion | AI for Shopping | Prototype AI Cowork | Superusers | Flatterware | Peer Review | Robot Clothes",
       "titleZh": "UX Roundup：GUI 历史、AI 辅导启发式评估、隐蔽 AI 说服与 AI 购物等",
@@ -1987,6 +2020,21 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/how-to-use-ai-for-thematic-analysis-step-by-step-guide/",
       "publishedAt": "2026-02-10T00:00:00+00:00"
+    },
+    {
+      "id": "3681391f910811e8",
+      "title": "From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review",
+      "titleZh": "从 AI 评审到证据助手：量化同行评审中的人机责任边界",
+      "summaryZh": "一项研究基于 600 篇 ICLR 2026 投稿、2,231 份人工评审和 3,600 份 AI 评审，量化同行评审中的人机责任边界。Review Copilot 让人类审查、编辑或拒绝 AI 建议，评分与最终责任仍归人类；Human+AI 评审在可操作性、证据支持与专业性上优于基线。GLM-5.2 在 100 篇 NeurIPS 2022 论文上复现该工作流。",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.25241",
+      "publishedAt": "2026-12-17T05:00:00+00:00"
     },
     {
       "id": "d2982bab95f7f0d3",
@@ -2644,6 +2692,21 @@
       "sourceName": "Ipsos",
       "url": "https://www.ipsos.com/en/croissance-organique-de-20-au-troisieme-trimestre",
       "publishedAt": "2026-10-23T05:50:34+00:00"
+    },
+    {
+      "id": "327b40a2e83c271d",
+      "title": "Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction",
+      "titleZh": "校准而非重训：拆解标注者分歧在网络霸凌严重程度预测中的价值",
+      "summaryZh": "针对网络霸凌严重程度预测的研究发现，校准现有模型即可获得大部分提升，无需重新训练。其语料中 5 名标注者仅对 4.1% 的评论给出完全相同的严重程度标签，且对多数投票的准确率难以区分有能力的模型。校准收益主要来自纠正模型过度自信，无需标签分布；模型自身不确定性也几乎无法提前标记标注者将有分歧的评论。",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2611.15010",
+      "publishedAt": "2026-12-17T05:00:00+00:00"
     },
     {
       "id": "58304595711e057e",
@@ -4236,6 +4299,21 @@
       "sourceName": "UX Collective",
       "url": "https://uxdesign.cc/let-ai-have-the-average-user-why-user-research-should-focus-on-bad-days-e7bba55f855f?source=rss----138adf9c44c---4",
       "publishedAt": "2026-10-20T21:30:52+00:00"
+    },
+    {
+      "id": "e460cbb5dad71e1d",
+      "title": "An Email-Based Marine Data-Science Agent",
+      "titleZh": "基于邮件的海洋数据科学智能体七周试点报告",
+      "summaryZh": "研究团队报告了基于邮件的海洋数据科学智能体的七周试点，18名用户通过邮件提交请求。65个会话发送144次请求，系统回答143次，中位响应13分钟，累计LLM成本约205 USD。智能体在沙箱中按精选技能运行，返回含代码与数据来源的repro pack，较大分析附经审核智能体检查的PDF报告；生产使用仍需更多独立结果检查。",
+      "tags": [
+        "论文/研究",
+        "Agent"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.26727",
+      "publishedAt": "2026-12-17T05:00:00+00:00"
     },
     {
       "id": "3b8c431fa37d4227",
@@ -7380,6 +7458,22 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/power-product-strategy-with-customer-intelligence-pms-guide/",
       "publishedAt": "2025-10-08T13:04:00+00:00"
+    },
+    {
+      "id": "445a9b2f28435be4",
+      "title": "Beyond the Hype: What 2027 Holds for AI, Synthetic Data and Market Research",
+      "titleZh": "Dynata：超越炒作，2027 年 AI、合成数据与市场研究展望",
+      "summaryZh": "Dynata 展望 2027 年 AI、合成数据与市场研究的走向，认为最大的变化未必来自新技术本身，而在于行业如何使用这些技术。2026 年临近尾声，AI 持续吸引关注，合成数据同时引发兴奋与争论，企业则面临更快、更精准决策的压力。",
+      "tags": [
+        "观点/讨论",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [],
+      "category": "opinion",
+      "sourceName": "Dynata",
+      "url": "https://www.dynata.com/why-dynata/resources/blog/beyond-the-hype-what-2027-holds-for-ai-synthetic-data-and-market-research/",
+      "publishedAt": "2026-12-17T20:07:07+00:00"
     },
     {
       "id": "bc7f35e468612b1c",
@@ -11847,6 +11941,22 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/generating-customer-intelligence-at-scale/",
       "publishedAt": "2025-12-18T14:00:00+00:00"
+    },
+    {
+      "id": "79a589f5e5bf7147",
+      "title": "Why Enterprise Architecture is Under Pressure",
+      "titleZh": "为什么企业架构正承受压力：Medallia 解读客户智能规模化、数据治理与安全启用 AI",
+      "summaryZh": "Medallia 解释企业架构为何承受压力，并称其企业架构能帮助组织扩展客户智能、加强数据治理、安全地启用 AI。内容聚焦客户数据规模化与 AI 应用对架构提出的要求。",
+      "tags": [
+        "非用研/通用"
+      ],
+      "entities": [
+        "medallia"
+      ],
+      "category": null,
+      "sourceName": "Medallia",
+      "url": "https://www.medallia.com/blog/why-enterprise-architecture-is-under-pressure/",
+      "publishedAt": "2026-12-17T18:29:04+00:00"
     },
     {
       "id": "c5fedf822610d527",

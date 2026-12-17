@@ -1,0 +1,25 @@
+{
+  "id": "3681391f910811e8",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.25241",
+  "title": "From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review",
+  "titleZh": "从 AI 评审到证据助手：量化同行评审中的人机责任边界",
+  "summaryZh": "一项研究基于 600 篇 ICLR 2026 投稿、2,231 份人工评审和 3,600 份 AI 评审，量化同行评审中的人机责任边界。Review Copilot 让人类审查、编辑或拒绝 AI 建议，评分与最终责任仍归人类；Human+AI 评审在可操作性、证据支持与专业性上优于基线。GLM-5.2 在 100 篇 NeurIPS 2022 论文上复现该工作流。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-17T05:00:00+00:00",
+  "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

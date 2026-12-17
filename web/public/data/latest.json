@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T14:54:43.831690+00:00",
+  "generatedAt": "2026-12-17T20:20:58.971398+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
     {
       "date": "2026-12-17",
-      "count": 2,
+      "count": 3,
       "items": [
         {
           "id": "a597fcdd1b18fd34",
@@ -54,6 +54,32 @@
           "itemType": "industry_event",
           "publishedAt": "2026-12-16T22:16:34+00:00",
           "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        },
+        {
+          "id": "7baa672ba15a3984",
+          "sourceId": "arxiv-cs-hc",
+          "sourceName": "arXiv cs.HC",
+          "venue": null,
+          "tier": "T2",
+          "url": "https://arxiv.org/abs/2612.25202",
+          "title": "How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos",
+          "titleZh": "细粒度受众画像如何影响 LLM 受众模拟：中国文化短视频研究",
+          "summaryZh": "一项针对中国文化短视频的研究借助人类受众评价，考察细粒度受众画像如何影响 LLM 受众模拟的表现。研究比较五种 LLM 在完整画像、画像消融、Chain of Thought 提示与粗粒度基线等条件下的表现，并用平均绝对误差、标量评分精确匹配率、±1 容忍率和情绪类型准确率评估。结果显示，细粒度画像降低了多数模型的预测误差，人口统计信息是最重要且一致的预测线索，人格信息影响有限，个体主义得分未带来明显改善；模型评估视频内容的能力强于还原受众情绪体验和行为意向。",
+          "reason": "论文比较五种 LLM 在不同受众画像条件下的模拟表现，为判断细粒度画像能否降低人类评分预测误差提供依据。",
+          "category": "research",
+          "tags": [
+            "论文/研究",
+            "合成用户",
+            "市场研究",
+            "学术 HCI"
+          ],
+          "entities": [],
+          "itemType": "research_paper",
+          "publishedAt": "2026-12-17T05:00:00+00:00",
+          "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"
@@ -134,37 +160,6 @@
           "itemType": "tutorial_explainer",
           "publishedAt": "2026-12-16T05:02:50+00:00",
           "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "count": 1,
-      "items": [
-        {
-          "id": "cd97abc4d3a639b7",
-          "sourceId": "mrs-news",
-          "sourceName": "MRS（英国市场研究协会）新闻",
-          "venue": null,
-          "tier": "T1",
-          "url": "https://www.mrs.org.uk/article/mrs/mrs-statement-on-a-security-incident-and-what-customers-need-to-know",
-          "title": "MRS statement on a security incident and what customers need to know",
-          "titleZh": "MRS 就安全事件发布声明，说明客户需要了解的事项",
-          "summaryZh": "MRS 就一起安全事件发布声明，向客户说明需要了解的相关事项。",
-          "reason": "行业协会就安全事件发布声明，交代客户需要了解的事项，使用其服务的机构可据此了解事件背景与应对信息。",
-          "category": "industry",
-          "tags": [
-            "行业动态"
-          ],
-          "entities": [
-            "mrs"
-          ],
-          "itemType": "industry_event",
-          "publishedAt": "2026-12-14T16:00:00+00:00",
-          "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"

@@ -3,7 +3,7 @@
   "name": "论文",
   "group": "genre",
   "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-  "count": 134,
+  "count": 139,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -943,6 +943,32 @@
       "relation": "same"
     },
     {
+      "id": "7baa672ba15a3984",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.25202",
+      "title": "How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos",
+      "titleZh": "细粒度受众画像如何影响 LLM 受众模拟：中国文化短视频研究",
+      "summaryZh": "一项针对中国文化短视频的研究借助人类受众评价，考察细粒度受众画像如何影响 LLM 受众模拟的表现。研究比较五种 LLM 在完整画像、画像消融、Chain of Thought 提示与粗粒度基线等条件下的表现，并用平均绝对误差、标量评分精确匹配率、±1 容忍率和情绪类型准确率评估。结果显示，细粒度画像降低了多数模型的预测误差，人口统计信息是最重要且一致的预测线索，人格信息影响有限，个体主义得分未带来明显改善；模型评估视频内容的能力强于还原受众情绪体验和行为意向。",
+      "reason": "论文比较五种 LLM 在不同受众画像条件下的模拟表现，为判断细粒度画像能否降低人类评分预测误差提供依据。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "市场研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "5b6a37fb7cc8f451",
       "sourceId": "arxiv-cs-hc",
       "sourceName": "arXiv cs.HC",
@@ -1089,6 +1115,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "different"
+    },
+    {
+      "id": "ec78ced89be9436c",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.25484",
+      "title": "Automating a Content-Analysis Codebook for Bodily Exposure in Brand Imagery: Post-Grouped Splits, Codebook-Aligned Person Gating, and Held-Out-Brand Evaluation",
+      "titleZh": "品牌图像身体暴露内容分析编码本的自动化：按帖子分组划分、与编码本对齐的人物门控与留出品牌评估",
+      "summaryZh": "研究在 4,005 张 Instagram 品牌图像上自动化身体暴露编码本，采用按帖子分组划分、人物门控与留出品牌评估。带门控的 ConvNeXt-Tiny 四级准确率为 85.1%，在两个留出品牌上为 77.2% 和 77.0%，较最大类别基线高 15.2 至 52.1 个百分点。门控未提升准确率，域内损失 1.7 至 2.0 个百分点，每个种子下均显著。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "多模态",
+        "定性分析"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
     },
     {
       "id": "6417fac3bac5e26e",
@@ -1239,6 +1290,30 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:00:00+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "3681391f910811e8",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.25241",
+      "title": "From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review",
+      "titleZh": "从 AI 评审到证据助手：量化同行评审中的人机责任边界",
+      "summaryZh": "一项研究基于 600 篇 ICLR 2026 投稿、2,231 份人工评审和 3,600 份 AI 评审，量化同行评审中的人机责任边界。Review Copilot 让人类审查、编辑或拒绝 AI 建议，评分与最终责任仍归人类；Human+AI 评审在可操作性、证据支持与专业性上优于基线。GLM-5.2 在 100 篇 NeurIPS 2022 论文上复现该工作流。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -1493,6 +1568,30 @@
       "itemType": null,
       "publishedAt": "2026-10-30T16:00:00+00:00",
       "discoveredAt": "2026-11-03T11:40:56.435048+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "327b40a2e83c271d",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2611.15010",
+      "title": "Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction",
+      "titleZh": "校准而非重训：拆解标注者分歧在网络霸凌严重程度预测中的价值",
+      "summaryZh": "针对网络霸凌严重程度预测的研究发现，校准现有模型即可获得大部分提升，无需重新训练。其语料中 5 名标注者仅对 4.1% 的评论给出完全相同的严重程度标签，且对多数投票的准确率难以区分有能力的模型。校准收益主要来自纠正模型过度自信，无需标签分布；模型自身不确定性也几乎无法提前标记标注者将有分歧的评论。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2070,6 +2169,30 @@
       "itemType": null,
       "publishedAt": "2026-11-03T16:00:00+00:00",
       "discoveredAt": "2026-11-05T11:56:25.802047+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "e460cbb5dad71e1d",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.26727",
+      "title": "An Email-Based Marine Data-Science Agent",
+      "titleZh": "基于邮件的海洋数据科学智能体七周试点报告",
+      "summaryZh": "研究团队报告了基于邮件的海洋数据科学智能体的七周试点，18名用户通过邮件提交请求。65个会话发送144次请求，系统回答143次，中位响应13分钟，累计LLM成本约205 USD。智能体在沙箱中按精选技能运行，返回含代码与数据来源的repro pack，较大分析附经审核智能体检查的PDF报告；生产使用仍需更多独立结果检查。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "Agent"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-17T05:00:00+00:00",
+      "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
