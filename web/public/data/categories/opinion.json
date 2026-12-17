@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 156,
+  "count": 157,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1864,6 +1864,31 @@
       "itemType": null,
       "publishedAt": "2026-10-25T05:04:25+00:00",
       "discoveredAt": "2026-10-25T08:59:22.984155+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "366f7c423a6abb45",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/how-project-fear-failed-keep-britain-eu-and-signs-anyone-could-have-read",
+      "title": "How Project Fear Failed to Keep Britain in the EU – And the Signs That Anyone Could Have Read",
+      "titleZh": "Project Fear 为何未能让英国留在欧盟——以及任何人都能读出的迹象",
+      "summaryZh": "研究显示，即便 Mark Carney 到 President Obama 都警告脱欧的经济影响，直到最后“留欧”胜出的预期仍很普遍，公众自身也持同样看法。整个公投宣传期间，Project Fear 并未奏效的迹象其实一直存在",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-17T10:55:09+00:00",
+      "discoveredAt": "2026-12-17T14:54:43.831690+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

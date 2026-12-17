@@ -1,5 +1,5 @@
 {
-  "count": 679,
+  "count": 682,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -5524,6 +5524,20 @@
       "publishedAt": "2025-09-09T00:00:00+00:00"
     },
     {
+      "id": "c2fc6adca6707c64",
+      "title": "Quality characteristics of empirical studies in software engineering – a pragmatic tutorial on validity, reliability, credibility, and limitations",
+      "titleZh": "软件工程实证研究的质量特征：一份关于效度、信度、可信度与局限性的实用教程",
+      "summaryZh": "一篇面向软件工程社区发表的实用教程为实证研究提出统一的研究质量概念分类法，涵盖效度、信度、可信度与局限性四类经典范畴。教程对定量与定性范式分别给出解释与建议，并简要讨论了二次研究、使用生成式 AI 的研究以及设计科学研究的验证。作者承认其务实立场未必满足高级专门化软件工程研究的需求，并欢迎后续工作验证和细化这些建议。",
+      "tags": [
+        "方法/实践"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "Frontiers in Computer Science",
+      "url": "https://www.frontiersin.org/articles/10.3389/fcomp.2026.1977860",
+      "publishedAt": "2026-12-17T00:00:00+00:00"
+    },
+    {
       "id": "d23c6c247e49e277",
       "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
       "titleZh": "Continuous Discovery Habits 读书会第12、13章：管理发现循环与展示工作",
@@ -7778,6 +7792,22 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/compare-best-software-teach-qualitative-analysis/",
       "publishedAt": "2025-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "366f7c423a6abb45",
+      "title": "How Project Fear Failed to Keep Britain in the EU – And the Signs That Anyone Could Have Read",
+      "titleZh": "Project Fear 为何未能让英国留在欧盟——以及任何人都能读出的迹象",
+      "summaryZh": "研究显示，即便 Mark Carney 到 President Obama 都警告脱欧的经济影响，直到最后“留欧”胜出的预期仍很普遍，公众自身也持同样看法。整个公投宣传期间，Project Fear 并未奏效的迹象其实一直存在",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": "opinion",
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/how-project-fear-failed-keep-britain-eu-and-signs-anyone-could-have-read",
+      "publishedAt": "2026-12-17T10:55:09+00:00"
     },
     {
       "id": "674922d0d5ac3f81",
@@ -11752,6 +11782,23 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/top-alternatives-to-nvivo-for-dissertation-students-delvetool/",
       "publishedAt": "2026-04-14T00:00:00+00:00"
+    },
+    {
+      "id": "374ac623b85121aa",
+      "title": "Market Essentials",
+      "titleZh": "Ipsos Market Essentials：按月追踪消费者如何应对全球挑战的全球联合研究",
+      "summaryZh": "Ipsos 的 Market Essentials 是一项全球联合（syndicated）研究，按月追踪消费者对全球性挑战的反应。该研究强调按月度、跨国别持续观察消费者的回应方式。",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": null,
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/market-essentials",
+      "publishedAt": "2026-12-16T10:46:33+00:00"
     },
     {
       "id": "40fcc7ff5b41d71f",

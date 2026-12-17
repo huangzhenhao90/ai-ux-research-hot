@@ -1,0 +1,24 @@
+{
+  "id": "c2fc6adca6707c64",
+  "sourceId": "frontiers-cs",
+  "sourceName": "Frontiers in Computer Science",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://www.frontiersin.org/articles/10.3389/fcomp.2026.1977860",
+  "title": "Quality characteristics of empirical studies in software engineering – a pragmatic tutorial on validity, reliability, credibility, and limitations",
+  "titleZh": "软件工程实证研究的质量特征：一份关于效度、信度、可信度与局限性的实用教程",
+  "summaryZh": "一篇面向软件工程社区发表的实用教程为实证研究提出统一的研究质量概念分类法，涵盖效度、信度、可信度与局限性四类经典范畴。教程对定量与定性范式分别给出解释与建议，并简要讨论了二次研究、使用生成式 AI 的研究以及设计科学研究的验证。作者承认其务实立场未必满足高级专门化软件工程研究的需求，并欢迎后续工作验证和细化这些建议。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-17T00:00:00+00:00",
+  "discoveredAt": "2026-12-17T14:54:43.831690+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

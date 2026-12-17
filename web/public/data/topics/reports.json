@@ -3,7 +3,7 @@
   "name": "行业报告",
   "group": "genre",
   "definition": "调研公司报告、行业协会规范与市场结构变化。",
-  "count": 39,
+  "count": 40,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -897,6 +897,32 @@
       "itemType": null,
       "publishedAt": "2026-11-30T08:00:00+00:00",
       "discoveredAt": "2026-11-30T20:53:49.388037+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "374ac623b85121aa",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/market-essentials",
+      "title": "Market Essentials",
+      "titleZh": "Ipsos Market Essentials：按月追踪消费者如何应对全球挑战的全球联合研究",
+      "summaryZh": "Ipsos 的 Market Essentials 是一项全球联合（syndicated）研究，按月追踪消费者对全球性挑战的反应。该研究强调按月度、跨国别持续观察消费者的回应方式。",
+      "reason": null,
+      "category": null,
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-16T10:46:33+00:00",
+      "discoveredAt": "2026-12-17T14:54:43.831690+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
