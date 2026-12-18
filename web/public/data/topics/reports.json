@@ -3,7 +3,7 @@
   "name": "行业报告",
   "group": "genre",
   "definition": "调研公司报告、行业协会规范与市场结构变化。",
-  "count": 40,
+  "count": 41,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -208,6 +208,33 @@
       "itemType": null,
       "publishedAt": "2026-02-18T09:07:58+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "d09d00862e2f4387",
+      "sourceId": "uxpa",
+      "sourceName": "UXPA（用户体验专业协会）",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://uxpa.org/moving-through-change-together-uxpa-international-in-2026-and-what-comes-next/",
+      "title": "Moving Through Change Together: UXPA International in 2026 and What Comes Next",
+      "titleZh": "UXPA International 回顾 2026、公布 2027 计划：11 场免费网络研讨会与新增职业支持小组",
+      "summaryZh": "UXPA International 发布 2026 年度回顾与 2027 计划，称 11 场免费网络研讨会平均到场 48 人、较 2025 年增长 43%。春秋两季导师项目各约 30 组结对，11 月启动的 UX Career Support Group 获 31 名会员注册与 46 条非会员意向。2027 年将延续该支持小组并新增至少两项服务，会员价格维持 2014 年以来水平。",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "学术 HCI",
+        "市场研究"
+      ],
+      "entities": [
+        "uxpa"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-17T20:39:48+00:00",
+      "discoveredAt": "2026-12-18T04:17:16.866804+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

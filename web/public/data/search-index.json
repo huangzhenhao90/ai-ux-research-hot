@@ -1,5 +1,5 @@
 {
-  "count": 689,
+  "count": 691,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -5602,6 +5602,24 @@
       "publishedAt": "2025-09-09T00:00:00+00:00"
     },
     {
+      "id": "d09d00862e2f4387",
+      "title": "Moving Through Change Together: UXPA International in 2026 and What Comes Next",
+      "titleZh": "UXPA International 回顾 2026、公布 2027 计划：11 场免费网络研讨会与新增职业支持小组",
+      "summaryZh": "UXPA International 发布 2026 年度回顾与 2027 计划，称 11 场免费网络研讨会平均到场 48 人、较 2025 年增长 43%。春秋两季导师项目各约 30 组结对，11 月启动的 UX Career Support Group 获 31 名会员注册与 46 条非会员意向。2027 年将延续该支持小组并新增至少两项服务，会员价格维持 2014 年以来水平。",
+      "tags": [
+        "行业动态",
+        "学术 HCI",
+        "市场研究"
+      ],
+      "entities": [
+        "uxpa"
+      ],
+      "category": "industry",
+      "sourceName": "UXPA（用户体验专业协会）",
+      "url": "https://uxpa.org/moving-through-change-together-uxpa-international-in-2026-and-what-comes-next/",
+      "publishedAt": "2026-12-17T20:39:48+00:00"
+    },
+    {
       "id": "c2fc6adca6707c64",
       "title": "Quality characteristics of empirical studies in software engineering – a pragmatic tutorial on validity, reliability, credibility, and limitations",
       "titleZh": "软件工程实证研究的质量特征：一份关于效度、信度、可信度与局限性的实用教程",
@@ -10138,6 +10156,23 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "04c93a23f50e9610",
+      "title": "Companies That Provide Research Respondents Globally: What to Look For",
+      "titleZh": "挑选全球研究受访者供应商要看什么：Dynata 指南点出样本深度因国而异",
+      "summaryZh": "Dynata 在一篇面向买家的指南中提出，筛选全球研究受访者供应商的首要问题是它能否在每个市场触达目标受众并填满配额。文章指出，包括 Dynata 在内的所有全球供应商都受同一条现实限制：样本深度因国家而异，供应商可能在一个市场很强、在另一个市场覆盖薄弱。",
+      "tags": [
+        "方法/实践",
+        "招募/样本"
+      ],
+      "entities": [
+        "dynata"
+      ],
+      "category": "methods",
+      "sourceName": "Dynata",
+      "url": "https://www.dynata.com/why-dynata/resources/blog/companies-that-provide-research-respondents-globally-what-to-look-for/",
+      "publishedAt": "2026-12-17T21:02:42+00:00"
     },
     {
       "id": "fdbc7f1f904db0d5",

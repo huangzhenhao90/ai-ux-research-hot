@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 151,
+  "count": 153,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -1825,6 +1825,33 @@
       "relation": null
     },
     {
+      "id": "d09d00862e2f4387",
+      "sourceId": "uxpa",
+      "sourceName": "UXPA（用户体验专业协会）",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://uxpa.org/moving-through-change-together-uxpa-international-in-2026-and-what-comes-next/",
+      "title": "Moving Through Change Together: UXPA International in 2026 and What Comes Next",
+      "titleZh": "UXPA International 回顾 2026、公布 2027 计划：11 场免费网络研讨会与新增职业支持小组",
+      "summaryZh": "UXPA International 发布 2026 年度回顾与 2027 计划，称 11 场免费网络研讨会平均到场 48 人、较 2025 年增长 43%。春秋两季导师项目各约 30 组结对，11 月启动的 UX Career Support Group 获 31 名会员注册与 46 条非会员意向。2027 年将延续该支持小组并新增至少两项服务，会员价格维持 2014 年以来水平。",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业动态",
+        "学术 HCI",
+        "市场研究"
+      ],
+      "entities": [
+        "uxpa"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-17T20:39:48+00:00",
+      "discoveredAt": "2026-12-18T04:17:16.866804+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "c2fc6adca6707c64",
       "sourceId": "frontiers-cs",
       "sourceName": "Frontiers in Computer Science",
@@ -3324,6 +3351,32 @@
       "itemType": null,
       "publishedAt": "2026-12-11T05:05:30+00:00",
       "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "04c93a23f50e9610",
+      "sourceId": "dynata",
+      "sourceName": "Dynata",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.dynata.com/why-dynata/resources/blog/companies-that-provide-research-respondents-globally-what-to-look-for/",
+      "title": "Companies That Provide Research Respondents Globally: What to Look For",
+      "titleZh": "挑选全球研究受访者供应商要看什么：Dynata 指南点出样本深度因国而异",
+      "summaryZh": "Dynata 在一篇面向买家的指南中提出，筛选全球研究受访者供应商的首要问题是它能否在每个市场触达目标受众并填满配额。文章指出，包括 Dynata 在内的所有全球供应商都受同一条现实限制：样本深度因国家而异，供应商可能在一个市场很强、在另一个市场覆盖薄弱。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本"
+      ],
+      "entities": [
+        "dynata"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-17T21:02:42+00:00",
+      "discoveredAt": "2026-12-18T04:17:16.866804+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

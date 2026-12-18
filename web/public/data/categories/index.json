@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:20:58.971398+00:00",
+  "generatedAt": "2026-12-18T04:17:16.866804+00:00",
   "categories": [
     {
       "key": "tools",
@@ -13,7 +13,7 @@
       "label": "方法",
       "section": "方法与实践",
       "commentary": true,
-      "count": 277
+      "count": 278
     },
     {
       "key": "research",
@@ -27,7 +27,7 @@
       "label": "行业",
       "section": "行业动态",
       "commentary": false,
-      "count": 34
+      "count": 35
     },
     {
       "key": "cases",
