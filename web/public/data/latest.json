@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:44:45.427807+00:00",
+  "generatedAt": "2026-12-18T20:21:22.884482+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
@@ -130,86 +130,6 @@
           "itemType": "industry_event",
           "publishedAt": "2026-12-16T19:33:21+00:00",
           "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "count": 3,
-      "items": [
-        {
-          "id": "0785f34b46d06eef",
-          "sourceId": "producttalk",
-          "sourceName": "Product Talk（Teresa Torres）",
-          "venue": null,
-          "tier": "T2",
-          "url": "https://www.producttalk.org/where-discovery-starts/",
-          "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
-          "titleZh": "Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步",
-          "summaryZh": "Teresa Torres 撰文说明发现习惯可以在任何范围上使用，即便领导者直接指定了要做的方案，团队也能从故事地图起步开展发现。她回顾两期 All Things Product 播客，认为发现习惯在个人和团队层面有产品市场匹配，在组织层面匹配不佳，并指出领导者与相关方指定方案的情况会一直存在。文中给出从方案、机会空间到结果各个起点的对应做法，建议与提出方案的领导或相关方一起做故事地图和假设映射，让他们自己看到缺口与风险。",
-          "reason": "原文把发现习惯拆成可从方案、机会空间或结果切入的多个起点，并给出每个起点对应的具体做法。",
-          "category": "methods",
-          "tags": [
-            "方法/实践"
-          ],
-          "entities": [],
-          "itemType": "method_or_template",
-          "publishedAt": "2026-12-16T14:00:00+00:00",
-          "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        },
-        {
-          "id": "3e0009367ac5994e",
-          "sourceId": "userinterviews-blog",
-          "sourceName": "User Interviews Blog",
-          "venue": null,
-          "tier": "T1",
-          "url": "https://www.userinterviews.com/blog/an-agentic-ai-research-framework",
-          "title": "False doors, dead ends, and AI agents: a framework for evaluating agentic research workflows",
-          "titleZh": "假门、死胡同与 AI 智能体：评估智能体研究流程的框架",
-          "summaryZh": "文章提出一个用于评估 AI 智能体研究流程的框架，标题把假门、死胡同与 AI 智能体并列，指向这类流程中的失败情形。",
-          "reason": "文章提出评估智能体研究流程的框架，把假门与死胡同等情形纳入判断范围，便于团队审视这类流程的可靠性。",
-          "category": "methods",
-          "tags": [
-            "方法/实践",
-            "Agent"
-          ],
-          "entities": [],
-          "itemType": "method_or_template",
-          "publishedAt": "2026-12-15T16:00:00+00:00",
-          "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        },
-        {
-          "id": "52b63127d6861b71",
-          "sourceId": "listen-labs",
-          "sourceName": "Listen Labs",
-          "venue": null,
-          "tier": "T1",
-          "url": "https://listenlabs.com/articles/chatgpt-market-research-guide/",
-          "title": "How to Use ChatGPT for Market Research",
-          "titleZh": "如何用 ChatGPT 做市场研究，以及它的局限与核查办法",
-          "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文梳理 ChatGPT 做市场研究的可行范围，涵盖 Web Search、Deep Research 与 Data Analysis 三类功能。文中引用 First Page Sage 2026 年 11 月的研究称 ChatGPT 整体回答幻觉率为 10.8%、引用错误率 9.2%，并提到 Pew Research Center 2026 年 9 月发现合成受访者选择 not sure 的比例为 4%，真实样本库受访者为 16%。文章建议逐条核对引用来源，并推介 Listen Labs 的 AI 主持访谈与 50M+ 受访者网络。",
-          "reason": "原文把 ChatGPT 可用于准备性调研的三种功能与幻觉率、合成受访者偏差并置，便于团队分清桌面研究与一手证据的边界。",
-          "category": "methods",
-          "tags": [
-            "方法/实践",
-            "AI 访谈",
-            "合成用户"
-          ],
-          "entities": [
-            "listen-labs"
-          ],
-          "itemType": "tutorial_explainer",
-          "publishedAt": "2026-12-16T05:02:50+00:00",
-          "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"
