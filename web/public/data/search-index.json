@@ -1,5 +1,5 @@
 {
-  "count": 691,
+  "count": 693,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1250,6 +1250,21 @@
       "sourceName": "Listen Labs",
       "url": "https://listenlabs.com/articles/simulate-customer-reactions-with-ai/",
       "publishedAt": "2026-10-26T05:07:15+00:00"
+    },
+    {
+      "id": "b555eec4bcd65534",
+      "title": "NAVER：AI生成摘要时代的用户满意度预测",
+      "titleZh": "NAVER研究AI摘要时代的搜索满意度预测，LLM评判者与人工标签QWK达0.484",
+      "summaryZh": "NAVER针对AI摘要使点击指标无法可靠反映搜索满意度的问题，收集1,523个真实搜索会话及满意度标注，评估LLM评判者与行为日志的预测效果。仅凭行为日志，LLM评判者与人工标签达到0.484的QWK。滚动深度与AI简报使用显著关联行为记录和满意度，可用于规模化发现搜索痛点。",
+      "tags": [
+        "论文/研究",
+        "行为数据"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28886v1",
+      "publishedAt": "2026-12-16T16:00:00+00:00"
     },
     {
       "id": "2c1881702bae0650",
@@ -11813,6 +11828,23 @@
       "sourceName": "Delve",
       "url": "https://delvetool.com/blog/how-get-more-accurate-results-ai-qualitative-research/",
       "publishedAt": "2026-05-19T00:00:00+00:00"
+    },
+    {
+      "id": "61181b8cb2c65cae",
+      "title": "Sustainability Insights at a Glance: Explore Our Quarterly Infographics",
+      "titleZh": "可持续发展洞察速览：探索季度信息图",
+      "summaryZh": "的 Sustainability Insights at a Glance 系列通过季度信息图，梳理可持续发展议程中的趋势、挑战与机遇。读者可据此持续跟进该议题的变化",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "category": "industry",
+      "sourceName": "Ipsos",
+      "url": "https://www.ipsos.com/en/sustainability-insights-glance-explore-our-quarterly-infographics",
+      "publishedAt": "2026-12-18T09:25:12+00:00"
     },
     {
       "id": "1a440d4575f1c25b",

@@ -3,7 +3,7 @@
   "name": "论文",
   "group": "genre",
   "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-  "count": 139,
+  "count": 140,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -869,6 +869,30 @@
       "status": "selected",
       "dupOf": null,
       "relation": "same"
+    },
+    {
+      "id": "b555eec4bcd65534",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.28886v1",
+      "title": "NAVER：AI生成摘要时代的用户满意度预测",
+      "titleZh": "NAVER研究AI摘要时代的搜索满意度预测，LLM评判者与人工标签QWK达0.484",
+      "summaryZh": "NAVER针对AI摘要使点击指标无法可靠反映搜索满意度的问题，收集1,523个真实搜索会话及满意度标注，评估LLM评判者与行为日志的预测效果。仅凭行为日志，LLM评判者与人工标签达到0.484的QWK。滚动深度与AI简报使用显著关联行为记录和满意度，可用于规模化发现搜索痛点。",
+      "reason": "研究用1,523个真实搜索会话检验LLM评判者与行为日志对满意度的预测，可为点击指标失效时的满意度度量提供参考。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "行为数据"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-16T16:00:00+00:00",
+      "discoveredAt": "2026-12-18T14:44:45.427807+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "4c93e744f2aeaea7",

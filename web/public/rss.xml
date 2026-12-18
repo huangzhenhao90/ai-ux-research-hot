@@ -5,7 +5,7 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:17:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:44:45 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
     <item>
@@ -34,6 +34,24 @@
       <description>美国民意研究协会（AAPOR）呼吁美国邮政（USPS）重新考虑可能削弱调查研究的拟议变更。该协会就邮政服务调整对调查研究的影响公开表态。</description>
       <category>AAPOR（美国民意研究协会）</category>
       <category>industry</category>
+    </item>
+    <item>
+      <title>AAPOR 就美国邮政拟调整 Exceptional Addressing 规则提交意见</title>
+      <link>https://aapor.org/wp-content/uploads/2026/12/AAPOR-Position-on-USPS-Changes-Federal-Register-Document-2026-24110.pdf</link>
+      <guid isPermaLink="true">https://aapor.org/wp-content/uploads/2026/12/AAPOR-Position-on-USPS-Changes-Federal-Register-Document-2026-24110.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 19:33:21 GMT</pubDate>
+      <description>AAPOR 已就美国邮政（USPS）拟对 Exceptional Addressing 规则作出的调整提交公开意见。该变更目前为 USPS 的拟议方案，AAPOR 以书面意见作出回应。</description>
+      <category>AAPOR（美国民意研究协会）</category>
+      <category>industry</category>
+    </item>
+    <item>
+      <title>NAVER研究AI摘要时代的搜索满意度预测，LLM评判者与人工标签QWK达0.484</title>
+      <link>https://arxiv.org/abs/2612.28886v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.28886v1</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 GMT</pubDate>
+      <description>NAVER针对AI摘要使点击指标无法可靠反映搜索满意度的问题，收集1,523个真实搜索会话及满意度标注，评估LLM评判者与行为日志的预测效果。仅凭行为日志，LLM评判者与人工标签达到0.484的QWK。滚动深度与AI简报使用显著关联行为记录和满意度，可用于规模化发现搜索痛点。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
+      <category>research</category>
     </item>
     <item>
       <title>Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步</title>
@@ -437,24 +455,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2611.14700v1</guid>
       <pubDate>Mon, 09 Nov 2026 16:00:00 GMT</pubDate>
       <description>一项研究提出用户画像模拟框架与执行基础设施，可将真实行业问题转化为受控的假设情境实验。该框架按目标人群、刺激和指标批量运行问卷、网页、聊天机器人及操作系统应用测试，并汇总可审计结果。12个跨领域案例显示，模拟人群能快速形成可检验的设计假设；画像属性及其消融会显著改变服务结果，说明结论高度依赖人群设定。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
-    </item>
-    <item>
-      <title>Listen Labs 梳理三类数字孪生平台并给出六步盲测验证法</title>
-      <link>https://listenlabs.com/articles/best-digital-twin-platforms-qualitative/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/best-digital-twin-platforms-qualitative/</guid>
-      <pubDate>Sun, 08 Nov 2026 05:08:57 GMT</pubDate>
-      <description>Listen Labs 增长负责人 Anish Rao 撰文把定性研究数字孪生平台分为人本数字孪生、合成人设与 AI 主持真人访谈三类，并提出六步盲测验证法。文中引用 Science Advances 的 19 项预注册研究、1,784 名个体与 164 项结果，称孪生与本人答案的平均相关约为 r = 0.20；Pew 2026 年 9 月研究在近 300 道题上录得平均绝对误差 12.4 个百分点，共和党倾向者与黑人成年人的误差更高。文章主张只有可追溯到具体真人的孪生才能支撑高风险决策，并称 Listen Twins 依托 50M+ 验证样本库、覆盖 45+ 国家、端到端交付在 24 小时内完成。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
-    </item>
-    <item>
-      <title>《平均患者》研究用8组真人样本检验17个模型模拟精神科患者的逼真度</title>
-      <link>https://arxiv.org/abs/2611.11679v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.11679v1</guid>
-      <pubDate>Sat, 07 Nov 2026 16:00:00 GMT</pubDate>
-      <description>一项研究以「信息预算」和「平均患者」假设检验17个模型模拟精神科患者的逼真度，对照8组真人样本发现模型变异低1.5—11倍。模型常将多数症状评为中等，也较少回答「无症状」，提示词、人格、模型规模与推理只能减弱这一模式。由此，AI治疗师对无症状的识别能力缺乏有效检验。</description>
       <category>ur-ai-papers（用户与交互 AI 论文库）</category>
       <category>research</category>
     </item>

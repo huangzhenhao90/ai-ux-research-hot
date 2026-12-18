@@ -18,6 +18,8 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [细粒度受众画像如何影响 LLM 受众模拟：中国文化短视频研究](https://arxiv.org/abs/2612.25202)：一项针对中国文化短视频的研究借助人类受众评价，考察细粒度受众画像如何影响 LLM 受众模拟的表现。研究比较五种 LLM 在完整画像、画像消融、Chain of Thought 提示与粗粒度基线等条件下的表现，并用平均绝对误差、标量评分精确…（arXiv cs.HC，2026-12-17）
 - [作者为耶鲁研讨会搭建 Signal Archive，以四条规则约束 AI 归档发言](https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4)：作者为 2026 年 10 月 29 至 31 日在耶鲁举办的 World-Ecologies in Formation（J. Irwin Miller Symposium）搭建了名为 Signal Archive 的 AI 归档系统，并…（UX Collective，2026-12-16）
 - [AAPOR 呼吁 USPS 重新考虑可能削弱调查研究的拟议变更](https://aapor.org/announcements/aapor-urges-usps-to-reconsider-proposed-changes-that-could-undermine-survey-research/)：美国民意研究协会（AAPOR）呼吁美国邮政（USPS）重新考虑可能削弱调查研究的拟议变更。该协会就邮政服务调整对调查研究的影响公开表态。（AAPOR（美国民意研究协会），2026-12-16）
+- [AAPOR 就美国邮政拟调整 Exceptional Addressing 规则提交意见](https://aapor.org/wp-content/uploads/2026/12/AAPOR-Position-on-USPS-Changes-Federal-Register-Document-2026-24110.pdf)：AAPOR 已就美国邮政（USPS）拟对 Exceptional Addressing 规则作出的调整提交公开意见。该变更目前为 USPS 的拟议方案，AAPOR 以书面意见作出回应。（AAPOR（美国民意研究协会），2026-12-16）
+- [NAVER研究AI摘要时代的搜索满意度预测，LLM评判者与人工标签QWK达0.484](https://arxiv.org/abs/2612.28886v1)：NAVER针对AI摘要使点击指标无法可靠反映搜索满意度的问题，收集1,523个真实搜索会话及满意度标注，评估LLM评判者与行为日志的预测效果。仅凭行为日志，LLM评判者与人工标签达到0.484的QWK。滚动深度与AI简报使用显著关联行为记…（ur-ai-papers（用户与交互 AI 论文库），2026-12-17）
 - [Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步](https://www.producttalk.org/where-discovery-starts/)：Teresa Torres 撰文说明发现习惯可以在任何范围上使用，即便领导者直接指定了要做的方案，团队也能从故事地图起步开展发现。她回顾两期 All Things Product 播客，认为发现习惯在个人和团队层面有产品市场匹配，在组织层…（Product Talk（Teresa Torres），2026-12-16）
 - [如何用 ChatGPT 做市场研究，以及它的局限与核查办法](https://listenlabs.com/articles/chatgpt-market-research-guide/)：Listen Labs 增长负责人 Anish Rao 撰文梳理 ChatGPT 做市场研究的可行范围，涵盖 Web Search、Deep Research 与 Data Analysis 三类功能。文中引用 First Page Sa…（Listen Labs，2026-12-16）
 - [假门、死胡同与 AI 智能体：评估智能体研究流程的框架](https://www.userinterviews.com/blog/an-agentic-ai-research-framework)：文章提出一个用于评估 AI 智能体研究流程的框架，标题把假门、死胡同与 AI 智能体并列，指向这类流程中的失败情形。（User Interviews Blog，2026-12-16）
@@ -43,7 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [Jakob Nielsen 复核 2025 年 AI 用研预测并给出 2026 至 2030 年时间表](https://jakobnielsenphd.substack.com/p/ai-ux-progress-rate)：Jakob Nielsen 用 13 个月的新证据复核自己 2025 年提出的五项 AI 用研预测，判定 4 项正确，但设计综合比分析更早达标，推翻了他原先按任务类型排序的理论。他改用结果可被验证的难易重新排序，并给出覆盖 2026 至…（Jakob Nielsen on UX，2026-11-25）
 - [AI人格对话流程研究将韩国全国调查转为30个LLM扮演的独居老人角色并由专家评估](https://arxiv.org/abs/2611.33736v1)：一项AI人格对话流程研究把韩国全国调查报告转成30个由LLM扮演的独居老人角色，并由模拟模型、LLM评审及领域专家评估。角色背景与对话总体真实，但角色常出现能力越界，LLM与专家评分的一致性也无法确认，研究据此指出生成式角色仿真与自动评估…（ur-ai-papers（用户与交互 AI 论文库），2026-11-25）
 - [Listen Labs 整理能带来真实洞察的 VoC 问卷问题](https://listenlabs.com/articles/voice-of-customer-survey-questions/)：Listen Labs 整理了按研究目标组织的 VoC 问卷问题库，并建议每轮只保留 3–6 个核心问题。文章覆盖新用户引导、售后支持、流失与留存、产品反馈等场景，并指出固定问卷难以追问评分背后的原因。Listen Labs 的 AI 主…（Listen Labs，2026-11-24）
-- [论文提出事件时间混杂问题，惰性时间戳仍复现 AI 回答后 76% 的搜索增长](https://arxiv.org/abs/2608.21294)：一篇 arXiv 论文指出，衡量 AI 回答带来的后续商业活动时存在事件时间混杂，作者插入不标记任何事件的惰性时间戳重跑标准分析，仍复现 AI 回答后 76% 的搜索增长。该研究基于一份关联对话式 AI 使用、浏览与搜索的 opt-in…（arXiv cs.HC，2026-11-24）
-- [Listen Labs 发布共享屏幕用户研究的实践者指南](https://listenlabs.com/articles/customer-insights-platform-screen-sharing/)：Listen Labs 发布一份共享屏幕用户研究的实践者指南，给出从任务与成功标准设定、限定共享窗口、准备测试账号到书面同意的分步流程。文中称其 Visual Insights 可在访谈中实时识别屏幕行为与口头表述的矛盾，重定向偏题的参与…（Listen Labs，2026-11-21）
 
-（更多 107 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 109 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

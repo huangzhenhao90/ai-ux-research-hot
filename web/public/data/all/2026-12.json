@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 153,
+  "count": 155,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -232,6 +232,30 @@
       "itemType": "case_study",
       "publishedAt": "2026-12-16T22:42:22+00:00",
       "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "b555eec4bcd65534",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.28886v1",
+      "title": "NAVER：AI生成摘要时代的用户满意度预测",
+      "titleZh": "NAVER研究AI摘要时代的搜索满意度预测，LLM评判者与人工标签QWK达0.484",
+      "summaryZh": "NAVER针对AI摘要使点击指标无法可靠反映搜索满意度的问题，收集1,523个真实搜索会话及满意度标注，评估LLM评判者与行为日志的预测效果。仅凭行为日志，LLM评判者与人工标签达到0.484的QWK。滚动深度与AI简报使用显著关联行为记录和满意度，可用于规模化发现搜索痛点。",
+      "reason": "研究用1,523个真实搜索会话检验LLM评判者与行为日志对满意度的预测，可为点击指标失效时的满意度度量提供参考。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "行为数据"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-16T16:00:00+00:00",
+      "discoveredAt": "2026-12-18T14:44:45.427807+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -1161,7 +1185,7 @@
       "itemType": "industry_event",
       "publishedAt": "2026-12-16T19:33:21+00:00",
       "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
-      "status": "listed",
+      "status": "selected",
       "dupOf": null,
       "relation": "different"
     },
@@ -3918,6 +3942,32 @@
       "itemType": null,
       "publishedAt": "2026-12-02T15:00:00+00:00",
       "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "61181b8cb2c65cae",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/sustainability-insights-glance-explore-our-quarterly-infographics",
+      "title": "Sustainability Insights at a Glance: Explore Our Quarterly Infographics",
+      "titleZh": "可持续发展洞察速览：探索季度信息图",
+      "summaryZh": "的 Sustainability Insights at a Glance 系列通过季度信息图，梳理可持续发展议程中的趋势、挑战与机遇。读者可据此持续跟进该议题的变化",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-18T09:25:12+00:00",
+      "discoveredAt": "2026-12-18T14:44:45.427807+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

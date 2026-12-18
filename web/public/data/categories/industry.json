@@ -3,7 +3,7 @@
   "label": "行业",
   "section": "行业动态",
   "commentary": false,
-  "count": 35,
+  "count": 36,
   "items": [
     {
       "id": "7863554bbd864674",
@@ -157,7 +157,7 @@
       "itemType": "industry_event",
       "publishedAt": "2026-12-16T19:33:21+00:00",
       "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
-      "status": "listed",
+      "status": "selected",
       "dupOf": null,
       "relation": "different"
     },
@@ -767,6 +767,32 @@
       "itemType": null,
       "publishedAt": "2022-04-07T06:05:32+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "61181b8cb2c65cae",
+      "sourceId": "ipsos",
+      "sourceName": "Ipsos",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.ipsos.com/en/sustainability-insights-glance-explore-our-quarterly-infographics",
+      "title": "Sustainability Insights at a Glance: Explore Our Quarterly Infographics",
+      "titleZh": "可持续发展洞察速览：探索季度信息图",
+      "summaryZh": "的 Sustainability Insights at a Glance 系列通过季度信息图，梳理可持续发展议程中的趋势、挑战与机遇。读者可据此持续跟进该议题的变化",
+      "reason": null,
+      "category": "industry",
+      "tags": [
+        "行业报告",
+        "市场研究"
+      ],
+      "entities": [
+        "ipsos"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-18T09:25:12+00:00",
+      "discoveredAt": "2026-12-18T14:44:45.427807+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

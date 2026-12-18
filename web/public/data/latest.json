@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T04:17:16.866804+00:00",
+  "generatedAt": "2026-12-18T14:44:45.427807+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
     {
       "date": "2026-12-17",
-      "count": 3,
+      "count": 5,
       "items": [
         {
           "id": "a597fcdd1b18fd34",
@@ -28,6 +28,30 @@
           "itemType": "case_study",
           "publishedAt": "2026-12-16T22:42:22+00:00",
           "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        },
+        {
+          "id": "b555eec4bcd65534",
+          "sourceId": "ur-ai-papers",
+          "sourceName": "arXiv",
+          "venue": "arXiv",
+          "tier": "T2",
+          "url": "https://arxiv.org/abs/2612.28886v1",
+          "title": "NAVER：AI生成摘要时代的用户满意度预测",
+          "titleZh": "NAVER研究AI摘要时代的搜索满意度预测，LLM评判者与人工标签QWK达0.484",
+          "summaryZh": "NAVER针对AI摘要使点击指标无法可靠反映搜索满意度的问题，收集1,523个真实搜索会话及满意度标注，评估LLM评判者与行为日志的预测效果。仅凭行为日志，LLM评判者与人工标签达到0.484的QWK。滚动深度与AI简报使用显著关联行为记录和满意度，可用于规模化发现搜索痛点。",
+          "reason": "研究用1,523个真实搜索会话检验LLM评判者与行为日志对满意度的预测，可为点击指标失效时的满意度度量提供参考。",
+          "category": "research",
+          "tags": [
+            "论文/研究",
+            "行为数据"
+          ],
+          "entities": [],
+          "itemType": "research_paper",
+          "publishedAt": "2026-12-16T16:00:00+00:00",
+          "discoveredAt": "2026-12-18T14:44:45.427807+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"
@@ -80,6 +104,32 @@
           "itemType": "research_paper",
           "publishedAt": "2026-12-17T05:00:00+00:00",
           "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        },
+        {
+          "id": "609b123fdbd1a73d",
+          "sourceId": "aapor",
+          "sourceName": "AAPOR（美国民意研究协会）",
+          "venue": null,
+          "tier": "T1",
+          "url": "https://aapor.org/wp-content/uploads/2026/12/AAPOR-Position-on-USPS-Changes-Federal-Register-Document-2026-24110.pdf",
+          "title": "AAPOR Submits Comments on Proposed USPS Changes to Exceptional Addressing",
+          "titleZh": "AAPOR 就美国邮政拟调整 Exceptional Addressing 规则提交意见",
+          "summaryZh": "AAPOR 已就美国邮政（USPS）拟对 Exceptional Addressing 规则作出的调整提交公开意见。该变更目前为 USPS 的拟议方案，AAPOR 以书面意见作出回应。",
+          "reason": "AAPOR 已就美国邮政拟调整的异常地址处理规则提交意见，这类规则变动关系到邮寄调查的地址使用。",
+          "category": "industry",
+          "tags": [
+            "行业动态",
+            "招募/样本"
+          ],
+          "entities": [
+            "aapor"
+          ],
+          "itemType": "industry_event",
+          "publishedAt": "2026-12-16T19:33:21+00:00",
+          "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"

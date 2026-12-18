@@ -804,7 +804,7 @@
       "itemType": "industry_event",
       "publishedAt": "2026-12-16T19:33:21+00:00",
       "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
-      "status": "listed",
+      "status": "selected",
       "dupOf": null,
       "relation": "different"
     },
