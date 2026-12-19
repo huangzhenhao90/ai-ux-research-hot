@@ -3,7 +3,7 @@
   "label": "论文",
   "section": "研究与证据",
   "commentary": false,
-  "count": 144,
+  "count": 145,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -133,6 +133,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "followup"
+    },
+    {
+      "id": "4fb3c154a9c9aa2f",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.27857v1",
+      "title": "何时可以信任LLM人格：超越单一情境的行为效度压力测试",
+      "titleZh": "何时可以信任 LLM 人格：超越单一情境的行为效度压力测试",
+      "summaryZh": "一项研究以冷启动电商广告点击率为基准，检验冻结后的 LLM 角色模拟器跨时间与跨商品泛化。同一商品四个月后误差较最佳非 LLM 基线低 53%，但迁移至留出商品时误差达基线的 1.8—16 倍。提示改写、行为线索反转和模型校准也会改变表现，说明单场景准确性不足以保证行为效度。",
+      "reason": "同一模型跨时间复用与跨商品迁移的误差差距，为评估合成受访者的行为效度提供了可对照的压力测试思路。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "行为数据"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-16T16:00:00+00:00",
+      "discoveredAt": "2026-12-19T13:53:57.655789+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "same"
     },
     {
       "id": "b84125256011e29d",
@@ -988,7 +1013,7 @@
       "itemType": "research_paper",
       "publishedAt": "2026-12-17T05:00:00+00:00",
       "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
-      "status": "selected",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },

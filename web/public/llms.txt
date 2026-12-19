@@ -15,10 +15,10 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 
 ## 最新精选
 
-- [细粒度受众画像如何影响 LLM 受众模拟：中国文化短视频研究](https://arxiv.org/abs/2612.25202)：一项针对中国文化短视频的研究借助人类受众评价，考察细粒度受众画像如何影响 LLM 受众模拟的表现。研究比较五种 LLM 在完整画像、画像消融、Chain of Thought 提示与粗粒度基线等条件下的表现，并用平均绝对误差、标量评分精确…（arXiv cs.HC，2026-12-17）
 - [作者为耶鲁研讨会搭建 Signal Archive，以四条规则约束 AI 归档发言](https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4)：作者为 2026 年 10 月 29 至 31 日在耶鲁举办的 World-Ecologies in Formation（J. Irwin Miller Symposium）搭建了名为 Signal Archive 的 AI 归档系统，并…（UX Collective，2026-12-16）
 - [AAPOR 呼吁 USPS 重新考虑可能削弱调查研究的拟议变更](https://aapor.org/announcements/aapor-urges-usps-to-reconsider-proposed-changes-that-could-undermine-survey-research/)：美国民意研究协会（AAPOR）呼吁美国邮政（USPS）重新考虑可能削弱调查研究的拟议变更。该协会就邮政服务调整对调查研究的影响公开表态。（AAPOR（美国民意研究协会），2026-12-16）
 - [AAPOR 就美国邮政拟调整 Exceptional Addressing 规则提交意见](https://aapor.org/wp-content/uploads/2026/12/AAPOR-Position-on-USPS-Changes-Federal-Register-Document-2026-24110.pdf)：AAPOR 已就美国邮政（USPS）拟对 Exceptional Addressing 规则作出的调整提交公开意见。该变更目前为 USPS 的拟议方案，AAPOR 以书面意见作出回应。（AAPOR（美国民意研究协会），2026-12-16）
+- [何时可以信任 LLM 人格：超越单一情境的行为效度压力测试](https://arxiv.org/abs/2612.27857v1)：一项研究以冷启动电商广告点击率为基准，检验冻结后的 LLM 角色模拟器跨时间与跨商品泛化。同一商品四个月后误差较最佳非 LLM 基线低 53%，但迁移至留出商品时误差达基线的 1.8—16 倍。提示改写、行为线索反转和模型校准也会改变表现…（ur-ai-papers（用户与交互 AI 论文库），2026-12-17）
 - [NAVER研究AI摘要时代的搜索满意度预测，LLM评判者与人工标签QWK达0.484](https://arxiv.org/abs/2612.28886v1)：NAVER针对AI摘要使点击指标无法可靠反映搜索满意度的问题，收集1,523个真实搜索会话及满意度标注，评估LLM评判者与行为日志的预测效果。仅凭行为日志，LLM评判者与人工标签达到0.484的QWK。滚动深度与AI简报使用显著关联行为记…（ur-ai-papers（用户与交互 AI 论文库），2026-12-17）
 - [Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步](https://www.producttalk.org/where-discovery-starts/)：Teresa Torres 撰文说明发现习惯可以在任何范围上使用，即便领导者直接指定了要做的方案，团队也能从故事地图起步开展发现。她回顾两期 All Things Product 播客，认为发现习惯在个人和团队层面有产品市场匹配，在组织层…（Product Talk（Teresa Torres），2026-12-16）
 - [如何用 ChatGPT 做市场研究，以及它的局限与核查办法](https://listenlabs.com/articles/chatgpt-market-research-guide/)：Listen Labs 增长负责人 Anish Rao 撰文梳理 ChatGPT 做市场研究的可行范围，涵盖 Web Search、Deep Research 与 Data Analysis 三类功能。文中引用 First Page Sa…（Listen Labs，2026-12-16）

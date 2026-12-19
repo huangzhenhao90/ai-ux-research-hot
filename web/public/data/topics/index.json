@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:12:24.602871+00:00",
+  "generatedAt": "2026-12-19T13:53:57.655789+00:00",
   "groups": [
     {
       "key": "company",
@@ -100,7 +100,7 @@
       "name": "合成用户",
       "group": "field",
       "definition": "合成受访者、虚拟用户与数字孪生在研究中的用法与效度争论。",
-      "count": 131
+      "count": 132
     },
     {
       "slug": "survey",
@@ -156,7 +156,7 @@
       "name": "论文",
       "group": "genre",
       "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-      "count": 140
+      "count": 141
     },
     {
       "slug": "methods",

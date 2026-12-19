@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:12:24.602871+00:00",
+  "generatedAt": "2026-12-19T13:53:57.655789+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
@@ -7,6 +7,31 @@
       "date": "2026-12-17",
       "count": 5,
       "items": [
+        {
+          "id": "4fb3c154a9c9aa2f",
+          "sourceId": "ur-ai-papers",
+          "sourceName": "arXiv",
+          "venue": "arXiv",
+          "tier": "T2",
+          "url": "https://arxiv.org/abs/2612.27857v1",
+          "title": "何时可以信任LLM人格：超越单一情境的行为效度压力测试",
+          "titleZh": "何时可以信任 LLM 人格：超越单一情境的行为效度压力测试",
+          "summaryZh": "一项研究以冷启动电商广告点击率为基准，检验冻结后的 LLM 角色模拟器跨时间与跨商品泛化。同一商品四个月后误差较最佳非 LLM 基线低 53%，但迁移至留出商品时误差达基线的 1.8—16 倍。提示改写、行为线索反转和模型校准也会改变表现，说明单场景准确性不足以保证行为效度。",
+          "reason": "同一模型跨时间复用与跨商品迁移的误差差距，为评估合成受访者的行为效度提供了可对照的压力测试思路。",
+          "category": "research",
+          "tags": [
+            "论文/研究",
+            "合成用户",
+            "行为数据"
+          ],
+          "entities": [],
+          "itemType": "research_paper",
+          "publishedAt": "2026-12-16T16:00:00+00:00",
+          "discoveredAt": "2026-12-19T13:53:57.655789+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "same"
+        },
         {
           "id": "a597fcdd1b18fd34",
           "sourceId": "uxdesign-cc",
@@ -78,32 +103,6 @@
           "itemType": "industry_event",
           "publishedAt": "2026-12-16T22:16:34+00:00",
           "discoveredAt": "2026-12-16T22:55:31.690782+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        },
-        {
-          "id": "7baa672ba15a3984",
-          "sourceId": "arxiv-cs-hc",
-          "sourceName": "arXiv cs.HC",
-          "venue": null,
-          "tier": "T2",
-          "url": "https://arxiv.org/abs/2612.25202",
-          "title": "How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos",
-          "titleZh": "细粒度受众画像如何影响 LLM 受众模拟：中国文化短视频研究",
-          "summaryZh": "一项针对中国文化短视频的研究借助人类受众评价，考察细粒度受众画像如何影响 LLM 受众模拟的表现。研究比较五种 LLM 在完整画像、画像消融、Chain of Thought 提示与粗粒度基线等条件下的表现，并用平均绝对误差、标量评分精确匹配率、±1 容忍率和情绪类型准确率评估。结果显示，细粒度画像降低了多数模型的预测误差，人口统计信息是最重要且一致的预测线索，人格信息影响有限，个体主义得分未带来明显改善；模型评估视频内容的能力强于还原受众情绪体验和行为意向。",
-          "reason": "论文比较五种 LLM 在不同受众画像条件下的模拟表现，为判断细粒度画像能否降低人类评分预测误差提供依据。",
-          "category": "research",
-          "tags": [
-            "论文/研究",
-            "合成用户",
-            "市场研究",
-            "学术 HCI"
-          ],
-          "entities": [],
-          "itemType": "research_paper",
-          "publishedAt": "2026-12-17T05:00:00+00:00",
-          "discoveredAt": "2026-12-17T20:20:58.971398+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"
