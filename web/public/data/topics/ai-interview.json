@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 174,
+  "count": 175,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -108,6 +108,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "followup"
+    },
+    {
+      "id": "9eee728c6685b54b",
+      "sourceId": "jakobnielsenphd",
+      "sourceName": "Jakob Nielsen on UX",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261218",
+      "title": "UX Roundup: Depressed by AI? | Me vs. Others | Fast AI Seen as Lazy | Regular AI Phone Calls for Seniors | Numbers Need Units | AI Resource Use Dropping",
+      "titleZh": "Jakob Nielsen UX Roundup：Anthropic 研究显示 AI 使用时长与幸福感无关，问卷措辞会翻转结论",
+      "summaryZh": "Jakob Nielsen 的 UX Roundup 汇总 Anthropic 对 2,192 名 Claude 用户的调查，发现 AI 使用时长与四项福祉得分几乎没有关联，而使用的意图性相关最强（自我认知 r=0.36、人际关系 r=0.29）。文中还引用 Anthropic Institute 经 AI 访谈员对 180 个国家的 490,074 名 Claude 用户所做的调查，76% 的人称 AI 改善了自己的经济状况，但 82% 认为它损害了周围人。据此作者建议 AI 用研应衡量用户意图与产出，而不是屏幕时间式的分钟数。",
+      "reason": "汇总 Anthropic 两项大规模用户调研，指出使用意图而非时长更能解释福祉差异，并提示问卷措辞会翻转受访者结论。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-18T12:21:29+00:00",
+      "discoveredAt": "2026-12-19T19:34:35.537348+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "c6d5793f702bb40a",

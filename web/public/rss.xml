@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:53:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:34:35 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Jakob Nielsen UX Roundup：Anthropic 研究显示 AI 使用时长与幸福感无关，问卷措辞会翻转结论</title>
+      <link>https://jakobnielsenphd.substack.com/p/ux-roundup-20261218</link>
+      <guid isPermaLink="true">https://jakobnielsenphd.substack.com/p/ux-roundup-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 12:21:29 GMT</pubDate>
+      <description>Jakob Nielsen 的 UX Roundup 汇总 Anthropic 对 2,192 名 Claude 用户的调查，发现 AI 使用时长与四项福祉得分几乎没有关联，而使用的意图性相关最强（自我认知 r=0.36、人际关系 r=0.29）。文中还引用 Anthropic Institute 经 AI 访谈员对 180 个国家的 490,074 名 Claude 用户所做的调查，76% 的人称 AI 改善了自己的经济状况，但 82% 认为它损害了周围人。据此作者建议 AI 用研应衡量用户意图与产出，而不是屏幕时间式的分钟数。</description>
+      <category>Jakob Nielsen on UX</category>
+      <category>opinion</category>
+    </item>
     <item>
       <title>作者为耶鲁研讨会搭建 Signal Archive，以四条规则约束 AI 归档发言</title>
       <link>https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4</link>
@@ -448,15 +457,6 @@
       <description>Pew Research Center 用数字孪生完成近 300 道 ATP 调查题，平均绝对误差为 12 个百分点，结论是 AI 模型不足以替代真实人群调查。表现最好的配置为 Claude Opus 4.6 加扩展画像与专家反思，仍有约 28% 的题目误差超过 15 个百分点。MeasuringU 的两项 SUS 数字孪生实验也发现孪生系统性高估分数，其商业软件研究分别高估 10.6 和 10.4 分。</description>
       <category>MeasuringU（Jeff Sauro）</category>
       <category>opinion</category>
-    </item>
-    <item>
-      <title>研究提出角色模拟框架，用 AI 模拟用户在上线前推演设计假设</title>
-      <link>https://arxiv.org/abs/2611.14700v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.14700v1</guid>
-      <pubDate>Mon, 09 Nov 2026 16:00:00 GMT</pubDate>
-      <description>一项研究提出用户画像模拟框架与执行基础设施，可将真实行业问题转化为受控的假设情境实验。该框架按目标人群、刺激和指标批量运行问卷、网页、聊天机器人及操作系统应用测试，并汇总可审计结果。12个跨领域案例显示，模拟人群能快速形成可检验的设计假设；画像属性及其消融会显著改变服务结果，说明结论高度依赖人群设定。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
     </item>
   </channel>
 </rss>
