@@ -3,7 +3,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -12,7 +12,7 @@
     "etag": null,
     "lastModified": "Fri, 18 Dec 2026 20:18:26 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -57,16 +57,16 @@
     "etag": "\"542567535bc2a125d9f88be8981ba538-gzip\"",
     "lastModified": "Fri, 18 Dec 2026 14:09:23 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
   },
   "quirkos": {
-    "etag": "W/\"54a2a-irpzKAlqLJmmONIEVnTeht7PWiI\"",
+    "etag": "W/\"54a2a-Gt3lhR+HHbkxv9vro5O2nCCz0IQ\"",
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -81,10 +81,10 @@
     "extra": {}
   },
   "surveycto": {
-    "etag": "\"bd231580ed5287b8ebda3d63a0b18008\"",
-    "lastModified": "Sun, 20 Dec 2026 16:56:53 GMT",
+    "etag": "\"5c98954f2f240479a7ace30dd209685b\"",
+    "lastModified": "Sun, 20 Dec 2026 23:08:48 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -93,7 +93,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -102,7 +102,7 @@
     "etag": "W/\"b262c02b7994bf779009dfadc20d2f3d\"",
     "lastModified": "Wed, 09 Dec 2026 13:50:09 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -111,7 +111,7 @@
     "etag": "\"9aab421512b99e8bbd12648b3ccc2497-gzip\"",
     "lastModified": "Wed, 16 Dec 2026 12:39:59 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -174,7 +174,7 @@
     "etag": "\"6493592a89670484a66e0cf9cdcf6aa8-gzip\"",
     "lastModified": "Thu, 17 Dec 2026 10:38:09 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -184,7 +184,7 @@
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-12-17T20:20:58.971398+00:00",
-    "consecutiveFailures": 9,
+    "consecutiveFailures": 10,
     "lastError": "HTTP 403",
     "extra": {}
   },
@@ -192,7 +192,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -238,7 +238,7 @@
     "lastModified": "Wed, 02 Dec 2026 21:06:39 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-12-03T17:55:23.190829+00:00",
-    "consecutiveFailures": 36,
+    "consecutiveFailures": 37,
     "lastError": "HTTP 403",
     "extra": {}
   },
@@ -255,7 +255,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -270,12 +270,12 @@
     "extra": {}
   },
   "jakobnielsenphd": {
-    "etag": "W/\"9db2ef-gA0Wh2ttKuqWz+9w9FzWYr6DS3Q\"",
+    "etag": "W/\"9db2ef-BQZNqQqkTTqQHlArHMUWX+o5IlY\"",
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T09:58:39.219656+00:00",
-    "consecutiveFailures": 1,
-    "lastError": "HTTP 403",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
+    "consecutiveFailures": 0,
+    "lastError": null,
     "extra": {}
   },
   "johnnyholland": {
@@ -283,7 +283,7 @@
     "lastModified": "Thu, 10 Dec 2026 07:43:28 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-12-10T19:18:25.277981+00:00",
-    "consecutiveFailures": 3,
+    "consecutiveFailures": 4,
     "lastError": "ConnectError: [Errno 101] Network is unreachable",
     "extra": {}
   },
@@ -301,7 +301,7 @@
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-11-17T12:50:23.835182+00:00",
-    "consecutiveFailures": 71,
+    "consecutiveFailures": 72,
     "lastError": "HTTP 404",
     "extra": {}
   },
@@ -310,7 +310,7 @@
     "lastModified": "Fri, 18 Sep 2026 14:58:09 GMT",
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
     "lastFetchAt": "2026-10-23T00:55:48.549189+00:00",
-    "consecutiveFailures": 92,
+    "consecutiveFailures": 93,
     "lastError": "HTTP 502",
     "extra": {}
   },
@@ -327,7 +327,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
@@ -390,7 +390,7 @@
     "etag": null,
     "lastModified": null,
     "firstImportAt": "2026-10-22T01:53:51.171535+00:00",
-    "lastFetchAt": "2026-12-20T16:56:44.269043+00:00",
+    "lastFetchAt": "2026-12-20T23:08:37.655807+00:00",
     "consecutiveFailures": 0,
     "lastError": null,
     "extra": {}
