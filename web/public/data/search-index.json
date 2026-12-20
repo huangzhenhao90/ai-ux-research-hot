@@ -1,5 +1,5 @@
 {
-  "count": 695,
+  "count": 696,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -6400,6 +6400,20 @@
       "sourceName": "International Journal of Market Research",
       "url": "https://journals.sagepub.com/doi/abs/10.1177/14707853261483762?ai=2b4&mi=ehikzz&af=R",
       "publishedAt": "2026-08-24T07:29:35+00:00"
+    },
+    {
+      "id": "2673306f62b1449d",
+      "title": "我们能让AI发笑吗：人类与机器趣味性评分的比较",
+      "titleZh": "我们能让 AI 发笑吗：人类与机器趣味性评分的比较",
+      "summaryZh": "研究比较了众包人类、通用大模型、幽默理论型大模型与混合系统 Witrater 对短文本趣味程度的评分。Witrater 在 JEST 基准的二次加权 κ 上居首，并在 Spearman 相关中位列领先 AI 系统。结果表明，AI 在特定情境下可更贴近美国成年人对幽默的感知。",
+      "tags": [
+        "论文/研究"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.21158v1",
+      "publishedAt": "2026-12-12T16:00:00+00:00"
     },
     {
       "id": "b297ceaa83f957a8",

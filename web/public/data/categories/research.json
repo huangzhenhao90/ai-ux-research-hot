@@ -3,7 +3,7 @@
   "label": "论文",
   "section": "研究与证据",
   "commentary": false,
-  "count": 145,
+  "count": 146,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -2719,6 +2719,29 @@
       "itemType": null,
       "publishedAt": "2026-08-24T07:29:35+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "2673306f62b1449d",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.21158v1",
+      "title": "我们能让AI发笑吗：人类与机器趣味性评分的比较",
+      "titleZh": "我们能让 AI 发笑吗：人类与机器趣味性评分的比较",
+      "summaryZh": "研究比较了众包人类、通用大模型、幽默理论型大模型与混合系统 Witrater 对短文本趣味程度的评分。Witrater 在 JEST 基准的二次加权 κ 上居首，并在 Spearman 相关中位列领先 AI 系统。结果表明，AI 在特定情境下可更贴近美国成年人对幽默的感知。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-12T16:00:00+00:00",
+      "discoveredAt": "2026-12-20T09:58:39.219656+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
