@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 158,
+  "count": 161,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -2964,6 +2964,30 @@
       "relation": null
     },
     {
+      "id": "d87a0105f47aa7a6",
+      "sourceId": "jakobnielsenphd",
+      "sourceName": "Jakob Nielsen on UX",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261221",
+      "title": "UX Roundup: Merry Christmas! | UX Christmas Song | Paid Consumer AI | 3 UXR Methods Dominate Job Ads | Bigger AI Is Better AI | Model Release Anxiety | Moving Past UI Monoculture | Usage Meter Worries",
+      "titleZh": "UX Roundup：UX 圣诞歌、付费消费级 AI 与 3 种 UXR 方法主导招聘广告",
+      "summaryZh": "Jakob Nielsen 的 UX Roundup 汇总了 2026 UX 圣诞歌、付费消费级 AI 与 3 种主导招聘广告的 UXR 方法。该 UX 圣诞歌时长 3 分 41 秒，含 30 多个 AI 片段和 11 个对口型场景。a16z 的 Moses Sternstein 基于 PNC Economics 数据显示，2026 年 11 月底 6.1% 美国家庭付费使用 AI，一年内增长 133%。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "岗位/职业"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-21T12:21:31+00:00",
+      "discoveredAt": "2026-12-21T17:39:13.497024+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "a4a35df1b9f6f1ba",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3944,6 +3968,30 @@
       "relation": null
     },
     {
+      "id": "3096a0f1601df873",
+      "sourceId": "hci-journal",
+      "sourceName": "Human-Computer Interaction",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2026.2778475?af=R",
+      "title": "Not everything is participatory design or co-design: positioning “design-based participatory inquiry” in HCI",
+      "titleZh": "并非一切都是参与式设计或协同设计：为 HCI 中的「design-based participatory inquiry」定位",
+      "summaryZh": "研究者在 HCI 领域为「design-based participatory inquiry（基于设计的参与式探究）」给出明确定位，指出它不等同于参与式设计或协同设计。文章通过概念辨析划清这类参与式探究与上述两种方法的边界，主张在 HCI 研究中将其作为一种独立路径对待。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-20T12:07:10+00:00",
+      "discoveredAt": "2026-12-21T17:39:13.497024+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "f84dcc8df76d23f1",
       "sourceId": "nngroup",
       "sourceName": "Nielsen Norman Group",
@@ -4041,6 +4089,29 @@
       "itemType": null,
       "publishedAt": "2026-12-18T09:25:12+00:00",
       "discoveredAt": "2026-12-18T14:44:45.427807+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "085a2e51e605291b",
+      "sourceId": "xm-institute",
+      "sourceName": "Qualtrics XM Institute",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://xm-institute.com/xm-blog/research-bite-nur-nostalgie-nur-widerstand/",
+      "title": "Research Bite: Nur Nostalgie, nur Widerstand",
+      "titleZh": "xm-institute Research Bite：偏爱 1914 年前的建筑，只是怀旧与抗拒？",
+      "summaryZh": "xm-institute 的 Research Bite 讨论了欧洲人与美国人对老建筑的偏好：视调查而定，60% 至 90% 的人更喜欢 1914 年前的建筑，而非 1945 年后建成的建筑。历史学者与评论者给出的常见解释是，每一代人不信任自己时代的建筑、却美化过去的建筑，审美因此呈周期性循环。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-21T11:15:16+00:00",
+      "discoveredAt": "2026-12-21T17:39:13.497024+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

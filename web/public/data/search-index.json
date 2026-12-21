@@ -1,5 +1,5 @@
 {
-  "count": 696,
+  "count": 699,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -8735,6 +8735,21 @@
       "publishedAt": "2025-01-07T13:37:33+00:00"
     },
     {
+      "id": "d87a0105f47aa7a6",
+      "title": "UX Roundup: Merry Christmas! | UX Christmas Song | Paid Consumer AI | 3 UXR Methods Dominate Job Ads | Bigger AI Is Better AI | Model Release Anxiety | Moving Past UI Monoculture | Usage Meter Worries",
+      "titleZh": "UX Roundup：UX 圣诞歌、付费消费级 AI 与 3 种 UXR 方法主导招聘广告",
+      "summaryZh": "Jakob Nielsen 的 UX Roundup 汇总了 2026 UX 圣诞歌、付费消费级 AI 与 3 种主导招聘广告的 UXR 方法。该 UX 圣诞歌时长 3 分 41 秒，含 30 多个 AI 片段和 11 个对口型场景。a16z 的 Moses Sternstein 基于 PNC Economics 数据显示，2026 年 11 月底 6.1% 美国家庭付费使用 AI，一年内增长 133%。",
+      "tags": [
+        "观点/讨论",
+        "岗位/职业"
+      ],
+      "entities": [],
+      "category": "opinion",
+      "sourceName": "Jakob Nielsen on UX",
+      "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261221",
+      "publishedAt": "2026-12-21T12:21:31+00:00"
+    },
+    {
       "id": "a4a35df1b9f6f1ba",
       "title": "Food and Beverage Market Segmentation Guide",
       "titleZh": "Listen Labs 食品饮料市场细分指南",
@@ -11443,6 +11458,21 @@
       "publishedAt": "2024-11-26T07:20:20+00:00"
     },
     {
+      "id": "3096a0f1601df873",
+      "title": "Not everything is participatory design or co-design: positioning “design-based participatory inquiry” in HCI",
+      "titleZh": "并非一切都是参与式设计或协同设计：为 HCI 中的「design-based participatory inquiry」定位",
+      "summaryZh": "研究者在 HCI 领域为「design-based participatory inquiry（基于设计的参与式探究）」给出明确定位，指出它不等同于参与式设计或协同设计。文章通过概念辨析划清这类参与式探究与上述两种方法的边界，主张在 HCI 研究中将其作为一种独立路径对待。",
+      "tags": [
+        "观点/讨论",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "category": "opinion",
+      "sourceName": "Human-Computer Interaction",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2026.2778475?af=R",
+      "publishedAt": "2026-12-20T12:07:10+00:00"
+    },
+    {
       "id": "7549da99ac2e8854",
       "title": "How full-funnel outcomes measurement connects brand perception to sales",
       "titleZh": "Cint 小组讨论：全漏斗成果测量如何连接品牌认知与销售",
@@ -11908,6 +11938,20 @@
       "sourceName": "Ipsos",
       "url": "https://www.ipsos.com/en/context-advantage-winning-moments-matter",
       "publishedAt": "2026-11-10T08:50:30+00:00"
+    },
+    {
+      "id": "085a2e51e605291b",
+      "title": "Research Bite: Nur Nostalgie, nur Widerstand",
+      "titleZh": "xm-institute Research Bite：偏爱 1914 年前的建筑，只是怀旧与抗拒？",
+      "summaryZh": "xm-institute 的 Research Bite 讨论了欧洲人与美国人对老建筑的偏好：视调查而定，60% 至 90% 的人更喜欢 1914 年前的建筑，而非 1945 年后建成的建筑。历史学者与评论者给出的常见解释是，每一代人不信任自己时代的建筑、却美化过去的建筑，审美因此呈周期性循环。",
+      "tags": [
+        "观点/讨论"
+      ],
+      "entities": [],
+      "category": "opinion",
+      "sourceName": "Qualtrics XM Institute",
+      "url": "https://xm-institute.com/xm-blog/research-bite-nur-nostalgie-nur-widerstand/",
+      "publishedAt": "2026-12-21T11:15:16+00:00"
     },
     {
       "id": "2727f7ee2bb63def",

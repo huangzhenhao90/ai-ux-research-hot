@@ -1,0 +1,25 @@
+{
+  "id": "3096a0f1601df873",
+  "sourceId": "hci-journal",
+  "sourceName": "Human-Computer Interaction",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2026.2778475?af=R",
+  "title": "Not everything is participatory design or co-design: positioning “design-based participatory inquiry” in HCI",
+  "titleZh": "并非一切都是参与式设计或协同设计：为 HCI 中的「design-based participatory inquiry」定位",
+  "summaryZh": "研究者在 HCI 领域为「design-based participatory inquiry（基于设计的参与式探究）」给出明确定位，指出它不等同于参与式设计或协同设计。文章通过概念辨析划清这类参与式探究与上述两种方法的边界，主张在 HCI 研究中将其作为一种独立路径对待。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-20T12:07:10+00:00",
+  "discoveredAt": "2026-12-21T17:39:13.497024+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
