@@ -1,0 +1,26 @@
+{
+  "id": "07ed1717bc304935",
+  "sourceId": "ipsos",
+  "sourceName": "Ipsos",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.ipsos.com/en/healthcare/real-world-evidence",
+  "title": "Real-World Evidence",
+  "titleZh": "（）：用真实世界证据（Real-World Evidence）放大患者声音",
+  "summaryZh": "（）聚焦“用真实世界证据（Real-World Evidence）放大患者声音”这一议题。原文仅给出该主题，未披露具体研究方法、样本量、工具或版本信息",
+  "reason": null,
+  "category": null,
+  "tags": [
+    "其他"
+  ],
+  "entities": [
+    "ipsos"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T14:57:35+00:00",
+  "discoveredAt": "2026-12-22T18:51:56.023505+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

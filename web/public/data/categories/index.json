@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:03:34.884528+00:00",
+  "generatedAt": "2026-12-22T18:51:56.023505+00:00",
   "categories": [
     {
       "key": "tools",
@@ -27,7 +27,7 @@
       "label": "行业",
       "section": "行业动态",
       "commentary": false,
-      "count": 36
+      "count": 37
     },
     {
       "key": "cases",

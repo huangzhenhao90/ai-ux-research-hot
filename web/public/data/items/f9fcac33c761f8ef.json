@@ -1,0 +1,27 @@
+{
+  "id": "f9fcac33c761f8ef",
+  "sourceId": "ipsos",
+  "sourceName": "Ipsos",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.ipsos.com/en/ipsos-consumer-confidence-december-2026",
+  "title": "December 2026: Global consumer confidence up for first time in five months",
+  "titleZh": "Ipsos 2026年12月全球消费者信心指数：全球消费者信心五个月来首次上升",
+  "summaryZh": "Ipsos 全球消费者信心指数显示，2026年12月全球消费者信心五个月来首次上升。欧洲消费者信心出现回升，拉丁美洲则表现分化。",
+  "reason": null,
+  "category": "industry",
+  "tags": [
+    "行业报告",
+    "市场研究"
+  ],
+  "entities": [
+    "ipsos"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T11:59:00+00:00",
+  "discoveredAt": "2026-12-22T18:51:56.023505+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
