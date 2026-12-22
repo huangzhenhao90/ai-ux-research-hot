@@ -1,0 +1,29 @@
+{
+  "id": "9cdf08dabaee0d80",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/voice-of-customer-touchpoints/",
+  "title": "Voice of Customer Touchpoints Across the Customer Journey",
+  "titleZh": "Listen Labs 详解客户旅程中的 VoC 触点",
+  "summaryZh": "Listen Labs 详解客户旅程中的 VoC 触点，主张将直接反馈、间接反馈与行为反馈连接起来。其平台可从 50M+ 验证网络招募、开展 AI 主持访谈，并在不到 24 小时内交付报告。文中还提到，仅 23% 的组织拥有跨渠道统一 CX 策略，40% 将碎片化旅程视为最大 CX 障碍。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "文本分析/VOC",
+    "AI 访谈",
+    "问卷/定量"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T05:04:40+00:00",
+  "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

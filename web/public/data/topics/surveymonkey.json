@@ -3,7 +3,7 @@
   "name": "SurveyMonkey",
   "group": "company",
   "definition": "SurveyMonkey 的问卷产品 AI 能力与自助研究工具更新。",
-  "count": 24,
+  "count": 25,
   "items": [
     {
       "id": "50253980458a8a3a",
@@ -534,6 +534,39 @@
       "itemType": null,
       "publishedAt": "2026-10-23T05:01:31+00:00",
       "discoveredAt": "2026-10-23T09:09:32.171281+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "95a0c426129840e6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-assistants/",
+      "title": "Best AI Research Assistants for Customer Insights in 2027",
+      "titleZh": "2027 年客户洞察最佳 AI 研究助手：Listen Labs 获推荐",
+      "summaryZh": "Listen Labs 在 2027 年客户洞察 AI 研究助手盘点中被列为推荐选择，主打 24 小时内完成招募、AI 主持访谈与交付。平台覆盖 50M+ 经核验受访者、45+ 国家和 120+ 语言，Research Agent 不到 1 分钟生成幻灯片、备忘录、高光集锦与图表。Research Library 支持带来源归属的自然语言查询；文中实验显示，某领先 AI 模型 52 条文献综述引文仅 2 条可验证。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "其他",
+        "AI 访谈",
+        "合成用户",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "usertesting",
+        "surveymonkey",
+        "qualtrics"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:04:28+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

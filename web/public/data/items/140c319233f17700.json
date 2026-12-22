@@ -1,0 +1,31 @@
+{
+  "id": "140c319233f17700",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-customer-insights-platform-tech/",
+  "title": "The Best Customer Insights Platform for Tech Teams",
+  "titleZh": "Listen Labs 对比 VoC、产品分析与问卷工具，主张其客户洞察平台更适合科技团队",
+  "summaryZh": "Listen Labs 称其客户洞察平台可从 50M+ 已验证受访者网络招募、并行运行数百场 AI 主持访谈，并在 24 小时内交付结果。Emotional Intelligence 与 Visual Insights 分别分析语气、微表情与屏幕行为，受访者网络覆盖 45+ 国家、120+ 语言。平台通过 SOC 2 Type II、ISO 42001 等认证，并称不使用客户数据训练模型。",
+  "reason": null,
+  "category": "tools",
+  "tags": [
+    "其他",
+    "AI 访谈",
+    "洞察库/ResearchOps"
+  ],
+  "entities": [
+    "listen-labs",
+    "qualtrics",
+    "medallia",
+    "dovetail"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T05:04:21+00:00",
+  "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

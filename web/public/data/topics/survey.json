@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 166,
+  "count": 168,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1460,6 +1460,35 @@
       "relation": "different"
     },
     {
+      "id": "0fce994425fa3ada",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/conjoint-ai-follow-up-questions/",
+      "title": "Choice-Based Conjoint With AI Follow-Up Questions",
+      "titleZh": "Listen Labs 如何把 choice-based conjoint 与 AI 追问结合",
+      "summaryZh": "Listen Labs 讲解在同一项研究中把 choice-based conjoint 与 AI 主持访谈结合的做法：先让受访者完成不被打断的选择任务，用来估计属性重要性、水平偏好和价格溢价；再由 AI 主持人在选择结束后追问受访者刚刚做出的取舍。文章建议把追问放在最后一个选择任务之后、用于校验的 holdout 任务上，或放在受访者反复选择 None of these 之后，并把所选套餐的品牌、价格和功能复制到提示词中，以降低中途打断和事后改写已记录选择带来的效用偏差。文中称，截至 2026 年 9 月，Conveo 与 Listen Labs 是在 AI 主持访谈研究中提供 conjoint 或 MaxDiff 研究类型的平台，其中 Listen Labs 把 conjoint 与追问放在同一研究中，由 Research Agent 一并分析数据。",
+      "reason": "原文说明了 choice-based conjoint 与 AI 追问的触发位置、属性回填和偏差控制，团队可据此设计混合研究流程。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "conveo"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-22T03:29:11+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "70a5bbcfdf83daac",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2127,6 +2156,34 @@
       "itemType": null,
       "publishedAt": "2026-12-06T05:16:01+00:00",
       "discoveredAt": "2026-12-06T12:56:14.737963+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "9cdf08dabaee0d80",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/voice-of-customer-touchpoints/",
+      "title": "Voice of Customer Touchpoints Across the Customer Journey",
+      "titleZh": "Listen Labs 详解客户旅程中的 VoC 触点",
+      "summaryZh": "Listen Labs 详解客户旅程中的 VoC 触点，主张将直接反馈、间接反馈与行为反馈连接起来。其平台可从 50M+ 验证网络招募、开展 AI 主持访谈，并在不到 24 小时内交付报告。文中还提到，仅 23% 的组织拥有跨渠道统一 CX 策略，40% 将碎片化旅程视为最大 CX 障碍。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "文本分析/VOC",
+        "AI 访谈",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:04:40+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:59:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:03:34 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 如何把 choice-based conjoint 与 AI 追问结合</title>
+      <link>https://listenlabs.com/articles/conjoint-ai-follow-up-questions/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/conjoint-ai-follow-up-questions/</guid>
+      <pubDate>Tue, 22 Dec 2026 03:29:11 GMT</pubDate>
+      <description>Listen Labs 讲解在同一项研究中把 choice-based conjoint 与 AI 主持访谈结合的做法：先让受访者完成不被打断的选择任务，用来估计属性重要性、水平偏好和价格溢价；再由 AI 主持人在选择结束后追问受访者刚刚做出的取舍。文章建议把追问放在最后一个选择任务之后、用于校验的 holdout 任务上，或放在受访者反复选择 None of these 之后，并把所选套餐的品牌、价格和功能复制到提示词中，以降低中途打断和事后改写已记录选择带来的效用偏差。文中称，截至 2026 年 9 月，Conveo 与 Listen Labs 是在 AI 主持访谈研究中提供 conjoint 或 MaxDiff 研究类型的平台，其中 Listen Labs 把 conjoint 与追问放在同一研究中，由 Research Agent 一并分析数据。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>Jakob Nielsen UX Roundup：Anthropic 研究显示 AI 使用时长与幸福感无关，问卷措辞会翻转结论</title>
       <link>https://jakobnielsenphd.substack.com/p/ux-roundup-20261218</link>
@@ -448,15 +457,6 @@
       <description>Listen Labs 增长负责人 Anish Rao 撰文给出在没有研究团队时验证产品概念的七项测试序列，按成本与证据强度从低到高排列。前四项几乎不需预算并可在两天内完成，后三项只在早期信号支持时追加投入；文中为过去行为访谈、堆叠排序问卷、假门落地页、预售或定金、可点击原型、绿野仙踪礼宾测试和规模化真实客户访谈列出脚本与决策规则。文章同时称 Listen Labs 可在 24 小时内完成招募、主持与分析。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>Pew 研究发现数字孪生存在与 MeasuringU 研究相同的问题</title>
-      <link>https://measuringu.com/pew-research-finds-the-same-problem-we-did-with-digital-twins/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=pew-research-finds-the-same-problem-we-did-with-digital-twins</link>
-      <guid isPermaLink="true">https://measuringu.com/pew-research-finds-the-same-problem-we-did-with-digital-twins/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=pew-research-finds-the-same-problem-we-did-with-digital-twins</guid>
-      <pubDate>Wed, 11 Nov 2026 13:44:15 GMT</pubDate>
-      <description>Pew Research Center 用数字孪生完成近 300 道 ATP 调查题，平均绝对误差为 12 个百分点，结论是 AI 模型不足以替代真实人群调查。表现最好的配置为 Claude Opus 4.6 加扩展画像与专家反思，仍有约 28% 的题目误差超过 15 个百分点。MeasuringU 的两项 SUS 数字孪生实验也发现孪生系统性高估分数，其商业软件研究分别高估 10.6 和 10.4 分。</description>
-      <category>MeasuringU（Jeff Sauro）</category>
-      <category>opinion</category>
     </item>
   </channel>
 </rss>

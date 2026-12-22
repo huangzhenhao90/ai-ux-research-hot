@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-22T01:59:29.998655+00:00",
+  "generatedAt": "2026-12-22T11:03:34.884528+00:00",
   "categories": [
     {
       "key": "tools",
       "label": "工具",
       "section": "工具发布/更新",
       "commentary": false,
-      "count": 42
+      "count": 45
     },
     {
       "key": "methods",
       "label": "方法",
       "section": "方法与实践",
       "commentary": true,
-      "count": 279
+      "count": 282
     },
     {
       "key": "research",
@@ -41,7 +41,7 @@
       "label": "观点",
       "section": "观点与讨论",
       "commentary": true,
-      "count": 162
+      "count": 166
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Dovetail",
   "group": "company",
   "definition": "Dovetail 的洞察库与研究分析产品更新，以及其对研究流程自动化的做法。",
-  "count": 43,
+  "count": 45,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -877,6 +877,39 @@
       "relation": null
     },
     {
+      "id": "95a0c426129840e6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-assistants/",
+      "title": "Best AI Research Assistants for Customer Insights in 2027",
+      "titleZh": "2027 年客户洞察最佳 AI 研究助手：Listen Labs 获推荐",
+      "summaryZh": "Listen Labs 在 2027 年客户洞察 AI 研究助手盘点中被列为推荐选择，主打 24 小时内完成招募、AI 主持访谈与交付。平台覆盖 50M+ 经核验受访者、45+ 国家和 120+ 语言，Research Agent 不到 1 分钟生成幻灯片、备忘录、高光集锦与图表。Research Library 支持带来源归属的自然语言查询；文中实验显示，某领先 AI 模型 52 条文献综述引文仅 2 条可验证。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "其他",
+        "AI 访谈",
+        "合成用户",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "usertesting",
+        "surveymonkey",
+        "qualtrics"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:04:28+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "2b5573b011080d43",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1172,6 +1205,36 @@
       "itemType": null,
       "publishedAt": "2025-12-18T14:00:00+00:00",
       "discoveredAt": "2026-10-22T04:46:35.751493+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "140c319233f17700",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-customer-insights-platform-tech/",
+      "title": "The Best Customer Insights Platform for Tech Teams",
+      "titleZh": "Listen Labs 对比 VoC、产品分析与问卷工具，主张其客户洞察平台更适合科技团队",
+      "summaryZh": "Listen Labs 称其客户洞察平台可从 50M+ 已验证受访者网络招募、并行运行数百场 AI 主持访谈，并在 24 小时内交付结果。Emotional Intelligence 与 Visual Insights 分别分析语气、微表情与屏幕行为，受访者网络覆盖 45+ 国家、120+ 语言。平台通过 SOC 2 Type II、ISO 42001 等认证，并称不使用客户数据训练模型。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "其他",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia",
+        "dovetail"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:04:21+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -1,0 +1,30 @@
+{
+  "id": "ec30f07acd5ec528",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-ai-qualitative-brand-tracking/",
+  "title": "The Best AI Qualitative Brand Tracking Tools",
+  "titleZh": "最佳 AI 定性品牌追踪工具盘点：Listen Labs Pulse 主打波次追踪与 KPI 并排",
+  "summaryZh": "Listen Labs 盘点最佳 AI 定性品牌追踪工具，主推自家 Listen Labs Pulse 跨波次沿用同一甄别问卷、把开放式主题与既有 KPI 并排呈现。监测类中 AIclicks 付费版 $59/月起（入门档仅覆盖 3 个 AI 模型），Sight AI 起价 $500/月。平台称覆盖 50M+ 已验证受访者。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "AI 访谈",
+    "定性分析",
+    "市场研究"
+  ],
+  "entities": [
+    "conveo",
+    "outset"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T05:15:47+00:00",
+  "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

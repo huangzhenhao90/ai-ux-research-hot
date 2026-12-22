@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 162,
+  "count": 166,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1862,6 +1862,40 @@
       "relation": null
     },
     {
+      "id": "c630f583abce15ae",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-self-serve-interview-platforms/",
+      "title": "The Best Self-Serve Customer Interview Platforms",
+      "titleZh": "最佳自助式客户访谈平台盘点：Listen Labs 居首",
+      "summaryZh": "Listen Labs 在自助式客户访谈平台盘点中被评为最强选择，覆盖研究设计、招募、AI 主持访谈、分析与报告全流程。其 50M+ 已验证受访者网络覆盖 45+ 国家和 120+ 语言，Research Agent 可在不到 1 分钟生成幻灯片、备忘录和报告；Maze 等招募工具仍需另接主持与分析环节。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "洞察库/ResearchOps",
+        "市场研究",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "user-interviews",
+        "great-question",
+        "maze",
+        "strella"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:15:39+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "7784b5075833e34e",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2569,6 +2603,34 @@
       "itemType": null,
       "publishedAt": "2026-05-19T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "ccab844012c97331",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-financial-prototype-testing-platforms/",
+      "title": "The Best Financial Prototype Testing Platforms in 2027",
+      "titleZh": "2027 年金融原型测试平台盘点：Listen Labs 被推荐为首选",
+      "summaryZh": "Listen Labs 在 2027 年金融原型测试平台评选中被推荐为首选端到端平台，将招募、AI 主持访谈、屏幕行为记录、PII 脱敏与自动分析合为一套工作流。其 50M+ 验证受访者网络覆盖 45+ 国家与 120+ 语言，但 Redact PII 只替换访谈文本中的姓名和联系方式，屏幕录像仍需单独做隐私核查。文章还援引 2026 年 JMIR 研究称，42.3% 的活跃受访者使用高风险 IP 地址。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T03:29:21+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -4087,6 +4149,64 @@
       "itemType": null,
       "publishedAt": "2026-08-04T13:50:40+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "ec30f07acd5ec528",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-qualitative-brand-tracking/",
+      "title": "The Best AI Qualitative Brand Tracking Tools",
+      "titleZh": "最佳 AI 定性品牌追踪工具盘点：Listen Labs Pulse 主打波次追踪与 KPI 并排",
+      "summaryZh": "Listen Labs 盘点最佳 AI 定性品牌追踪工具，主推自家 Listen Labs Pulse 跨波次沿用同一甄别问卷、把开放式主题与既有 KPI 并排呈现。监测类中 AIclicks 付费版 $59/月起（入门档仅覆盖 3 个 AI 模型），Sight AI 起价 $500/月。平台称覆盖 50M+ 已验证受访者。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "conveo",
+        "outset"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:15:47+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "50d36b7b6e036e51",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-kantar-alternatives-campaign-testing/",
+      "title": "The Best Kantar Alternatives for Campaign Message Testing",
+      "titleZh": "Kantar 广告信息测试替代方案盘点：Listen Labs、Zappi、Wynter 等工具如何选",
+      "summaryZh": "Listen Labs 盘点 Kantar 之外的广告信息测试替代工具，并将自身列为整体首选。其 AI 主持访谈配合 Listen Twins 可在 24 小时内交付完整研究，覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。B2B 方向的 Wynter 样本库有 86,000+ 名专业人士，按次研究 $899 起、年费 $20,000 起。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "AI 访谈",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T03:28:51+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

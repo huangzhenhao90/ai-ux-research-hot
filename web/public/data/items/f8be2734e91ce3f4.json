@@ -1,0 +1,31 @@
+{
+  "id": "f8be2734e91ce3f4",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/enterprise-qualitative-research-at-scale/",
+  "title": "How Enterprises Scale AI-Moderated Research Safely",
+  "titleZh": "Listen Labs：企业如何安全地规模化 AI 主持访谈研究",
+  "summaryZh": "Listen Labs 阐述企业以研究中心（CoE）制定方法与治理、AI 执行层承担招募、主持和分析的 AI 主持访谈规模化模式。其 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，将 4–6 周研究周期压缩至 24 小时内。Quality Guard 通过行为匹配核查视频、语音、内容和设备信号，Redact PII 可遮蔽访谈回答中的姓名、联系方式和地址。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "洞察库/ResearchOps",
+    "合成用户",
+    "招募/样本",
+    "伦理/隐私"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T03:29:30+00:00",
+  "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

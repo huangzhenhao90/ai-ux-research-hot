@@ -15,6 +15,7 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 
 ## 最新精选
 
+- [Listen Labs 如何把 choice-based conjoint 与 AI 追问结合](https://listenlabs.com/articles/conjoint-ai-follow-up-questions/)：Listen Labs 讲解在同一项研究中把 choice-based conjoint 与 AI 主持访谈结合的做法：先让受访者完成不被打断的选择任务，用来估计属性重要性、水平偏好和价格溢价；再由 AI 主持人在选择结束后追问受访者刚刚…（Listen Labs，2026-12-22）
 - [Jakob Nielsen UX Roundup：Anthropic 研究显示 AI 使用时长与幸福感无关，问卷措辞会翻转结论](https://jakobnielsenphd.substack.com/p/ux-roundup-20261218)：Jakob Nielsen 的 UX Roundup 汇总 Anthropic 对 2,192 名 Claude 用户的调查，发现 AI 使用时长与四项福祉得分几乎没有关联，而使用的意图性相关最强（自我认知 r=0.36、人际关系 r=0…（Jakob Nielsen on UX，2026-12-18）
 - [作者为耶鲁研讨会搭建 Signal Archive，以四条规则约束 AI 归档发言](https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4)：作者为 2026 年 10 月 29 至 31 日在耶鲁举办的 World-Ecologies in Formation（J. Irwin Miller Symposium）搭建了名为 Signal Archive 的 AI 归档系统，并…（UX Collective，2026-12-16）
 - [AAPOR 呼吁 USPS 重新考虑可能削弱调查研究的拟议变更](https://aapor.org/announcements/aapor-urges-usps-to-reconsider-proposed-changes-that-could-undermine-survey-research/)：美国民意研究协会（AAPOR）呼吁美国邮政（USPS）重新考虑可能削弱调查研究的拟议变更。该协会就邮政服务调整对调查研究的影响公开表态。（AAPOR（美国民意研究协会），2026-12-16）
@@ -44,6 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [一致性并非忠实性：将 VLM 角色作为合成视觉受众进行审计](https://arxiv.org/abs/2611.38245v1)：论文用真实评审者面板审计经人格化的 VLM 合成视觉受众，检验其与人评的一致是否等于忠实。Qwen2-VL 经统一校准后对照片和绘画评分，研究发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向。评论属…（ur-ai-papers（用户与交互 AI 论文库），2026-11-27）
 - [超越人格提示：潜变量条件化语言模型作为具备心理测量效度的合成受访者](https://arxiv.org/abs/2611.35882v1)：一项研究冻结指令模型，改用软前缀和低秩适配器注入大五人格，并从选项概率生成李克特回答，以检验合成受访者的心理测量效度。作者称合成群体的人格因子结构与人类高度一致，还能恢复未见过量表上的既有相关模式。（ur-ai-papers（用户与交互 AI 论文库），2026-11-26）
 - [Jakob Nielsen 复核 2025 年 AI 用研预测并给出 2026 至 2030 年时间表](https://jakobnielsenphd.substack.com/p/ai-ux-progress-rate)：Jakob Nielsen 用 13 个月的新证据复核自己 2025 年提出的五项 AI 用研预测，判定 4 项正确，但设计综合比分析更早达标，推翻了他原先按任务类型排序的理论。他改用结果可被验证的难易重新排序，并给出覆盖 2026 至…（Jakob Nielsen on UX，2026-11-25）
-- [AI人格对话流程研究将韩国全国调查转为30个LLM扮演的独居老人角色并由专家评估](https://arxiv.org/abs/2611.33736v1)：一项AI人格对话流程研究把韩国全国调查报告转成30个由LLM扮演的独居老人角色，并由模拟模型、LLM评审及领域专家评估。角色背景与对话总体真实，但角色常出现能力越界，LLM与专家评分的一致性也无法确认，研究据此指出生成式角色仿真与自动评估…（ur-ai-papers（用户与交互 AI 论文库），2026-11-25）
 
-（更多 110 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 111 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

@@ -1,0 +1,30 @@
+{
+  "id": "50d36b7b6e036e51",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-kantar-alternatives-campaign-testing/",
+  "title": "The Best Kantar Alternatives for Campaign Message Testing",
+  "titleZh": "Kantar 广告信息测试替代方案盘点：Listen Labs、Zappi、Wynter 等工具如何选",
+  "summaryZh": "Listen Labs 盘点 Kantar 之外的广告信息测试替代工具，并将自身列为整体首选。其 AI 主持访谈配合 Listen Twins 可在 24 小时内交付完整研究，覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。B2B 方向的 Wynter 样本库有 86,000+ 名专业人士，按次研究 $899 起、年费 $20,000 起。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "市场研究",
+    "AI 访谈",
+    "合成用户"
+  ],
+  "entities": [
+    "listen-labs",
+    "kantar"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T03:28:51+00:00",
+  "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

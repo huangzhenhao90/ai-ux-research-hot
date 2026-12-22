@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 175,
+  "count": 185,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -831,6 +831,35 @@
       "relation": "different"
     },
     {
+      "id": "0fce994425fa3ada",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/conjoint-ai-follow-up-questions/",
+      "title": "Choice-Based Conjoint With AI Follow-Up Questions",
+      "titleZh": "Listen Labs 如何把 choice-based conjoint 与 AI 追问结合",
+      "summaryZh": "Listen Labs 讲解在同一项研究中把 choice-based conjoint 与 AI 主持访谈结合的做法：先让受访者完成不被打断的选择任务，用来估计属性重要性、水平偏好和价格溢价；再由 AI 主持人在选择结束后追问受访者刚刚做出的取舍。文章建议把追问放在最后一个选择任务之后、用于校验的 holdout 任务上，或放在受访者反复选择 None of these 之后，并把所选套餐的品牌、价格和功能复制到提示词中，以降低中途打断和事后改写已记录选择带来的效用偏差。文中称，截至 2026 年 9 月，Conveo 与 Listen Labs 是在 AI 主持访谈研究中提供 conjoint 或 MaxDiff 研究类型的平台，其中 Listen Labs 把 conjoint 与追问放在同一研究中，由 Research Agent 一并分析数据。",
+      "reason": "原文说明了 choice-based conjoint 与 AI 追问的触发位置、属性回填和偏差控制，团队可据此设计混合研究流程。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "conveo"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-22T03:29:11+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "2206421a65f5da3e",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1459,6 +1488,36 @@
       "relation": null
     },
     {
+      "id": "f8be2734e91ce3f4",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/enterprise-qualitative-research-at-scale/",
+      "title": "How Enterprises Scale AI-Moderated Research Safely",
+      "titleZh": "Listen Labs：企业如何安全地规模化 AI 主持访谈研究",
+      "summaryZh": "Listen Labs 阐述企业以研究中心（CoE）制定方法与治理、AI 执行层承担招募、主持和分析的 AI 主持访谈规模化模式。其 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，将 4–6 周研究周期压缩至 24 小时内。Quality Guard 通过行为匹配核查视频、语音、内容和设备信号，Redact PII 可遮蔽访谈回答中的姓名、联系方式和地址。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "洞察库/ResearchOps",
+        "合成用户",
+        "招募/样本",
+        "伦理/隐私"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T03:29:30+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "6ac568861db52457",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1682,6 +1741,34 @@
       "itemType": null,
       "publishedAt": "2026-10-28T05:09:02+00:00",
       "discoveredAt": "2026-10-28T07:19:26.672389+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "9cdf08dabaee0d80",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/voice-of-customer-touchpoints/",
+      "title": "Voice of Customer Touchpoints Across the Customer Journey",
+      "titleZh": "Listen Labs 详解客户旅程中的 VoC 触点",
+      "summaryZh": "Listen Labs 详解客户旅程中的 VoC 触点，主张将直接反馈、间接反馈与行为反馈连接起来。其平台可从 50M+ 验证网络招募、开展 AI 主持访谈，并在不到 24 小时内交付报告。文中还提到，仅 23% 的组织拥有跨渠道统一 CX 策略，40% 将碎片化旅程视为最大 CX 障碍。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "文本分析/VOC",
+        "AI 访谈",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:04:40+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2742,6 +2829,40 @@
       "relation": null
     },
     {
+      "id": "c630f583abce15ae",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-self-serve-interview-platforms/",
+      "title": "The Best Self-Serve Customer Interview Platforms",
+      "titleZh": "最佳自助式客户访谈平台盘点：Listen Labs 居首",
+      "summaryZh": "Listen Labs 在自助式客户访谈平台盘点中被评为最强选择，覆盖研究设计、招募、AI 主持访谈、分析与报告全流程。其 50M+ 已验证受访者网络覆盖 45+ 国家和 120+ 语言，Research Agent 可在不到 1 分钟生成幻灯片、备忘录和报告；Maze 等招募工具仍需另接主持与分析环节。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "洞察库/ResearchOps",
+        "市场研究",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "user-interviews",
+        "great-question",
+        "maze",
+        "strella"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:15:39+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "32ee984d7f8a68f1",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3796,6 +3917,34 @@
       "relation": null
     },
     {
+      "id": "ccab844012c97331",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-financial-prototype-testing-platforms/",
+      "title": "The Best Financial Prototype Testing Platforms in 2027",
+      "titleZh": "2027 年金融原型测试平台盘点：Listen Labs 被推荐为首选",
+      "summaryZh": "Listen Labs 在 2027 年金融原型测试平台评选中被推荐为首选端到端平台，将招募、AI 主持访谈、屏幕行为记录、PII 脱敏与自动分析合为一套工作流。其 50M+ 验证受访者网络覆盖 45+ 国家与 120+ 语言，但 Redact PII 只替换访谈文本中的姓名和联系方式，屏幕录像仍需单独做隐私核查。文章还援引 2026 年 JMIR 研究称，42.3% 的活跃受访者使用高风险 IP 地址。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T03:29:21+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "9a72c1dc91edb811",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -4135,6 +4284,39 @@
       "itemType": null,
       "publishedAt": "2026-10-21T05:03:05+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "95a0c426129840e6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-assistants/",
+      "title": "Best AI Research Assistants for Customer Insights in 2027",
+      "titleZh": "2027 年客户洞察最佳 AI 研究助手：Listen Labs 获推荐",
+      "summaryZh": "Listen Labs 在 2027 年客户洞察 AI 研究助手盘点中被列为推荐选择，主打 24 小时内完成招募、AI 主持访谈与交付。平台覆盖 50M+ 经核验受访者、45+ 国家和 120+ 语言，Research Agent 不到 1 分钟生成幻灯片、备忘录、高光集锦与图表。Research Library 支持带来源归属的自然语言查询；文中实验显示，某领先 AI 模型 52 条文献综述引文仅 2 条可验证。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "其他",
+        "AI 访谈",
+        "合成用户",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "usertesting",
+        "surveymonkey",
+        "qualtrics"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:04:28+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -4690,6 +4872,34 @@
       "relation": null
     },
     {
+      "id": "0aa8f3bc46a896fc",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-user-intuition-discussio-alternatives/",
+      "title": "Why Teams Are Replacing User Intuition and Discuss.io",
+      "titleZh": "Listen Labs 为何取代 User Intuition 与 Discuss.io",
+      "summaryZh": "Listen Labs 提出以单一平台取代 User Intuition 和 Discuss.io，把招募、主持和分析整合进同一系统。其 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，AI Interviewer 可并发执行带追问的动态视频访谈，Research Agent 在不到一分钟内生成幻灯片、备忘录和精华集锦。该整合号称把研究从立项到最终报告压缩到 24 小时内。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "其他",
+        "AI 访谈",
+        "招募/样本",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T03:29:02+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "8620f29d045787d7",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -5062,6 +5272,94 @@
       "itemType": null,
       "publishedAt": "2026-10-22T05:04:01+00:00",
       "discoveredAt": "2026-10-22T08:59:56.976067+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "ec30f07acd5ec528",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-qualitative-brand-tracking/",
+      "title": "The Best AI Qualitative Brand Tracking Tools",
+      "titleZh": "最佳 AI 定性品牌追踪工具盘点：Listen Labs Pulse 主打波次追踪与 KPI 并排",
+      "summaryZh": "Listen Labs 盘点最佳 AI 定性品牌追踪工具，主推自家 Listen Labs Pulse 跨波次沿用同一甄别问卷、把开放式主题与既有 KPI 并排呈现。监测类中 AIclicks 付费版 $59/月起（入门档仅覆盖 3 个 AI 模型），Sight AI 起价 $500/月。平台称覆盖 50M+ 已验证受访者。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "定性分析",
+        "市场研究"
+      ],
+      "entities": [
+        "conveo",
+        "outset"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:15:47+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "140c319233f17700",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-customer-insights-platform-tech/",
+      "title": "The Best Customer Insights Platform for Tech Teams",
+      "titleZh": "Listen Labs 对比 VoC、产品分析与问卷工具，主张其客户洞察平台更适合科技团队",
+      "summaryZh": "Listen Labs 称其客户洞察平台可从 50M+ 已验证受访者网络招募、并行运行数百场 AI 主持访谈，并在 24 小时内交付结果。Emotional Intelligence 与 Visual Insights 分别分析语气、微表情与屏幕行为，受访者网络覆盖 45+ 国家、120+ 语言。平台通过 SOC 2 Type II、ISO 42001 等认证，并称不使用客户数据训练模型。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "其他",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia",
+        "dovetail"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:04:21+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "50d36b7b6e036e51",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-kantar-alternatives-campaign-testing/",
+      "title": "The Best Kantar Alternatives for Campaign Message Testing",
+      "titleZh": "Kantar 广告信息测试替代方案盘点：Listen Labs、Zappi、Wynter 等工具如何选",
+      "summaryZh": "Listen Labs 盘点 Kantar 之外的广告信息测试替代工具，并将自身列为整体首选。其 AI 主持访谈配合 Listen Twins 可在 24 小时内交付完整研究，覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言。B2B 方向的 Wynter 样本库有 86,000+ 名专业人士，按次研究 $899 起、年费 $20,000 起。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "市场研究",
+        "AI 访谈",
+        "合成用户"
+      ],
+      "entities": [
+        "listen-labs",
+        "kantar"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-22T03:28:51+00:00",
+      "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -1,0 +1,29 @@
+{
+  "id": "0aa8f3bc46a896fc",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-user-intuition-discussio-alternatives/",
+  "title": "Why Teams Are Replacing User Intuition and Discuss.io",
+  "titleZh": "Listen Labs 为何取代 User Intuition 与 Discuss.io",
+  "summaryZh": "Listen Labs 提出以单一平台取代 User Intuition 和 Discuss.io，把招募、主持和分析整合进同一系统。其 50M+ 验证受访者网络覆盖 45+ 国家和 120+ 语言，AI Interviewer 可并发执行带追问的动态视频访谈，Research Agent 在不到一分钟内生成幻灯片、备忘录和精华集锦。该整合号称把研究从立项到最终报告压缩到 24 小时内。",
+  "reason": null,
+  "category": "tools",
+  "tags": [
+    "其他",
+    "AI 访谈",
+    "招募/样本",
+    "定性分析"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T03:29:02+00:00",
+  "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

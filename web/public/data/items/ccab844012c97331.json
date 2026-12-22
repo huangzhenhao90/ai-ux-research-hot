@@ -1,0 +1,29 @@
+{
+  "id": "ccab844012c97331",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-financial-prototype-testing-platforms/",
+  "title": "The Best Financial Prototype Testing Platforms in 2027",
+  "titleZh": "2027 年金融原型测试平台盘点：Listen Labs 被推荐为首选",
+  "summaryZh": "Listen Labs 在 2027 年金融原型测试平台评选中被推荐为首选端到端平台，将招募、AI 主持访谈、屏幕行为记录、PII 脱敏与自动分析合为一套工作流。其 50M+ 验证受访者网络覆盖 45+ 国家与 120+ 语言，但 Redact PII 只替换访谈文本中的姓名和联系方式，屏幕录像仍需单独做隐私核查。文章还援引 2026 年 JMIR 研究称，42.3% 的活跃受访者使用高风险 IP 地址。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "AI 访谈",
+    "定性分析",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-22T03:29:21+00:00",
+  "discoveredAt": "2026-12-22T11:03:34.884528+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
