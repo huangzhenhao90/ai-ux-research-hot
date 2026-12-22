@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:39:13.497024+00:00",
+  "generatedAt": "2026-12-22T01:59:29.998655+00:00",
   "groups": [
     {
       "key": "company",
@@ -128,7 +128,7 @@
       "name": "可用性测试",
       "group": "field",
       "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-      "count": 41
+      "count": 42
     },
     {
       "slug": "research-ops",
@@ -163,7 +163,7 @@
       "name": "方法",
       "group": "genre",
       "definition": "能照着做的研究流程、模板与质检办法。",
-      "count": 281
+      "count": 282
     },
     {
       "slug": "prompts",

@@ -1,5 +1,5 @@
 {
-  "count": 699,
+  "count": 700,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -3523,6 +3523,21 @@
       "sourceName": "Listen Labs",
       "url": "https://listenlabs.com/articles/concept-testing-for-landing-pages/",
       "publishedAt": "2026-10-25T05:04:18+00:00"
+    },
+    {
+      "id": "7cc0e98c5bf111cb",
+      "title": "Why fashion designers sketch in fabric, not pixels",
+      "titleZh": "为什么时装设计师用布料而非像素打草图：材料思维与 substrate test 框架",
+      "summaryZh": "文章提出「substrate test」（基底测试）框架：原型开始前先问问题对用户是什么质感，再看所选介质能否表达，否则就是介质错配。借时装立裁的「材料思维」，文章指出线框图与 Figma 原型会提前滤掉重量感、节奏和对话停顿，作者做对话式 AI 产品时因此改用真实对话与静默来原型化。Mozilla 的 Aarjav Pandya 直接在原生 Android app 搭 Firefox「Report Broken Site」，也发现 Figma 原型滤掉了动态数据与环境差异。",
+      "tags": [
+        "方法/实践",
+        "可用性测试"
+      ],
+      "entities": [],
+      "category": "methods",
+      "sourceName": "UX Collective",
+      "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
+      "publishedAt": "2026-12-21T22:01:16+00:00"
     },
     {
       "id": "52b63127d6861b71",
