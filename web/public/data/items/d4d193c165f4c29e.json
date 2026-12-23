@@ -1,0 +1,36 @@
+{
+  "id": "d4d193c165f4c29e",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2609.30388",
+  "title": "The Interviewer's Perspective: Unpacking the Impact of Real-Time AI Interviewing Assistance on Social Dynamics",
+  "titleZh": "研究用 ProbeAssist 剖析实时 AI 访谈辅助对访谈者判断与社会互动的影响",
+  "summaryZh": "一项定性优先的比较结构化观察研究让 18 名参与者各完成三场模拟访谈，比较无 AI 与两种不同 AI 辅助变体下的访谈体验。所用 ProbeAssist 高保真原型提供在发起时机与颗粒度上不同的两种 AI 追问辅助；参与者把它当作支持工具，但在视其为评估者或竞争者时会抵触，偏好也随情境而异。研究围绕专业身份、能动性、归属、创造力与人际沟通呈现张力，并提出管理社会压力、平衡想法一致与启发、保持人际在场三条设计启示。",
+  "reason": "研究以 18 名参与者对比三种访谈条件，呈现访谈者如何把 AI 追问视为支持又在其像评估者时抵触，可为 AI 主持访谈设计提供依据。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "AI 访谈",
+    "定性分析",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-12-22T05:00:00+00:00",
+  "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+  "status": "duplicate",
+  "dupOf": "0785f34b46d06eef",
+  "relation": "same",
+  "related": [
+    {
+      "id": "0785f34b46d06eef",
+      "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "titleZh": "Teresa Torres 说明产品发现如何从方案、需求或结果任一层面起步",
+      "sourceName": "Product Talk（Teresa Torres）",
+      "url": "https://www.producttalk.org/where-discovery-starts/",
+      "publishedAt": "2026-12-16T14:00:00+00:00"
+    }
+  ]
+}

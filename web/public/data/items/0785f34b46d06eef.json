@@ -20,5 +20,14 @@
   "status": "selected",
   "dupOf": null,
   "relation": "different",
-  "related": []
+  "related": [
+    {
+      "id": "d4d193c165f4c29e",
+      "title": "The Interviewer's Perspective: Unpacking the Impact of Real-Time AI Interviewing Assistance on Social Dynamics",
+      "titleZh": "研究用 ProbeAssist 剖析实时 AI 访谈辅助对访谈者判断与社会互动的影响",
+      "sourceName": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2609.30388",
+      "publishedAt": "2026-12-22T05:00:00+00:00"
+    }
+  ]
 }

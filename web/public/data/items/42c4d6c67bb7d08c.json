@@ -1,0 +1,25 @@
+{
+  "id": "42c4d6c67bb7d08c",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.31382",
+  "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+  "titleZh": "评审更好，领域主席更忙：AI 辅助评审为何仍需少量人类判断",
+  "summaryZh": "一项研究构建贝叶斯框架，将 AI 辅助评审报告与领域主席（AC）下游工作量关联，发现 AI 辅助在提升单份报告准确性和评审组整体评估的同时会增加 AC 工作量。少量独立评审员判断可能足以消除这一工作量增量，并大幅降低 AC 工作量。基于 PeerReview Bench 专家标注真实评审的实验与理论结论一致。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-22T05:00:00+00:00",
+  "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

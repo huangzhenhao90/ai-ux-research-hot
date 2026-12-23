@@ -1,0 +1,25 @@
+{
+  "id": "0d51a99c0bdec609",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.35426",
+  "title": "linkageaudit: Sampling-based audits of linked data for statistical analysis in R",
+  "titleZh": "linkageaudit：在 R 中对用于统计分析的关联数据进行抽样审计",
+  "summaryZh": "R 包 linkageaudit 通过从源名册抽取含未匹配记录的概率样本并独立核验，为完整核验队列的统计量给出区间。在 1,613 项英国采购授标中，严格规则在已提议关联中的精确率为 99%，关联组差值核验前为 -0.354 个百分点、核验后为 +0.915 个百分点。在 1,400 次定向检查中，100 次重放有 94 次经完整复核确认正差异；两项分析复用结果中位节省 185 次独立检查。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "问卷/定量"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-22T05:00:00+00:00",
+  "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

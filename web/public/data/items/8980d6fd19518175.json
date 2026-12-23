@@ -1,0 +1,25 @@
+{
+  "id": "8980d6fd19518175",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.34965",
+  "title": "longanon: Statistical Analysis of Disclosure-Controlled Longitudinal Data Releases in R",
+  "titleZh": "longanon：在 R 中统计分析披露受控的纵向数据发布",
+  "summaryZh": "R 包 longanon 可构建披露受控的纵向数据候选发布，在指定匹配假设下统计兼容历史并计算统计量或界值。在 948 条零售账户历史中，30 天区间确定 8 项时间与顺序统计量中的 6 项；双已知时间事件探针在 785 个合格账户中无唯一匹配，加入精确发票数后为 46 个。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "伦理/隐私"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-22T05:00:00+00:00",
+  "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

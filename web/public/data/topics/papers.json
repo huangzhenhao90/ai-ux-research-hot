@@ -3,7 +3,7 @@
   "name": "论文",
   "group": "genre",
   "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-  "count": 142,
+  "count": 147,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -1974,6 +1974,30 @@
       "relation": null
     },
     {
+      "id": "42c4d6c67bb7d08c",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.31382",
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "titleZh": "评审更好，领域主席更忙：AI 辅助评审为何仍需少量人类判断",
+      "summaryZh": "一项研究构建贝叶斯框架，将 AI 辅助评审报告与领域主席（AC）下游工作量关联，发现 AI 辅助在提升单份报告准确性和评审组整体评估的同时会增加 AC 工作量。少量独立评审员判断可能足以消除这一工作量增量，并大幅降低 AC 工作量。基于 PeerReview Bench 专家标注真实评审的实验与理论结论一致。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "d4ab619cb5496679",
       "sourceId": "ur-ai-papers",
       "sourceName": "arXiv",
@@ -1995,6 +2019,54 @@
       "itemType": null,
       "publishedAt": "2026-12-10T16:00:00+00:00",
       "discoveredAt": "2026-12-16T03:30:31.629813+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "e92013e5cb2b98e6",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2609.33321",
+      "title": "PriorReply: When Does Interview History Help Predict What Someone Will Say?",
+      "titleZh": "PriorReply：访谈历史何时有助于预测下一回答？",
+      "summaryZh": "PriorReply 基准连接访谈续写评分、说话人匹配和答案生成，OwnWords 在 456 人、12 组模型-设置比较中均提高平均续写分数。在 48 个问题、六个小模型上，完整历史较仅问题在 270/288 次比较中提高记录回答的对数分数。在 46 对回答相同问题的受访者中，OwnWords 正确匹配双方 78.6%，高于完整历史 76.4% 与 selection 68.5%。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "AI 访谈"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "0d51a99c0bdec609",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.35426",
+      "title": "linkageaudit: Sampling-based audits of linked data for statistical analysis in R",
+      "titleZh": "linkageaudit：在 R 中对用于统计分析的关联数据进行抽样审计",
+      "summaryZh": "R 包 linkageaudit 通过从源名册抽取含未匹配记录的概率样本并独立核验，为完整核验队列的统计量给出区间。在 1,613 项英国采购授标中，严格规则在已提议关联中的精确率为 99%，关联组差值核验前为 -0.354 个百分点、核验后为 +0.915 个百分点。在 1,400 次定向检查中，100 次重放有 94 次经完整复核确认正差异；两项分析复用结果中位节省 185 次独立检查。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2595,6 +2667,31 @@
       "relation": null
     },
     {
+      "id": "6c373e7554694d3a",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.31594",
+      "title": "How addictive are Short-form Videos? Simulating Users to Study Addiction Risk And Identify Addictive Content at Scale",
+      "titleZh": "短视频成瘾有多强？用 LLM 社交媒体智能体模拟用户研究成瘾风险并识别成瘾内容",
+      "summaryZh": "研究团队基于 LLM 构建模拟短视频与长视频用户的社交媒体智能体，并在 5,000 个智能体上施测 Short Video Addiction Scale（SVAS）。其生成回答与真实用户对社交媒体内容的反应无法区分，且短视频用户的成瘾相关倾向明显更高。团队还开发出可靠、自动识别成瘾相关特征短视频的方法，为从用户与内容两端规模化研究问题性短视频使用提供框架。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "Agent"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "f570d4b699b433f1",
       "sourceId": "ur-ai-papers",
       "sourceName": "arXiv",
@@ -2966,6 +3063,30 @@
       "itemType": null,
       "publishedAt": "2026-11-10T15:33:09+00:00",
       "discoveredAt": "2026-11-10T21:40:45.145663+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "8980d6fd19518175",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.34965",
+      "title": "longanon: Statistical Analysis of Disclosure-Controlled Longitudinal Data Releases in R",
+      "titleZh": "longanon：在 R 中统计分析披露受控的纵向数据发布",
+      "summaryZh": "R 包 longanon 可构建披露受控的纵向数据候选发布，在指定匹配假设下统计兼容历史并计算统计量或界值。在 948 条零售账户历史中，30 天区间确定 8 项时间与顺序统计量中的 6 项；双已知时间事件探针在 785 个合格账户中无唯一匹配，加入精确发票数后为 46 个。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "伦理/隐私"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-22T05:00:00+00:00",
+      "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -1,0 +1,25 @@
+{
+  "id": "e92013e5cb2b98e6",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2609.33321",
+  "title": "PriorReply: When Does Interview History Help Predict What Someone Will Say?",
+  "titleZh": "PriorReply：访谈历史何时有助于预测下一回答？",
+  "summaryZh": "PriorReply 基准连接访谈续写评分、说话人匹配和答案生成，OwnWords 在 456 人、12 组模型-设置比较中均提高平均续写分数。在 48 个问题、六个小模型上，完整历史较仅问题在 270/288 次比较中提高记录回答的对数分数。在 46 对回答相同问题的受访者中，OwnWords 正确匹配双方 78.6%，高于完整历史 76.4% 与 selection 68.5%。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "AI 访谈"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-22T05:00:00+00:00",
+  "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
