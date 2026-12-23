@@ -1,0 +1,28 @@
+{
+  "id": "6468e8ca3b07762d",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/ai-platforms-training-customer-data/",
+  "title": "Which AI Platforms Don’t Train on Your Data?",
+  "titleZh": "哪些 AI 平台不用客户数据训练模型：OpenAI、Anthropic、Google 与 Perplexity 条款对照",
+  "summaryZh": "Listen Labs 撰文对比 OpenAI、Anthropic、Google 与 Perplexity 的客户数据使用条款，指出消费与免费层级常默认把内容用于训练，商业、企业与 API 层级一般排除训练。文章指出，即便供应商承诺不训练，数据仍可能被留存、用于模型改进、人工审阅或安全监控，需要逐项确认。文中提到 Anthropic 于 2026 年 6 月生效的 covered-model policy 要求对 Mythos-class 模型与 Claude Opus 5.6 保留提示词与输出 30 天，并附上一份供应商数据条款核验清单。",
+  "reason": "原文把免训练承诺拆成训练、模型改进、留存与人工审阅四项逐一核对，并给出可迁移的供应商核验清单。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "研究伦理",
+    "AI 访谈"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-23T05:11:55+00:00",
+  "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

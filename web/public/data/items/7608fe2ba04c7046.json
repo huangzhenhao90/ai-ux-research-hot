@@ -1,0 +1,28 @@
+{
+  "id": "7608fe2ba04c7046",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/brand-tracking-trends-vs-noise/",
+  "title": "How to Tell a Real Brand Trend From Sample Noise",
+  "titleZh": "Listen Labs 讲解如何区分真实品牌趋势与样本噪声",
+  "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文给出一套排查顺序，用于判断品牌追踪中相邻波次的变化是真实趋势还是样本噪声。文章指出应检验两波之间差值的置信区间而非各波自身的误差范围，并以 22% 与 16% 的假设比例为例，两者各自的 90% 区间略有重叠，但差值区间为 1 至 11 个百分点且不包含零。文中还引用一个虚构服务品牌的案例，其信任度从 40% 升至 55%，同期客户占比从 50% 升至 75%，在固定的 50/50 构成下信任度仍为 40%。",
+  "reason": "原文把波次间差值的置信区间、有效样本量与样本构成漂移串成一套排查顺序，可用于复核品牌追踪的波次波动。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "问卷/定量",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-23T05:13:16+00:00",
+  "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

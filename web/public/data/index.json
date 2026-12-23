@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T00:12:07.257996+00:00",
+  "generatedAt": "2026-12-23T11:13:40.733457+00:00",
   "counts": {
-    "public": 732,
-    "selected": 141,
+    "public": 738,
+    "selected": 142,
     "months": 27,
     "categories": 6,
     "topics": 24,
-    "searchIndex": 717
+    "searchIndex": 723
   },
   "months": [
     "2026-12",
@@ -38,6 +38,7 @@
     "2020-07"
   ],
   "latestDays": [
+    "2026-12-23",
     "2026-12-22"
   ]
 }

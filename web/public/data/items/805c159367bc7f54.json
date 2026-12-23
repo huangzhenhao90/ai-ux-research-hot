@@ -1,0 +1,30 @@
+{
+  "id": "805c159367bc7f54",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/wave-over-wave-brand-tracking/",
+  "title": "How to Build a Wave-Over-Wave Brand Tracking Report",
+  "titleZh": "Listen Labs 如何搭建跨波次品牌追踪报告",
+  "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文讲清跨波次品牌追踪报告的搭建方法，把报告分为高管摘要、漏斗与 KPI 趋势、竞品对标、属性变化、人群深挖与方法附录六部分。文中指出 KPI 变动应按两波次抽样阈值判断显著性，每波 200 人时约需 9.8 个点、每波 1,000 人时约需 4.4 个点才能越过 95% 置信阈值，每个被标记的变动都该配上可追溯的主题量化、原话与片段。Listen Labs Pulse 按周、月或季度重复同一研究，并在同一波次用 AI 主持的开放题补充变动原因。",
+  "reason": "原文给出跨波次品牌追踪报告的六个章节与显著性门槛，可直接迁移到既有追踪问卷流程。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "问卷/定量",
+    "文本分析/VOC",
+    "Qualtrics"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-23T05:13:24+00:00",
+  "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

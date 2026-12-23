@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:12:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:13:40 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>哪些 AI 平台不用客户数据训练模型：OpenAI、Anthropic、Google 与 Perplexity 条款对照</title>
+      <link>https://listenlabs.com/articles/ai-platforms-training-customer-data/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/ai-platforms-training-customer-data/</guid>
+      <pubDate>Wed, 23 Dec 2026 05:11:55 GMT</pubDate>
+      <description>Listen Labs 撰文对比 OpenAI、Anthropic、Google 与 Perplexity 的客户数据使用条款，指出消费与免费层级常默认把内容用于训练，商业、企业与 API 层级一般排除训练。文章指出，即便供应商承诺不训练，数据仍可能被留存、用于模型改进、人工审阅或安全监控，需要逐项确认。文中提到 Anthropic 于 2026 年 6 月生效的 covered-model policy 要求对 Mythos-class 模型与 Claude Opus 5.6 保留提示词与输出 30 天，并附上一份供应商数据条款核验清单。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>Listen Labs 如何把 choice-based conjoint 与 AI 追问结合</title>
       <link>https://listenlabs.com/articles/conjoint-ai-follow-up-questions/</link>
@@ -448,15 +457,6 @@
       <description>NN/g 发文讨论 AI 智能体写出更多代码后 UXR 如何调整研究方式。文章提出研究可明确每次发布要测量什么，以及能帮助团队发现什么，并以摄影从胶片到数字的转变类比成本降低后学习更多发生在拍摄之后。</description>
       <category>Nielsen Norman Group</category>
       <category>opinion</category>
-    </item>
-    <item>
-      <title>没有研究团队时如何用七项测试验证产品概念</title>
-      <link>https://listenlabs.com/articles/validate-product-concept-without-team/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/validate-product-concept-without-team/</guid>
-      <pubDate>Fri, 13 Nov 2026 05:00:23 GMT</pubDate>
-      <description>Listen Labs 增长负责人 Anish Rao 撰文给出在没有研究团队时验证产品概念的七项测试序列，按成本与证据强度从低到高排列。前四项几乎不需预算并可在两天内完成，后三项只在早期信号支持时追加投入；文中为过去行为访谈、堆叠排序问卷、假门落地页、预售或定金、可点击原型、绿野仙踪礼宾测试和规模化真实客户访谈列出脚本与决策规则。文章同时称 Listen Labs 可在 24 小时内完成招募、主持与分析。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
     </item>
   </channel>
 </rss>

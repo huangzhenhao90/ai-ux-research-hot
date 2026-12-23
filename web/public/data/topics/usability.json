@@ -3,7 +3,7 @@
   "name": "可用性测试",
   "group": "field",
   "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-  "count": 42,
+  "count": 43,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -436,6 +436,33 @@
       "status": "listed",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "58f20e03e290bb76",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/user-testing-metrics-to-track/",
+      "title": "Usability Testing Metrics That Drive Better UX Decisions",
+      "titleZh": "Listen Labs 详解可用性测试的五类核心指标与计算口径",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 拆解可用性测试应追踪的五类核心指标及其计算口径。文章以 ISO 9241-11 的有效性、效率与满意度为框架，给出任务成功率、任务用时、错误率、放弃率与效率的定义与算法，并说明 SEQ、CSAT、CES、SUS 四种量表各自对应的决策场景。文中援引 Berger 等人 2026 年覆盖 26 年医疗可用性文献的范围综述，指出 SUS 可整体评估并提示问题，但无法定位原因。",
+      "reason": "文章把任务成功率、错误率、用时等行为指标与 ISO 9241-11 框架对应，可用于设计可用性测试的度量方案。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-23T05:11:47+00:00",
+      "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "2a35eed0a8746362",

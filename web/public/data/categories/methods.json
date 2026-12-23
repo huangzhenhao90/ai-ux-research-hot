@@ -3,7 +3,7 @@
   "label": "方法",
   "section": "方法与实践",
   "commentary": true,
-  "count": 282,
+  "count": 287,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -579,6 +579,33 @@
       "relation": "different"
     },
     {
+      "id": "6468e8ca3b07762d",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-platforms-training-customer-data/",
+      "title": "Which AI Platforms Don’t Train on Your Data?",
+      "titleZh": "哪些 AI 平台不用客户数据训练模型：OpenAI、Anthropic、Google 与 Perplexity 条款对照",
+      "summaryZh": "Listen Labs 撰文对比 OpenAI、Anthropic、Google 与 Perplexity 的客户数据使用条款，指出消费与免费层级常默认把内容用于训练，商业、企业与 API 层级一般排除训练。文章指出，即便供应商承诺不训练，数据仍可能被留存、用于模型改进、人工审阅或安全监控，需要逐项确认。文中提到 Anthropic 于 2026 年 6 月生效的 covered-model policy 要求对 Mythos-class 模型与 Claude Opus 5.6 保留提示词与输出 30 天，并附上一份供应商数据条款核验清单。",
+      "reason": "原文把免训练承诺拆成训练、模型改进、留存与人工审阅四项逐一核对，并给出可迁移的供应商核验清单。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "研究伦理",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-23T05:11:55+00:00",
+      "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "df5fef817f85e317",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -984,6 +1011,35 @@
       "relation": null
     },
     {
+      "id": "805c159367bc7f54",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/wave-over-wave-brand-tracking/",
+      "title": "How to Build a Wave-Over-Wave Brand Tracking Report",
+      "titleZh": "Listen Labs 如何搭建跨波次品牌追踪报告",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文讲清跨波次品牌追踪报告的搭建方法，把报告分为高管摘要、漏斗与 KPI 趋势、竞品对标、属性变化、人群深挖与方法附录六部分。文中指出 KPI 变动应按两波次抽样阈值判断显著性，每波 200 人时约需 9.8 个点、每波 1,000 人时约需 4.4 个点才能越过 95% 置信阈值，每个被标记的变动都该配上可追溯的主题量化、原话与片段。Listen Labs Pulse 按周、月或季度重复同一研究，并在同一波次用 AI 主持的开放题补充变动原因。",
+      "reason": "原文给出跨波次品牌追踪报告的六个章节与显著性门槛，可直接迁移到既有追踪问卷流程。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "文本分析/VOC",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-23T05:13:24+00:00",
+      "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "d2982bab95f7f0d3",
       "sourceId": "nngroup",
       "sourceName": "Nielsen Norman Group",
@@ -1006,6 +1062,33 @@
       "publishedAt": "2026-12-04T18:00:00+00:00",
       "discoveredAt": "2026-12-05T06:27:36.493051+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "7608fe2ba04c7046",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-tracking-trends-vs-noise/",
+      "title": "How to Tell a Real Brand Trend From Sample Noise",
+      "titleZh": "Listen Labs 讲解如何区分真实品牌趋势与样本噪声",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文给出一套排查顺序，用于判断品牌追踪中相邻波次的变化是真实趋势还是样本噪声。文章指出应检验两波之间差值的置信区间而非各波自身的误差范围，并以 22% 与 16% 的假设比例为例，两者各自的 90% 区间略有重叠，但差值区间为 1 至 11 个百分点且不包含零。文中还引用一个虚构服务品牌的案例，其信任度从 40% 升至 55%，同期客户占比从 50% 升至 75%，在固定的 50/50 构成下信任度仍为 40%。",
+      "reason": "原文把波次间差值的置信区间、有效样本量与样本构成漂移串成一套排查顺序，可用于复核品牌追踪的波次波动。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-23T05:13:16+00:00",
+      "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },
@@ -1298,6 +1381,33 @@
       "status": "selected",
       "dupOf": null,
       "relation": null
+    },
+    {
+      "id": "58f20e03e290bb76",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/user-testing-metrics-to-track/",
+      "title": "Usability Testing Metrics That Drive Better UX Decisions",
+      "titleZh": "Listen Labs 详解可用性测试的五类核心指标与计算口径",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 拆解可用性测试应追踪的五类核心指标及其计算口径。文章以 ISO 9241-11 的有效性、效率与满意度为框架，给出任务成功率、任务用时、错误率、放弃率与效率的定义与算法，并说明 SEQ、CSAT、CES、SUS 四种量表各自对应的决策场景。文中援引 Berger 等人 2026 年覆盖 26 年医疗可用性文献的范围综述，指出 SUS 可整体评估并提示问题，但无法定位原因。",
+      "reason": "文章把任务成功率、错误率、用时等行为指标与 ISO 9241-11 框架对应，可用于设计可用性测试的度量方案。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-23T05:11:47+00:00",
+      "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "61cfecfa475b9bad",
@@ -7636,6 +7746,35 @@
       "itemType": null,
       "publishedAt": "2025-06-10T17:33:58+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "fa29f5beca5a6797",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/low-brand-awareness-effects-loyalty/",
+      "title": "How Low Brand Awareness Hurts Customer Loyalty",
+      "titleZh": "Listen Labs 解析低品牌认知度如何削弱客户忠诚度",
+      "summaryZh": "Listen Labs 解析低品牌认知度如何削弱客户忠诚度，指出其从被排除在考虑范围、信任下降，到价格敏感上升，逐级传导。文中引用的复制研究显示，173 名学生参加 5 次选择试验，其中 85.5% 在首次选择中选了熟悉品牌；Kantar 2024 年分析覆盖 54 个市场、逾 21,000 个品牌。Listen Labs 称，其 AI 主持访谈与 Research Agent 可查明买家考虑或忽略品牌的原因，最快不到 24 小时交付，成本为传统研究的三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-23T05:12:03+00:00",
+      "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

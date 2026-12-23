@@ -3,7 +3,7 @@
   "name": "论文",
   "group": "genre",
   "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-  "count": 147,
+  "count": 148,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -1339,6 +1339,31 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:00:00+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "4c528a58c9ca63b5",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.36546v1",
+      "title": "硅基采样对外貌相关回应的回避及回应多样性降低：三种LLM与日本大学生的比较",
+      "titleZh": "硅基采样对比日本大学生：三种 LLM 在外貌相关回应上更回避、多样性更低",
+      "summaryZh": "一项研究将三种 LLM 与日本大学生进行比较，发现硅基采样在外貌相关回应上表现出更多回避，回应多样性也更低。该研究以真人问卷为对照，考察 LLM 合成受访者在外貌相关话题上的偏差与多样性。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

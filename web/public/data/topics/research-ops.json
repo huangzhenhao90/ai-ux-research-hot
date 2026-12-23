@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 142,
+  "count": 143,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -3919,6 +3919,35 @@
       "itemType": null,
       "publishedAt": "2026-11-21T05:01:25+00:00",
       "discoveredAt": "2026-11-21T12:12:57.608845+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "fa29f5beca5a6797",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/low-brand-awareness-effects-loyalty/",
+      "title": "How Low Brand Awareness Hurts Customer Loyalty",
+      "titleZh": "Listen Labs 解析低品牌认知度如何削弱客户忠诚度",
+      "summaryZh": "Listen Labs 解析低品牌认知度如何削弱客户忠诚度，指出其从被排除在考虑范围、信任下降，到价格敏感上升，逐级传导。文中引用的复制研究显示，173 名学生参加 5 次选择试验，其中 85.5% 在首次选择中选了熟悉品牌；Kantar 2024 年分析覆盖 54 个市场、逾 21,000 个品牌。Listen Labs 称，其 AI 主持访谈与 Research Agent 可查明买家考虑或忽略品牌的原因，最快不到 24 小时交付，成本为传统研究的三分之一。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "AI 访谈",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-23T05:12:03+00:00",
+      "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

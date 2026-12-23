@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:12:07.257996+00:00",
+  "generatedAt": "2026-12-23T11:13:40.733457+00:00",
   "groups": [
     {
       "key": "company",
@@ -23,7 +23,7 @@
       "name": "Qualtrics",
       "group": "company",
       "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-      "count": 56
+      "count": 57
     },
     {
       "slug": "dovetail",
@@ -79,7 +79,7 @@
       "name": "Listen Labs",
       "group": "company",
       "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-      "count": 298
+      "count": 303
     },
     {
       "slug": "dscout",
@@ -93,21 +93,21 @@
       "name": "AI 访谈",
       "group": "field",
       "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-      "count": 186
+      "count": 188
     },
     {
       "slug": "synthetic-users",
       "name": "合成用户",
       "group": "field",
       "definition": "合成受访者、虚拟用户与数字孪生在研究中的用法与效度争论。",
-      "count": 136
+      "count": 137
     },
     {
       "slug": "survey",
       "name": "问卷与定量",
       "group": "field",
       "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-      "count": 169
+      "count": 174
     },
     {
       "slug": "qual-analysis",
@@ -121,28 +121,28 @@
       "name": "文本分析 / VOC",
       "group": "field",
       "definition": "用 AI 分析用户反馈、评论、开放题与客服文本。",
-      "count": 33
+      "count": 34
     },
     {
       "slug": "usability",
       "name": "可用性测试",
       "group": "field",
       "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-      "count": 42
+      "count": 43
     },
     {
       "slug": "research-ops",
       "name": "洞察库与 ResearchOps",
       "group": "field",
       "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-      "count": 142
+      "count": 143
     },
     {
       "slug": "ethics",
       "name": "研究伦理",
       "group": "field",
       "definition": "合成用户与 AI 研究的知情同意、隐私、偏见与合规争议。",
-      "count": 23
+      "count": 24
     },
     {
       "slug": "careers",
@@ -156,14 +156,14 @@
       "name": "论文",
       "group": "genre",
       "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-      "count": 147
+      "count": 148
     },
     {
       "slug": "methods",
       "name": "方法",
       "group": "genre",
       "definition": "能照着做的研究流程、模板与质检办法。",
-      "count": 285
+      "count": 290
     },
     {
       "slug": "prompts",
