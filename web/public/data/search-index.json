@@ -1,5 +1,5 @@
 {
-  "count": 723,
+  "count": 724,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -10558,6 +10558,23 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "b178a60de37cf3af",
+      "title": "Expert Human Data: When You Need Specialists Instead of General Populations",
+      "titleZh": "Dynata 解析：AI 评测与训练数据何时需要专家而非普通样本",
+      "summaryZh": "Dynata 围绕其样本库中的消费者与商业专业人士样本，解答 AI 评测与训练数据何时需要领域专家而非普通人群。文章讨论如何按需使用专家以控制成本，并坦言临床、法律等场景并非 Dynata 的适用范围。",
+      "tags": [
+        "方法/实践",
+        "招募/样本"
+      ],
+      "entities": [
+        "dynata"
+      ],
+      "category": "methods",
+      "sourceName": "Dynata",
+      "url": "https://www.dynata.com/why-dynata/resources/blog/expert-human-data-when-you-need-specialists-instead-of-general-populations/",
+      "publishedAt": "2026-12-23T16:58:23+00:00"
     },
     {
       "id": "04c93a23f50e9610",

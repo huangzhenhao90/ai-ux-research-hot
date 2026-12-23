@@ -3,7 +3,7 @@
   "label": "方法",
   "section": "方法与实践",
   "commentary": true,
-  "count": 287,
+  "count": 288,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -7245,6 +7245,32 @@
       "itemType": null,
       "publishedAt": "2026-11-14T05:06:31+00:00",
       "discoveredAt": "2026-11-14T11:15:08.397838+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "b178a60de37cf3af",
+      "sourceId": "dynata",
+      "sourceName": "Dynata",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.dynata.com/why-dynata/resources/blog/expert-human-data-when-you-need-specialists-instead-of-general-populations/",
+      "title": "Expert Human Data: When You Need Specialists Instead of General Populations",
+      "titleZh": "Dynata 解析：AI 评测与训练数据何时需要专家而非普通样本",
+      "summaryZh": "Dynata 围绕其样本库中的消费者与商业专业人士样本，解答 AI 评测与训练数据何时需要领域专家而非普通人群。文章讨论如何按需使用专家以控制成本，并坦言临床、法律等场景并非 Dynata 的适用范围。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本"
+      ],
+      "entities": [
+        "dynata"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-23T16:58:23+00:00",
+      "discoveredAt": "2026-12-23T18:45:12.990788+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
