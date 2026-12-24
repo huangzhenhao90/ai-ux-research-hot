@@ -1,0 +1,27 @@
+{
+  "id": "1c7b357e79fffbe2",
+  "sourceId": "dynata",
+  "sourceName": "Dynata",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.dynata.com/why-dynata/resources/blog/feasibility-incidence-rate-and-sample-size-a-plain-english-guide/",
+  "title": "Feasibility, Incidence Rate, and Sample Size: A Plain-English Guide",
+  "titleZh": "Dynata 通俗指南：可行性、发生率与样本量",
+  "summaryZh": "Dynata 用一份通俗指南解释样本请求中的可行性、发生率与样本量如何决定项目所需的完成样本量。Dynata 收到的几乎每个样本请求都以这两类问题开场，因为完成数和合格人群占比决定了项目需要什么。指南还指出，若项目是定性访谈，文中公式并不适用。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "招募/样本"
+  ],
+  "entities": [
+    "dynata"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-23T19:00:26+00:00",
+  "discoveredAt": "2026-12-23T23:58:44.944594+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}
