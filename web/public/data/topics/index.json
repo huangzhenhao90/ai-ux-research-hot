@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:28:31.177865+00:00",
+  "generatedAt": "2026-12-24T21:04:54.556636+00:00",
   "groups": [
     {
       "key": "company",
@@ -107,7 +107,7 @@
       "name": "问卷与定量",
       "group": "field",
       "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-      "count": 178
+      "count": 179
     },
     {
       "slug": "qual-analysis",
@@ -135,7 +135,7 @@
       "name": "洞察库与 ResearchOps",
       "group": "field",
       "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-      "count": 149
+      "count": 152
     },
     {
       "slug": "ethics",
@@ -163,14 +163,14 @@
       "name": "方法",
       "group": "genre",
       "definition": "能照着做的研究流程、模板与质检办法。",
-      "count": 299
+      "count": 302
     },
     {
       "slug": "prompts",
       "name": "提示词与模板",
       "group": "genre",
       "definition": "可直接复用的研究用提示词与模板。",
-      "count": 7
+      "count": 8
     },
     {
       "slug": "cases",

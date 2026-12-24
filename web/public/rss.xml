@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:28:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:04:54 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>如何选择研究平台：12 条评估标准</title>
+      <link>https://www.dynata.com/why-dynata/resources/blog/how-to-choose-a-research-platform-12-criteria/</link>
+      <guid isPermaLink="true">https://www.dynata.com/why-dynata/resources/blog/how-to-choose-a-research-platform-12-criteria/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:13:34 GMT</pubDate>
+      <description>给出选择研究平台的 12 条评估标准，建议先判断研究适合自服务、托管服务还是样本市场模式，再用同一套标准对候选平台逐项打分。文章提出向每个平台发送相同的问题进行比对，并强调数据质量需要重点核查。其引用 2020 年 Pew Research Center 的研究，指出广泛使用的 opt-in 样本来源中约有 4% 到 7% 的虚假受访者</description>
+      <category>Dynata</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>Listen Labs 如何减少产品测试中的受访者缺席</title>
       <link>https://listenlabs.com/articles/reduce-product-testing-no-shows/</link>
@@ -448,15 +457,6 @@
       <description>Jakob Nielsen 在最新一期 UX Roundup 中解读 AutoAnalysis 对 420 项研究的元分析，认为人机协作未产生协同增益。该分析由哈佛商学院 Michelle Vaccaro 与 MIT 合著者完成，合并 1,955 个效应量，其中仅 171 个同时单独测量了 AI；AI 在这一对一对决中胜出 68%，人机团队平均不敌表现更强的单独一方。研究中 AI agents 筛选 15,495 条记录、审阅 2,403 篇论文后筛出 420 项合格研究，结果在 auto-analysis.dev 按月更新。</description>
       <category>Jakob Nielsen on UX</category>
       <category>opinion</category>
-    </item>
-    <item>
-      <title>研究审计 LLM 合成受访者的人口统计信息披露</title>
-      <link>https://arxiv.org/abs/2611.20606v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.20606v1</guid>
-      <pubDate>Sun, 15 Nov 2026 16:00:00 GMT</pubDate>
-      <description>一项研究审计了 LLM 代替真实受访者回答调查时的人口统计信息披露，发现受访者档案对个体预测的增益有限。群体估计的收益多可由普查数据或合成角色替代。群体比较虽依赖受访者档案，却更多受人口标签驱动，并抹平真实群体差异。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
     </item>
   </channel>
 </rss>

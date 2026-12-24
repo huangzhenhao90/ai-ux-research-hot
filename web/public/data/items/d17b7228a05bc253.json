@@ -1,0 +1,28 @@
+{
+  "id": "d17b7228a05bc253",
+  "sourceId": "dynata",
+  "sourceName": "Dynata",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://www.dynata.com/why-dynata/resources/blog/how-to-choose-a-research-platform-12-criteria/",
+  "title": "How to Choose a Research Platform: 12 Criteria",
+  "titleZh": "如何选择研究平台：12 条评估标准",
+  "summaryZh": "给出选择研究平台的 12 条评估标准，建议先判断研究适合自服务、托管服务还是样本市场模式，再用同一套标准对候选平台逐项打分。文章提出向每个平台发送相同的问题进行比对，并强调数据质量需要重点核查。其引用 2020 年 Pew Research Center 的研究，指出广泛使用的 opt-in 样本来源中约有 4% 到 7% 的虚假受访者",
+  "reason": "同一套 12 条标准可用于横向比对候选平台，其中数据质量一项还附有 2020 年 Pew 研究给出的虚假受访者比例。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "招募/样本"
+  ],
+  "entities": [
+    "dynata"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-24T16:13:34+00:00",
+  "discoveredAt": "2026-12-24T21:04:54.556636+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

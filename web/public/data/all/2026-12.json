@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 198,
+  "count": 201,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -1531,6 +1531,33 @@
       "relation": null
     },
     {
+      "id": "d17b7228a05bc253",
+      "sourceId": "dynata",
+      "sourceName": "Dynata",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.dynata.com/why-dynata/resources/blog/how-to-choose-a-research-platform-12-criteria/",
+      "title": "How to Choose a Research Platform: 12 Criteria",
+      "titleZh": "如何选择研究平台：12 条评估标准",
+      "summaryZh": "给出选择研究平台的 12 条评估标准，建议先判断研究适合自服务、托管服务还是样本市场模式，再用同一套标准对候选平台逐项打分。文章提出向每个平台发送相同的问题进行比对，并强调数据质量需要重点核查。其引用 2020 年 Pew Research Center 的研究，指出广泛使用的 opt-in 样本来源中约有 4% 到 7% 的虚假受访者",
+      "reason": "同一套 12 条标准可用于横向比对候选平台，其中数据质量一项还附有 2020 年 Pew 研究给出的虚假受访者比例。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "招募/样本"
+      ],
+      "entities": [
+        "dynata"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-24T16:13:34+00:00",
+      "discoveredAt": "2026-12-24T21:04:54.556636+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "3b071c3239783b49",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2008,6 +2035,33 @@
       "itemType": null,
       "publishedAt": "2026-12-16T05:03:24+00:00",
       "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "6dc102e11c59e141",
+      "sourceId": "dynata",
+      "sourceName": "Dynata",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.dynata.com/why-dynata/resources/blog/how-to-choose-a-sample-provider-rfp-questions-to-ask/",
+      "title": "How to Choose a Sample Provider: RFP Questions to Ask",
+      "titleZh": "：如何选择 B2B 样本供应商，RFP 该问哪些问题",
+      "summaryZh": "选择 B2B 样本供应商时，应向所有供应商发出同一套 RFP 问题，覆盖样本来源、欺诈检查、可行性、合规与价格，并对书面回答逐项打分。 指出 B2B 研究普遍面临低发生率、小众角色和更长的招募周期，因此要给所有供应商相同的规格说明，包括告知问卷长度等细节",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "提示词/模板"
+      ],
+      "entities": [
+        "dynata"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-24T16:29:44+00:00",
+      "discoveredAt": "2026-12-24T21:04:54.556636+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -3148,6 +3202,33 @@
       "itemType": null,
       "publishedAt": "2026-12-03T05:10:33+00:00",
       "discoveredAt": "2026-12-03T17:55:23.190829+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "0543f5830539638e",
+      "sourceId": "dynata",
+      "sourceName": "Dynata",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://www.dynata.com/why-dynata/resources/blog/panel-provider-vs-diy-survey-platform-which-do-you-need/",
+      "title": "Panel Provider vs. DIY Survey Platform: Which Do You Need?",
+      "titleZh": "：样本库服务商 vs. DIY 调研平台，你需要哪一种？",
+      "summaryZh": "所需人群已在自有名单且研究较简单时，应选 DIY 调研平台；需要触达自己无法接触到的人时，则应选样本库服务商。DIY 调研平台是团队自行运营问卷、时间安排和数据的软件，受众与质量把控都由团队自己负责",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "招募/样本"
+      ],
+      "entities": [
+        "dynata"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-24T15:57:49+00:00",
+      "discoveredAt": "2026-12-24T21:04:54.556636+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
