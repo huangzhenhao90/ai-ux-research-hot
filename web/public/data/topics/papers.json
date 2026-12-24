@@ -3,7 +3,7 @@
   "name": "论文",
   "group": "genre",
   "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-  "count": 148,
+  "count": 152,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -107,6 +107,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "same"
+    },
+    {
+      "id": "2cd4f7150ae6376b",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.39256",
+      "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
+      "titleZh": "基于 27 个公开数据集，研究提出 LLM 人设用于自动评估的 11 条设计准则",
+      "summaryZh": "研究者分析 27 个公开数据集，考察 LLM persona 在以人为本评估任务（如用户体验与无障碍评估）中的用法，并汇总出 11 条设计准则。结果显示 persona 有助于发现特定用户的问题，但也可能增加误报；个人评分历史能提升预测准确度，却没有改善条目排序的一致性；在同一问题上使用多个不同 persona 提示，与只提示一次相比额外预测价值有限。准则的交互版本见 https://llm-persona.github.io/。",
+      "reason": "基于 27 个公开数据集的实验，论文给出 11 条 LLM persona 提示设计准则，涉及何时使用人设提示与如何利用个人评分历史。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "可用性测试"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T15:28:31.177865+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "1dcf3578a582d301",
@@ -1999,6 +2024,30 @@
       "relation": null
     },
     {
+      "id": "0818757684386136",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.38000",
+      "title": "Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI",
+      "titleZh": "让共创可观察：CHI 202 篇生成式 AI 创意支持工具评估中的主张与证据映射",
+      "summaryZh": "一项范围综述追踪 202 篇 CHI 论文的 1,741 条主张及其证据，将生成式 AI 创意支持工具评估分为系统可供性、互动动态和共创收益三大主题共 12 个维度。88% 的主张直接对应证据，但对应范围狭窄，许多只声称参与者感知，长期效果很少得到后续证据支持。研究据此提出以主张为单位的研究设计与评估工作流程，用于判断哪些发现可比较。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T15:28:31.177865+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "42c4d6c67bb7d08c",
       "sourceId": "arxiv-cs-hc",
       "sourceName": "arXiv cs.HC",
@@ -2742,6 +2791,30 @@
       "relation": null
     },
     {
+      "id": "2957d674fdee2a12",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.38107",
+      "title": "Pursuing the Substance of Rigor: On Replicability, Reproducibility, and the Empirical Foundations of Visualization Research",
+      "titleZh": "追求严谨的实质：可视化研究的可复现性、可重复性与实证基础",
+      "summaryZh": "一项访谈 28 位资深可视化研究者的研究，考察可复现性、可重复性及其对可视化研究严谨实证基础的作用。受访专家认同二者重要性，但在如何使其可操作上分歧显著，对其角色和重要性的看法也不一致。作者主张以论文写作中的彻底坦诚等实践追求严谨实质，而非为复制而复制，并呼吁在复制与开放实践的最佳实践中承认认识论多元主义。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T15:28:31.177865+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "2414d3359c0441c2",
       "sourceId": "prodege",
       "sourceName": "Prodege",
@@ -3465,6 +3538,31 @@
       "itemType": null,
       "publishedAt": "2026-11-30T00:00:00+00:00",
       "discoveredAt": "2026-11-30T20:53:49.388037+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "87f835027a0e1b15",
+      "sourceId": "arxiv-cs-hc",
+      "sourceName": "arXiv cs.HC",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.39165",
+      "title": "The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence",
+      "titleZh": "可穿戴设备作为 N-of-1 试验的一部分：测量误差、反馈与智能体 AI 的作用",
+      "summaryZh": "一篇 arXiv 论文提出，在 N-of-1 试验中可穿戴设备应被视为试验的一部分，而非误差恒定的固定标尺。其测量误差可能因人、干预和测量条件而异，且读数会反过来改变佩戴者行为，从而偏倚治疗效果估计。论文讨论智能体 AI 可在试验前设定的规则内收集情境、判断何时提问并报告读数及其不确定性，但尚需真实试验验证。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "行为数据",
+        "Agent"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-24T05:00:00+00:00",
+      "discoveredAt": "2026-12-24T15:28:31.177865+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

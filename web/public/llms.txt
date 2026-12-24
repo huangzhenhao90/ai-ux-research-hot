@@ -16,6 +16,7 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 ## 最新精选
 
 - [Listen Labs 如何减少产品测试中的受访者缺席](https://listenlabs.com/articles/reduce-product-testing-no-shows/)：Listen Labs 增长负责人 Anish Rao 撰文讲解减少产品测试受访者缺席的做法，包括用目标完成场次除以 1 减预期缺席率来计算招募人数、四步确认序列以及覆盖近期行为、场次承诺和远程技术检查的三类筛选问题。文中引用供应商 Cl…（Listen Labs，2026-12-24）
+- [基于 27 个公开数据集，研究提出 LLM 人设用于自动评估的 11 条设计准则](https://arxiv.org/abs/2612.39256)：研究者分析 27 个公开数据集，考察 LLM persona 在以人为本评估任务（如用户体验与无障碍评估）中的用法，并汇总出 11 条设计准则。结果显示 persona 有助于发现特定用户的问题，但也可能增加误报；个人评分历史能提升预测准…（arXiv cs.HC，2026-12-24）
 - [哪些 AI 平台不用客户数据训练模型：OpenAI、Anthropic、Google 与 Perplexity 条款对照](https://listenlabs.com/articles/ai-platforms-training-customer-data/)：Listen Labs 撰文对比 OpenAI、Anthropic、Google 与 Perplexity 的客户数据使用条款，指出消费与免费层级常默认把内容用于训练，商业、企业与 API 层级一般排除训练。文章指出，即便供应商承诺不训练…（Listen Labs，2026-12-23）
 - [Listen Labs 如何把 choice-based conjoint 与 AI 追问结合](https://listenlabs.com/articles/conjoint-ai-follow-up-questions/)：Listen Labs 讲解在同一项研究中把 choice-based conjoint 与 AI 主持访谈结合的做法：先让受访者完成不被打断的选择任务，用来估计属性重要性、水平偏好和价格溢价；再由 AI 主持人在选择结束后追问受访者刚刚…（Listen Labs，2026-12-22）
 - [Jakob Nielsen UX Roundup：Anthropic 研究显示 AI 使用时长与幸福感无关，问卷措辞会翻转结论](https://jakobnielsenphd.substack.com/p/ux-roundup-20261218)：Jakob Nielsen 的 UX Roundup 汇总 Anthropic 对 2,192 名 Claude 用户的调查，发现 AI 使用时长与四项福祉得分几乎没有关联，而使用的意图性相关最强（自我认知 r=0.36、人际关系 r=0…（Jakob Nielsen on UX，2026-12-18）
@@ -44,6 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [研究用3036人信念网络检验五类LLM模拟，同号关联仅恢复28.6%—53.4%](https://arxiv.org/abs/2612.03791v1)：一项研究以World Values Survey第七波中国样本的3036名受访者和115项态度为基准，检验五类LLM按人口特征生成的硅基样本。所有模型均过度聚集、模块化更高，与人类网络的问卷域结构对齐更弱，仅恢复28.6%—53.4%的同…（ur-ai-papers（用户与交互 AI 论文库），2026-12-02）
 - [Listen Labs 面向独立创始人的 AI 客户研究分步指南](https://listenlabs.com/articles/ai-customer-research-without-team/)：Listen Labs 增长负责人 Anish Rao 发布分步指南，说明没有研究团队时如何把工单、通话记录、评论等真实客户信号交给 AI 处理。流程包括先收集原始材料再写提示词、用三段提示词做主题抽取与客户语言库、对所有竞品套用同一份清…（Listen Labs，2026-12-01）
 - [Listen Labs 如何用客户研究快速验证创业想法](https://listenlabs.com/articles/validate-startup-idea-market-research/)：Listen Labs 增长负责人 Anish Rao 撰文给出一套用客户研究快速验证创业想法的三步流程：先按“错了会怎样”排序假设，再用品类规模与竞品扫描排除弱想法，最后招募网络之外的陌生人做只问过去行为的访谈。文中附可复制的访谈脚本，…（Listen Labs，2026-11-28）
-- [一致性并非忠实性：将 VLM 角色作为合成视觉受众进行审计](https://arxiv.org/abs/2611.38245v1)：论文用真实评审者面板审计经人格化的 VLM 合成视觉受众，检验其与人评的一致是否等于忠实。Qwen2-VL 经统一校准后对照片和绘画评分，研究发现一致性可由校准、提示和群体偏差解释，去人格提示在照片上更准，群体差距多为偏移甚至反向。评论属…（ur-ai-papers（用户与交互 AI 论文库），2026-11-27）
 
-（更多 113 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 114 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

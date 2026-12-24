@@ -1,0 +1,25 @@
+{
+  "id": "2957d674fdee2a12",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.38107",
+  "title": "Pursuing the Substance of Rigor: On Replicability, Reproducibility, and the Empirical Foundations of Visualization Research",
+  "titleZh": "追求严谨的实质：可视化研究的可复现性、可重复性与实证基础",
+  "summaryZh": "一项访谈 28 位资深可视化研究者的研究，考察可复现性、可重复性及其对可视化研究严谨实证基础的作用。受访专家认同二者重要性，但在如何使其可操作上分歧显著，对其角色和重要性的看法也不一致。作者主张以论文写作中的彻底坦诚等实践追求严谨实质，而非为复制而复制，并呼吁在复制与开放实践的最佳实践中承认认识论多元主义。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-24T05:00:00+00:00",
+  "discoveredAt": "2026-12-24T15:28:31.177865+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

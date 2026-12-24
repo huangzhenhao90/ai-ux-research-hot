@@ -1,0 +1,25 @@
+{
+  "id": "0818757684386136",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.38000",
+  "title": "Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI",
+  "titleZh": "让共创可观察：CHI 202 篇生成式 AI 创意支持工具评估中的主张与证据映射",
+  "summaryZh": "一项范围综述追踪 202 篇 CHI 论文的 1,741 条主张及其证据，将生成式 AI 创意支持工具评估分为系统可供性、互动动态和共创收益三大主题共 12 个维度。88% 的主张直接对应证据，但对应范围狭窄，许多只声称参与者感知，长期效果很少得到后续证据支持。研究据此提出以主张为单位的研究设计与评估工作流程，用于判断哪些发现可比较。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-24T05:00:00+00:00",
+  "discoveredAt": "2026-12-24T15:28:31.177865+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

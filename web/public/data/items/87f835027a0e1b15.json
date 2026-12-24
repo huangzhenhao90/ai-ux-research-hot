@@ -1,0 +1,26 @@
+{
+  "id": "87f835027a0e1b15",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.39165",
+  "title": "The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence",
+  "titleZh": "可穿戴设备作为 N-of-1 试验的一部分：测量误差、反馈与智能体 AI 的作用",
+  "summaryZh": "一篇 arXiv 论文提出，在 N-of-1 试验中可穿戴设备应被视为试验的一部分，而非误差恒定的固定标尺。其测量误差可能因人、干预和测量条件而异，且读数会反过来改变佩戴者行为，从而偏倚治疗效果估计。论文讨论智能体 AI 可在试验前设定的规则内收集情境、判断何时提问并报告读数及其不确定性，但尚需真实试验验证。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "行为数据",
+    "Agent"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-24T05:00:00+00:00",
+  "discoveredAt": "2026-12-24T15:28:31.177865+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

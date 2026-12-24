@@ -5,7 +5,7 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:51:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:28:31 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
     <item>
@@ -16,6 +16,15 @@
       <description>Listen Labs 增长负责人 Anish Rao 撰文讲解减少产品测试受访者缺席的做法，包括用目标完成场次除以 1 减预期缺席率来计算招募人数、四步确认序列以及覆盖近期行为、场次承诺和远程技术检查的三类筛选问题。文中引用供应商 CleverX 的说法称三次接触的确认序列相比单一确认可将缺席率降低 30–50%，并注明这是供应商估计而非对照研究结果。跨 30 项研究、1,183 名参与者的数据得出研究者平均需多招募 19% 才能达到目标完成场次，Listen Labs 的 Recruitment check 会给出 Feasible 或 Managed recruit recommended。</description>
       <category>Listen Labs</category>
       <category>methods</category>
+    </item>
+    <item>
+      <title>基于 27 个公开数据集，研究提出 LLM 人设用于自动评估的 11 条设计准则</title>
+      <link>https://arxiv.org/abs/2612.39256</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39256</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 GMT</pubDate>
+      <description>研究者分析 27 个公开数据集，考察 LLM persona 在以人为本评估任务（如用户体验与无障碍评估）中的用法，并汇总出 11 条设计准则。结果显示 persona 有助于发现特定用户的问题，但也可能增加误报；个人评分历史能提升预测准确度，却没有改善条目排序的一致性；在同一问题上使用多个不同 persona 提示，与只提示一次相比额外预测价值有限。准则的交互版本见 https://llm-persona.github.io/。</description>
+      <category>arXiv cs.HC</category>
+      <category>research</category>
     </item>
     <item>
       <title>哪些 AI 平台不用客户数据训练模型：OpenAI、Anthropic、Google 与 Perplexity 条款对照</title>
@@ -448,15 +457,6 @@
       <description>一项研究审计了 LLM 代替真实受访者回答调查时的人口统计信息披露，发现受访者档案对个体预测的增益有限。群体估计的收益多可由普查数据或合成角色替代。群体比较虽依赖受访者档案，却更多受人口标签驱动，并抹平真实群体差异。</description>
       <category>ur-ai-papers（用户与交互 AI 论文库）</category>
       <category>research</category>
-    </item>
-    <item>
-      <title>如何开展食品饮料焦点小组：一份七步操作手册</title>
-      <link>https://listenlabs.com/articles/food-beverage-focus-groups-playbook/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/food-beverage-focus-groups-playbook/</guid>
-      <pubDate>Sat, 14 Nov 2026 05:17:57 GMT</pubDate>
-      <description>Listen Labs 发布一份食品饮料焦点小组操作手册，给出七步执行流程，并区分焦点小组、训练有素的感官 panel 与 CLT 各自适用的研究问题。手册要求使用随机三位数盲码、平衡上样顺序、清水或青苹果等清口物，并在讨论开始前完成独立评分，以规避从众压力与残留风味的 carry-over 效应。文中称传统 F&amp;B 焦点小组研究成本在 $50,000 以上、从启动到交付需数周，并介绍 Listen Labs 的 AI 主持 1:1 访谈覆盖 45+ 国家、24 小时内完成、成本约为传统研究的三分之一。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
     </item>
   </channel>
 </rss>

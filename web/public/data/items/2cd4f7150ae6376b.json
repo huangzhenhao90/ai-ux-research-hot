@@ -1,0 +1,26 @@
+{
+  "id": "2cd4f7150ae6376b",
+  "sourceId": "arxiv-cs-hc",
+  "sourceName": "arXiv cs.HC",
+  "venue": null,
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.39256",
+  "title": "Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets",
+  "titleZh": "基于 27 个公开数据集，研究提出 LLM 人设用于自动评估的 11 条设计准则",
+  "summaryZh": "研究者分析 27 个公开数据集，考察 LLM persona 在以人为本评估任务（如用户体验与无障碍评估）中的用法，并汇总出 11 条设计准则。结果显示 persona 有助于发现特定用户的问题，但也可能增加误报；个人评分历史能提升预测准确度，却没有改善条目排序的一致性；在同一问题上使用多个不同 persona 提示，与只提示一次相比额外预测价值有限。准则的交互版本见 https://llm-persona.github.io/。",
+  "reason": "基于 27 个公开数据集的实验，论文给出 11 条 LLM persona 提示设计准则，涉及何时使用人设提示与如何利用个人评分历史。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "可用性测试"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-12-24T05:00:00+00:00",
+  "discoveredAt": "2026-12-24T15:28:31.177865+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}
