@@ -1,0 +1,30 @@
+{
+  "id": "75ac84060de36720",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/run-recurring-brand-tracking-study/",
+  "title": "How to Build a Brand Tracking Program That Holds Up",
+  "titleZh": "Listen Labs 如何搭建长期有效的品牌追踪项目",
+  "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文给出一套品牌追踪项目的搭建方法，涵盖追踪节奏、各波样本量、锁定核心问卷与问卷漂移控制。文中建议每个波次都重新抽取与上一波匹配的横截面样本，并保持核心题目恒定；多数消费品牌每波 400–2,000 份完访，细分子组的每个单元格至少 50 人，并用 two-proportion z-test 在 95% 置信度下判断周波变化。文章同时介绍 Listen Labs Pulse 可按周、月或季度运行，并可与 Qualtrics 和 Decipher 集成。",
+  "reason": "原文把品牌追踪的样本量、题目顺序与前后波次防漂移规则写成可执行清单，可作为搭建追踪项目的参照。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "问卷/定量",
+    "市场研究",
+    "ESOMAR",
+    "Ipsos"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "method_or_template",
+  "publishedAt": "2026-12-24T05:08:37+00:00",
+  "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

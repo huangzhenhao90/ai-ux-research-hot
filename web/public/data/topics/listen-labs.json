@@ -3,7 +3,7 @@
   "name": "Listen Labs",
   "group": "company",
   "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-  "count": 303,
+  "count": 308,
   "items": [
     {
       "id": "3c513246b7a31682",
@@ -254,6 +254,33 @@
       "itemType": "opinion_analysis",
       "publishedAt": "2026-12-13T00:26:12+00:00",
       "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "bed146e7bb4dd72b",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/reduce-product-testing-no-shows/",
+      "title": "How to Reduce No-Shows in Product Testing",
+      "titleZh": "Listen Labs 如何减少产品测试中的受访者缺席",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文讲解减少产品测试受访者缺席的做法，包括用目标完成场次除以 1 减预期缺席率来计算招募人数、四步确认序列以及覆盖近期行为、场次承诺和远程技术检查的三类筛选问题。文中引用供应商 CleverX 的说法称三次接触的确认序列相比单一确认可将缺席率降低 30–50%，并注明这是供应商估计而非对照研究结果。跨 30 项研究、1,183 名参与者的数据得出研究者平均需多招募 19% 才能达到目标完成场次，Listen Labs 的 Recruitment check 会给出 Feasible 或 Managed recruit recommended。",
+      "reason": "文章给出招募缓冲公式、四步确认序列与三类筛选问题，研究运营可直接套用这些做法降低产品测试的缺席率。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-24T05:06:11+00:00",
+      "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -986,6 +1013,35 @@
       "relation": "different"
     },
     {
+      "id": "75ac84060de36720",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/run-recurring-brand-tracking-study/",
+      "title": "How to Build a Brand Tracking Program That Holds Up",
+      "titleZh": "Listen Labs 如何搭建长期有效的品牌追踪项目",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文给出一套品牌追踪项目的搭建方法，涵盖追踪节奏、各波样本量、锁定核心问卷与问卷漂移控制。文中建议每个波次都重新抽取与上一波匹配的横截面样本，并保持核心题目恒定；多数消费品牌每波 400–2,000 份完访，细分子组的每个单元格至少 50 人，并用 two-proportion z-test 在 95% 置信度下判断周波变化。文章同时介绍 Listen Labs Pulse 可按周、月或季度运行，并可与 Qualtrics 和 Decipher 集成。",
+      "reason": "原文把品牌追踪的样本量、题目顺序与前后波次防漂移规则写成可执行清单，可作为搭建追踪项目的参照。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究",
+        "ESOMAR",
+        "Ipsos"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-24T05:08:37+00:00",
+      "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "561cac44ee31bb4f",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1631,6 +1687,34 @@
       "publishedAt": "2026-12-16T05:02:50+00:00",
       "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "3b071c3239783b49",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/measure-brand-awareness-over-time/",
+      "title": "How to Track Brand Awareness: A Complete Guide",
+      "titleZh": "Listen Labs 品牌认知追踪完整指南：基线设定、指标组合与波次节奏",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰写品牌认知追踪完整指南，给出设定基线、组合指标与安排调查波次的步骤。指南建议每波至少 400 名受访者，此时 95% 置信度下误差约 ±4.9%，波次间 3 个点的认知提升在该样本量下不具统计显著性，并提到 82% 的公司每年至少开展两次品牌追踪。文章还介绍 Listen Labs Pulse 让核心问题跨波次保持不变并与 Qualtrics、Decipher 集成，把每个指标变化对应到同一波次的对话回答、原话引用和音视频片段。",
+      "reason": "指南给出设定基线、锁定题干与安排波次的具体步骤，并指出 400 人样本下波次间 3 个点的变化不具统计显著性，可迁移到现有品牌追踪流程。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-24T05:08:28+00:00",
+      "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },
@@ -3988,6 +4072,34 @@
       "itemType": null,
       "publishedAt": "2026-11-01T05:00:33+00:00",
       "discoveredAt": "2026-11-01T14:48:09.206944+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f797357f15125f3e",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/qualitative-research-methods-for-beginners/",
+      "title": "How to Run Your First Qualitative Study",
+      "titleZh": "Listen Labs 指南：如何开展首次定性研究",
+      "summaryZh": "Listen Labs 的首次定性研究指南建议新手用 10–15 名参与者的深度访谈，并以 Braun 和 Clarke 六阶段主题分析整理转录文本。指南称 AI 主持访谈支持 120+ 种语言，且一项比较研究显示 92% 参与者在 AI 与人工主持两种形式下都报告最高舒适度。平台整合设计至交付，50M+ 验证受访者网络可在不到 24 小时内交付结果。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "招募/样本",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-24T05:06:04+00:00",
+      "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -7143,6 +7255,34 @@
       "itemType": null,
       "publishedAt": "2026-10-21T05:03:05+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "666f48cdf6f8a4fd",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-awareness-decline-impact-sales/",
+      "title": "How Declining Brand Awareness Affects Your Sales",
+      "titleZh": "Listen Labs 解读品牌知名度下滑如何影响销售",
+      "summaryZh": "Listen Labs 发文梳理品牌知名度下滑如何经考虑池缩小、品牌搜索走弱推高 CAC，最终拖累销售，并介绍用 Listen Labs Pulse 结合定量 KPI 与开放式回答提前捕捉信号。其引用的 Ehrenberg-Bass Institute 追踪 70 个澳大利亚消费品牌 20 多年发现，完全停投大众媒体一年以上后，销售额一年降 16%、两年降 25%、三年降 36%。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "文本分析/VOC"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-24T05:08:20+00:00",
+      "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

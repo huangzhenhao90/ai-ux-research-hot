@@ -1,0 +1,29 @@
+{
+  "id": "3b071c3239783b49",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/measure-brand-awareness-over-time/",
+  "title": "How to Track Brand Awareness: A Complete Guide",
+  "titleZh": "Listen Labs 品牌认知追踪完整指南：基线设定、指标组合与波次节奏",
+  "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰写品牌认知追踪完整指南，给出设定基线、组合指标与安排调查波次的步骤。指南建议每波至少 400 名受访者，此时 95% 置信度下误差约 ±4.9%，波次间 3 个点的认知提升在该样本量下不具统计显著性，并提到 82% 的公司每年至少开展两次品牌追踪。文章还介绍 Listen Labs Pulse 让核心问题跨波次保持不变并与 Qualtrics、Decipher 集成，把每个指标变化对应到同一波次的对话回答、原话引用和音视频片段。",
+  "reason": "指南给出设定基线、锁定题干与安排波次的具体步骤，并指出 400 人样本下波次间 3 个点的变化不具统计显著性，可迁移到现有品牌追踪流程。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "问卷/定量",
+    "Qualtrics"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-24T05:08:28+00:00",
+  "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

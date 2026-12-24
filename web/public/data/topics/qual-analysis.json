@@ -3,7 +3,7 @@
   "name": "定性分析",
   "group": "field",
   "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-  "count": 186,
+  "count": 187,
   "items": [
     {
       "id": "17aa5dce6e93a86c",
@@ -2685,6 +2685,34 @@
       "itemType": null,
       "publishedAt": "2026-11-01T05:00:33+00:00",
       "discoveredAt": "2026-11-01T14:48:09.206944+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f797357f15125f3e",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/qualitative-research-methods-for-beginners/",
+      "title": "How to Run Your First Qualitative Study",
+      "titleZh": "Listen Labs 指南：如何开展首次定性研究",
+      "summaryZh": "Listen Labs 的首次定性研究指南建议新手用 10–15 名参与者的深度访谈，并以 Braun 和 Clarke 六阶段主题分析整理转录文本。指南称 AI 主持访谈支持 120+ 种语言，且一项比较研究显示 92% 参与者在 AI 与人工主持两种形式下都报告最高舒适度。平台整合设计至交付，50M+ 验证受访者网络可在不到 24 小时内交付结果。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "招募/样本",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-24T05:06:04+00:00",
+      "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

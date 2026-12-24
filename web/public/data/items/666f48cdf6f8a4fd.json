@@ -1,0 +1,29 @@
+{
+  "id": "666f48cdf6f8a4fd",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/brand-awareness-decline-impact-sales/",
+  "title": "How Declining Brand Awareness Affects Your Sales",
+  "titleZh": "Listen Labs 解读品牌知名度下滑如何影响销售",
+  "summaryZh": "Listen Labs 发文梳理品牌知名度下滑如何经考虑池缩小、品牌搜索走弱推高 CAC，最终拖累销售，并介绍用 Listen Labs Pulse 结合定量 KPI 与开放式回答提前捕捉信号。其引用的 Ehrenberg-Bass Institute 追踪 70 个澳大利亚消费品牌 20 多年发现，完全停投大众媒体一年以上后，销售额一年降 16%、两年降 25%、三年降 36%。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "问卷/定量",
+    "文本分析/VOC"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-24T05:08:20+00:00",
+  "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:58:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:20 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 如何减少产品测试中的受访者缺席</title>
+      <link>https://listenlabs.com/articles/reduce-product-testing-no-shows/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/reduce-product-testing-no-shows/</guid>
+      <pubDate>Thu, 24 Dec 2026 05:06:11 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 撰文讲解减少产品测试受访者缺席的做法，包括用目标完成场次除以 1 减预期缺席率来计算招募人数、四步确认序列以及覆盖近期行为、场次承诺和远程技术检查的三类筛选问题。文中引用供应商 CleverX 的说法称三次接触的确认序列相比单一确认可将缺席率降低 30–50%，并注明这是供应商估计而非对照研究结果。跨 30 项研究、1,183 名参与者的数据得出研究者平均需多招募 19% 才能达到目标完成场次，Listen Labs 的 Recruitment check 会给出 Feasible 或 Managed recruit recommended。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>哪些 AI 平台不用客户数据训练模型：OpenAI、Anthropic、Google 与 Perplexity 条款对照</title>
       <link>https://listenlabs.com/articles/ai-platforms-training-customer-data/</link>
@@ -448,15 +457,6 @@
       <description>Listen Labs 发布一份食品饮料焦点小组操作手册，给出七步执行流程，并区分焦点小组、训练有素的感官 panel 与 CLT 各自适用的研究问题。手册要求使用随机三位数盲码、平衡上样顺序、清水或青苹果等清口物，并在讨论开始前完成独立评分，以规避从众压力与残留风味的 carry-over 效应。文中称传统 F&amp;B 焦点小组研究成本在 $50,000 以上、从启动到交付需数周，并介绍 Listen Labs 的 AI 主持 1:1 访谈覆盖 45+ 国家、24 小时内完成、成本约为传统研究的三分之一。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>研究在环：UXR 如何适应 AI 提速的开发</title>
-      <link>https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
-      <guid isPermaLink="true">https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
-      <pubDate>Fri, 13 Nov 2026 18:00:00 GMT</pubDate>
-      <description>NN/g 发文讨论 AI 智能体写出更多代码后 UXR 如何调整研究方式。文章提出研究可明确每次发布要测量什么，以及能帮助团队发现什么，并以摄影从胶片到数字的转变类比成本降低后学习更多发生在拍摄之后。</description>
-      <category>Nielsen Norman Group</category>
-      <category>opinion</category>
     </item>
   </channel>
 </rss>
