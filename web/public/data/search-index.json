@@ -1,5 +1,5 @@
 {
-  "count": 739,
+  "count": 745,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -353,6 +353,20 @@
       "publishedAt": "2026-10-20T21:29:28+00:00"
     },
     {
+      "id": "e4d75064f2f3f239",
+      "title": "自动化评估中使用基于LLM的角色设定指南：27个以人为中心数据集的启示",
+      "titleZh": "LLM角色设定用于自动化评估：基于27个以人为中心数据集提出11条设计指南",
+      "summaryZh": "一项研究分析27个以人为中心的开放数据集，考察LLM角色画像在自动化评估中何时有效，并据此提出11条设计指南。研究发现角色设定有助于发现用户特有问题，但会增加误报；个体历史评分能提高预测准确度却不改善条目排序，多角色重复提问的额外预测价值有限。",
+      "tags": [
+        "论文/研究"
+      ],
+      "entities": [],
+      "category": "research",
+      "sourceName": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39256v1",
+      "publishedAt": "2026-12-22T16:00:00+00:00"
+    },
+    {
       "id": "8368e80700f61f55",
       "title": "当LLMs代表群体发声：合成调查回答中的人口统计误表征",
       "titleZh": "3个LLM模拟群体调查回答出现人口统计误表征，准确性不及直接采用总体平均值",
@@ -433,6 +447,24 @@
       "sourceName": "MeasuringU（Jeff Sauro）",
       "url": "https://measuringu.com/user-experience-salaries-calculator-2026/?utm_source=rss&utm_medium=rss&utm_campaign=user-experience-salaries-calculator-2026",
       "publishedAt": "2026-10-22T18:42:59+00:00"
+    },
+    {
+      "id": "a51fa3fbca22e45b",
+      "title": "How to Write Task Questions for AI-Moderated Usability Tests",
+      "titleZh": "如何为 AI 主持的可用性测试撰写任务题",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 给出为 AI 主持可用性测试撰写任务题的框架，要求任务只陈述用户在现实中会有的目标，不点出按钮、菜单或操作路径。每个任务需配一个可观察的成功信号，并在任务结束后立即用 7 点量表收集 SEQ，原文称均值高于 5.5 算良好、低于 4.5 提示存在问题。文章还列出泄露 UI 路径、打包多个目标、缺少成功信号和使用内部术语四类常见错误，并引用 Jeff Sauro 对 1,189 个任务的分析，平均完成率为 78%。",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/ai-moderated-usability-task-questions/",
+      "publishedAt": "2026-12-25T05:15:58+00:00"
     },
     {
       "id": "46fe5ae344a21995",
@@ -2971,6 +3003,24 @@
       "sourceName": "SurveyCTO",
       "url": "https://www.surveycto.com/data-collection-quality/data-monitoring-guide/",
       "publishedAt": "2026-03-26T15:34:41+00:00"
+    },
+    {
+      "id": "d689bb3e9e8b5594",
+      "title": "Nine Ways to Improve Brand Tracking Accuracy",
+      "titleZh": "Listen Labs 总结提升品牌追踪准确度的九种做法",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文列出提升品牌追踪准确度的九种做法。文中给出可量化阈值，例如两波各 400 名受访者时，变动需超过约 7 个百分点才越过噪音线，且在两个以上独立质检信号同时命中时才剔除受访者，并提到 84% 被判为虚假的受访者通过了注意力检查。文章同时推介 Listen Labs Pulse、Quality Guard 与 Visual Insights，并引用覆盖 50M+ 已验证受访者、45+ 国家和 120+ 种语言的样本网络。",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/improve-brand-tracking-accuracy/",
+      "publishedAt": "2026-12-25T05:16:05+00:00"
     },
     {
       "id": "1c9c61821f2584bc",
@@ -7972,6 +8022,23 @@
       "publishedAt": "2025-10-08T13:04:00+00:00"
     },
     {
+      "id": "f3dd25b8c56462c4",
+      "title": "How to Become a Product Tester: Pay, Scams & Legit Jobs",
+      "titleZh": "如何成为产品测试者：Listen Labs 解析报酬、骗局与正规岗位",
+      "summaryZh": "Listen Labs 梳理了如何成为产品测试者，引用 LazyBounty 对 4,078 项 Respondent 研究的分析：中位报酬 $30、中位时长 30 分钟、中位时薪 $70，消费者研究中位报酬为 $25。指南指出正规项目不会要求前期费用或押金，Amazon Mechanical Turk 已于 2026 年 9 月 30 日永久关闭。Listen Labs 的招募网络覆盖 50M+ 已验证受访者、45+ 国家和 120+ 语言。",
+      "tags": [
+        "方法/实践",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/product-testing-jobs-guide/",
+      "publishedAt": "2026-12-25T05:15:50+00:00"
+    },
+    {
       "id": "445a9b2f28435be4",
       "title": "Beyond the Hype: What 2027 Holds for AI, Synthetic Data and Market Research",
       "titleZh": "Dynata：超越炒作，2027 年 AI、合成数据与市场研究展望",
@@ -9427,6 +9494,32 @@
       "publishedAt": "2026-03-31T00:00:00+00:00"
     },
     {
+      "id": "3365f5089ab7dd09",
+      "title": "The Best AI-Powered Alternatives to UserTesting in 2026",
+      "titleZh": "2026 年最佳 AI 驱动的 UserTesting 替代方案",
+      "summaryZh": "Listen Labs 发布 2026 年 UserTesting 替代方案盘点，将自身列为唯一覆盖招募到交付全流程的 AI 研究平台。50M+ 验证受访者网络覆盖 45+ 国家与 120+ 种语言，Research Agent 将 4–6 周研究压缩到 24 小时内。Dovetail 仍需另配招募与访谈平台。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "conveo",
+        "outset",
+        "dovetail",
+        "strella",
+        "maze",
+        "user-interviews"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-usertesting-ai-research-alternatives/",
+      "publishedAt": "2026-12-25T05:15:30+00:00"
+    },
+    {
       "id": "7612fc59f38162b0",
       "title": "Social Listening and AI Search Brand Tracking: A Guide",
       "titleZh": "Listen Labs：社交聆听与 AI 搜索品牌追踪指南",
@@ -10805,6 +10898,25 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "bebeb88578b0dc9c",
+      "title": "How to Solve the Biggest Qualitative Research Problems",
+      "titleZh": "Listen Labs 如何解决定性研究的最大问题",
+      "summaryZh": "Listen Labs 介绍其端到端 AI 研究平台，称 24 小时内可完成招募、AI 主持访谈、分析与报告等环节。其 50M+ 受访者网络覆盖 45+ 国家和 120+ 语言。52,007 名参与者的元分析显示自报与记录数字媒体使用相关仅 r=0.38，23 项研究综述显示同质人群常在 9–17 次深度访谈后饱和。",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "AI 访谈",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/qualitative-research-pain-points/",
+      "publishedAt": "2026-12-25T05:15:38+00:00"
     },
     {
       "id": "a7406085e64ca87c",

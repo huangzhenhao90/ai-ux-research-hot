@@ -1,0 +1,29 @@
+{
+  "id": "bebeb88578b0dc9c",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/qualitative-research-pain-points/",
+  "title": "How to Solve the Biggest Qualitative Research Problems",
+  "titleZh": "Listen Labs 如何解决定性研究的最大问题",
+  "summaryZh": "Listen Labs 介绍其端到端 AI 研究平台，称 24 小时内可完成招募、AI 主持访谈、分析与报告等环节。其 50M+ 受访者网络覆盖 45+ 国家和 120+ 语言。52,007 名参与者的元分析显示自报与记录数字媒体使用相关仅 r=0.38，23 项研究综述显示同质人群常在 9–17 次深度访谈后饱和。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "AI 访谈",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-25T05:15:38+00:00",
+  "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

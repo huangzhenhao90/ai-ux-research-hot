@@ -3,7 +3,7 @@
   "name": "洞察库与 ResearchOps",
   "group": "field",
   "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-  "count": 152,
+  "count": 155,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -2501,6 +2501,32 @@
       "relation": null
     },
     {
+      "id": "f3dd25b8c56462c4",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/product-testing-jobs-guide/",
+      "title": "How to Become a Product Tester: Pay, Scams & Legit Jobs",
+      "titleZh": "如何成为产品测试者：Listen Labs 解析报酬、骗局与正规岗位",
+      "summaryZh": "Listen Labs 梳理了如何成为产品测试者，引用 LazyBounty 对 4,078 项 Respondent 研究的分析：中位报酬 $30、中位时长 30 分钟、中位时薪 $70，消费者研究中位报酬为 $25。指南指出正规项目不会要求前期费用或押金，Amazon Mechanical Turk 已于 2026 年 9 月 30 日永久关闭。Listen Labs 的招募网络覆盖 50M+ 已验证受访者、45+ 国家和 120+ 语言。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-25T05:15:50+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "ab575948fdc4d9bf",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3163,6 +3189,41 @@
       "relation": null
     },
     {
+      "id": "3365f5089ab7dd09",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-usertesting-ai-research-alternatives/",
+      "title": "The Best AI-Powered Alternatives to UserTesting in 2026",
+      "titleZh": "2026 年最佳 AI 驱动的 UserTesting 替代方案",
+      "summaryZh": "Listen Labs 发布 2026 年 UserTesting 替代方案盘点，将自身列为唯一覆盖招募到交付全流程的 AI 研究平台。50M+ 验证受访者网络覆盖 45+ 国家与 120+ 种语言，Research Agent 将 4–6 周研究压缩到 24 小时内。Dovetail 仍需另配招募与访谈平台。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "conveo",
+        "outset",
+        "dovetail",
+        "strella",
+        "maze",
+        "user-interviews"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-25T05:15:30+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "7612fc59f38162b0",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3648,6 +3709,34 @@
       "itemType": null,
       "publishedAt": "2026-11-14T05:06:31+00:00",
       "discoveredAt": "2026-11-14T11:15:08.397838+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "bebeb88578b0dc9c",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/qualitative-research-pain-points/",
+      "title": "How to Solve the Biggest Qualitative Research Problems",
+      "titleZh": "Listen Labs 如何解决定性研究的最大问题",
+      "summaryZh": "Listen Labs 介绍其端到端 AI 研究平台，称 24 小时内可完成招募、AI 主持访谈、分析与报告等环节。其 50M+ 受访者网络覆盖 45+ 国家和 120+ 语言。52,007 名参与者的元分析显示自报与记录数字媒体使用相关仅 r=0.38，23 项研究综述显示同质人群常在 9–17 次深度访谈后饱和。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "AI 访谈",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-25T05:15:38+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

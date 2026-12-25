@@ -3,7 +3,7 @@
   "name": "可用性测试",
   "group": "field",
   "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-  "count": 44,
+  "count": 45,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -107,6 +107,33 @@
       "itemType": "tutorial_explainer",
       "publishedAt": "2026-10-26T05:07:24+00:00",
       "discoveredAt": "2026-10-26T09:49:34.325402+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "a51fa3fbca22e45b",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-moderated-usability-task-questions/",
+      "title": "How to Write Task Questions for AI-Moderated Usability Tests",
+      "titleZh": "如何为 AI 主持的可用性测试撰写任务题",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 给出为 AI 主持可用性测试撰写任务题的框架，要求任务只陈述用户在现实中会有的目标，不点出按钮、菜单或操作路径。每个任务需配一个可观察的成功信号，并在任务结束后立即用 7 点量表收集 SEQ，原文称均值高于 5.5 算良好、低于 4.5 提示存在问题。文章还列出泄露 UI 路径、打包多个目标、缺少成功信号和使用内部术语四类常见错误，并引用 Jeff Sauro 对 1,189 个任务的分析，平均完成率为 78%。",
+      "reason": "原文给出可复用的任务题写法框架与正反例，并交代 AI 主持访谈中的追问规则和 SEQ 的评分阈值，可用于对照修改脚本。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-25T05:15:58+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"

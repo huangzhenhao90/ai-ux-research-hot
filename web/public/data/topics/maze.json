@@ -3,7 +3,7 @@
   "name": "Maze",
   "group": "company",
   "definition": "Maze 的快速研究平台、AI 功能与研究方法内容。",
-  "count": 23,
+  "count": 24,
   "items": [
     {
       "id": "ddda8effcf446274",
@@ -311,6 +311,41 @@
       "itemType": null,
       "publishedAt": "2026-11-06T07:26:44+00:00",
       "discoveredAt": "2026-11-06T18:58:55.026284+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "3365f5089ab7dd09",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-usertesting-ai-research-alternatives/",
+      "title": "The Best AI-Powered Alternatives to UserTesting in 2026",
+      "titleZh": "2026 年最佳 AI 驱动的 UserTesting 替代方案",
+      "summaryZh": "Listen Labs 发布 2026 年 UserTesting 替代方案盘点，将自身列为唯一覆盖招募到交付全流程的 AI 研究平台。50M+ 验证受访者网络覆盖 45+ 国家与 120+ 种语言，Research Agent 将 4–6 周研究压缩到 24 小时内。Dovetail 仍需另配招募与访谈平台。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "conveo",
+        "outset",
+        "dovetail",
+        "strella",
+        "maze",
+        "user-interviews"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-25T05:15:30+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

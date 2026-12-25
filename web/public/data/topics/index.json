@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:55:56.467301+00:00",
+  "generatedAt": "2026-12-25T15:30:13.039738+00:00",
   "groups": [
     {
       "key": "company",
@@ -30,21 +30,21 @@
       "name": "Dovetail",
       "group": "company",
       "definition": "Dovetail 的洞察库与研究分析产品更新，以及其对研究流程自动化的做法。",
-      "count": 45
+      "count": 46
     },
     {
       "slug": "usertesting",
       "name": "UserTesting",
       "group": "company",
       "definition": "UserTesting（含 UserZoom）的可用性测试与 AI 分析能力更新。",
-      "count": 28
+      "count": 29
     },
     {
       "slug": "maze",
       "name": "Maze",
       "group": "company",
       "definition": "Maze 的快速研究平台、AI 功能与研究方法内容。",
-      "count": 23
+      "count": 24
     },
     {
       "slug": "nngroup",
@@ -79,7 +79,7 @@
       "name": "Listen Labs",
       "group": "company",
       "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-      "count": 308
+      "count": 313
     },
     {
       "slug": "dscout",
@@ -93,7 +93,7 @@
       "name": "AI 访谈",
       "group": "field",
       "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-      "count": 190
+      "count": 193
     },
     {
       "slug": "synthetic-users",
@@ -107,14 +107,14 @@
       "name": "问卷与定量",
       "group": "field",
       "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-      "count": 179
+      "count": 180
     },
     {
       "slug": "qual-analysis",
       "name": "定性分析",
       "group": "field",
       "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-      "count": 187
+      "count": 188
     },
     {
       "slug": "voc",
@@ -128,14 +128,14 @@
       "name": "可用性测试",
       "group": "field",
       "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-      "count": 44
+      "count": 45
     },
     {
       "slug": "research-ops",
       "name": "洞察库与 ResearchOps",
       "group": "field",
       "definition": "洞察沉淀、研究运营、样本招募与参与者管理的 AI 化。",
-      "count": 152
+      "count": 155
     },
     {
       "slug": "ethics",
@@ -156,14 +156,14 @@
       "name": "论文",
       "group": "genre",
       "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-      "count": 152
+      "count": 153
     },
     {
       "slug": "methods",
       "name": "方法",
       "group": "genre",
       "definition": "能照着做的研究流程、模板与质检办法。",
-      "count": 302
+      "count": 307
     },
     {
       "slug": "prompts",

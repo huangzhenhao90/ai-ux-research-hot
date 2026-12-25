@@ -3,7 +3,7 @@
   "name": "Listen Labs",
   "group": "company",
   "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-  "count": 308,
+  "count": 313,
   "items": [
     {
       "id": "3c513246b7a31682",
@@ -28,6 +28,33 @@
       "itemType": "tutorial_explainer",
       "publishedAt": "2026-10-26T05:07:24+00:00",
       "discoveredAt": "2026-10-26T09:49:34.325402+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "a51fa3fbca22e45b",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-moderated-usability-task-questions/",
+      "title": "How to Write Task Questions for AI-Moderated Usability Tests",
+      "titleZh": "如何为 AI 主持的可用性测试撰写任务题",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 给出为 AI 主持可用性测试撰写任务题的框架，要求任务只陈述用户在现实中会有的目标，不点出按钮、菜单或操作路径。每个任务需配一个可观察的成功信号，并在任务结束后立即用 7 点量表收集 SEQ，原文称均值高于 5.5 算良好、低于 4.5 提示存在问题。文章还列出泄露 UI 路径、打包多个目标、缺少成功信号和使用内部术语四类常见错误，并引用 Jeff Sauro 对 1,189 个任务的分析，平均完成率为 78%。",
+      "reason": "原文给出可复用的任务题写法框架与正反例，并交代 AI 主持访谈中的追问规则和 SEQ 的评分阈值，可用于对照修改脚本。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-25T05:15:58+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -1261,6 +1288,33 @@
       "itemType": "tutorial_explainer",
       "publishedAt": "2026-11-07T05:04:29+00:00",
       "discoveredAt": "2026-11-07T14:44:00.123322+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "d689bb3e9e8b5594",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/improve-brand-tracking-accuracy/",
+      "title": "Nine Ways to Improve Brand Tracking Accuracy",
+      "titleZh": "Listen Labs 总结提升品牌追踪准确度的九种做法",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文列出提升品牌追踪准确度的九种做法。文中给出可量化阈值，例如两波各 400 名受访者时，变动需超过约 7 个百分点才越过噪音线，且在两个以上独立质检信号同时命中时才剔除受访者，并提到 84% 被判为虚假的受访者通过了注意力检查。文章同时推介 Listen Labs Pulse、Quality Guard 与 Visual Insights，并引用覆盖 50M+ 已验证受访者、45+ 国家和 120+ 种语言的样本网络。",
+      "reason": "原文给出分段的样本量与误差范围、多重质检信号等可量化阈值，便于团队核查品牌追踪数据的波动来源。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-25T05:16:05+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": "different"
@@ -5025,6 +5079,32 @@
       "relation": null
     },
     {
+      "id": "f3dd25b8c56462c4",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/product-testing-jobs-guide/",
+      "title": "How to Become a Product Tester: Pay, Scams & Legit Jobs",
+      "titleZh": "如何成为产品测试者：Listen Labs 解析报酬、骗局与正规岗位",
+      "summaryZh": "Listen Labs 梳理了如何成为产品测试者，引用 LazyBounty 对 4,078 项 Respondent 研究的分析：中位报酬 $30、中位时长 30 分钟、中位时薪 $70，消费者研究中位报酬为 $25。指南指出正规项目不会要求前期费用或押金，Amazon Mechanical Turk 已于 2026 年 9 月 30 日永久关闭。Listen Labs 的招募网络覆盖 50M+ 已验证受访者、45+ 国家和 120+ 语言。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-25T05:15:50+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "d6c5748ceb1b90ba",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -6263,6 +6343,41 @@
       "itemType": null,
       "publishedAt": "2026-11-06T07:26:44+00:00",
       "discoveredAt": "2026-11-06T18:58:55.026284+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "3365f5089ab7dd09",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-usertesting-ai-research-alternatives/",
+      "title": "The Best AI-Powered Alternatives to UserTesting in 2026",
+      "titleZh": "2026 年最佳 AI 驱动的 UserTesting 替代方案",
+      "summaryZh": "Listen Labs 发布 2026 年 UserTesting 替代方案盘点，将自身列为唯一覆盖招募到交付全流程的 AI 研究平台。50M+ 验证受访者网络覆盖 45+ 国家与 120+ 种语言，Research Agent 将 4–6 周研究压缩到 24 小时内。Dovetail 仍需另配招募与访谈平台。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "conveo",
+        "outset",
+        "dovetail",
+        "strella",
+        "maze",
+        "user-interviews"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-25T05:15:30+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -7698,6 +7813,34 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "bebeb88578b0dc9c",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/qualitative-research-pain-points/",
+      "title": "How to Solve the Biggest Qualitative Research Problems",
+      "titleZh": "Listen Labs 如何解决定性研究的最大问题",
+      "summaryZh": "Listen Labs 介绍其端到端 AI 研究平台，称 24 小时内可完成招募、AI 主持访谈、分析与报告等环节。其 50M+ 受访者网络覆盖 45+ 国家和 120+ 语言。52,007 名参与者的元分析显示自报与记录数字媒体使用相关仅 r=0.38，23 项研究综述显示同质人群常在 9–17 次深度访谈后饱和。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "AI 访谈",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-25T05:15:38+00:00",
+      "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

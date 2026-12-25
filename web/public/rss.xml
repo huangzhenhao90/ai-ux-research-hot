@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:55:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:30:13 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>如何为 AI 主持的可用性测试撰写任务题</title>
+      <link>https://listenlabs.com/articles/ai-moderated-usability-task-questions/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/ai-moderated-usability-task-questions/</guid>
+      <pubDate>Fri, 25 Dec 2026 05:15:58 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 给出为 AI 主持可用性测试撰写任务题的框架，要求任务只陈述用户在现实中会有的目标，不点出按钮、菜单或操作路径。每个任务需配一个可观察的成功信号，并在任务结束后立即用 7 点量表收集 SEQ，原文称均值高于 5.5 算良好、低于 4.5 提示存在问题。文章还列出泄露 UI 路径、打包多个目标、缺少成功信号和使用内部术语四类常见错误，并引用 Jeff Sauro 对 1,189 个任务的分析，平均完成率为 78%。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>如何选择研究平台：12 条评估标准</title>
       <link>https://www.dynata.com/why-dynata/resources/blog/how-to-choose-a-research-platform-12-criteria/</link>
@@ -43,6 +52,15 @@
       <description>Listen Labs 撰文对比 OpenAI、Anthropic、Google 与 Perplexity 的客户数据使用条款，指出消费与免费层级常默认把内容用于训练，商业、企业与 API 层级一般排除训练。文章指出，即便供应商承诺不训练，数据仍可能被留存、用于模型改进、人工审阅或安全监控，需要逐项确认。文中提到 Anthropic 于 2026 年 6 月生效的 covered-model policy 要求对 Mythos-class 模型与 Claude Opus 5.6 保留提示词与输出 30 天，并附上一份供应商数据条款核验清单。</description>
       <category>Listen Labs</category>
       <category>methods</category>
+    </item>
+    <item>
+      <title>LLM角色设定用于自动化评估：基于27个以人为中心数据集提出11条设计指南</title>
+      <link>https://arxiv.org/abs/2612.39256v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.39256v1</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一项研究分析27个以人为中心的开放数据集，考察LLM角色画像在自动化评估中何时有效，并据此提出11条设计指南。研究发现角色设定有助于发现用户特有问题，但会增加误报；个体历史评分能提高预测准确度却不改善条目排序，多角色重复提问的额外预测价值有限。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
+      <category>research</category>
     </item>
     <item>
       <title>Listen Labs 如何把 choice-based conjoint 与 AI 追问结合</title>
@@ -439,24 +457,6 @@
       <description>Listen Labs 在博客中给出移动应用用户测试的六步流程，强调按设备与 OS 分组招募并让任务贴合真实手势。文中建议每个平台各招募 5 到 6 人，首轮移动测试通常需要 10 到 12 人，并用 iOS 或 Android 原生录屏同步行为与口述数据。文章还称 Listen Labs 的 AI 主持访谈可在 iOS 上直接录屏，并从 50M+ 验证样本库、45+ 个国家和 120+ 种语言招募，24 小时内交付分析。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>Optimal Workshop 解读用户研究中的 AI 访谈员与 AI 主持</title>
-      <link>https://www.optimalworkshop.com/blog/understanding-ai-interviewers-and-ai-moderation-in-user-research</link>
-      <guid isPermaLink="true">https://www.optimalworkshop.com/blog/understanding-ai-interviewers-and-ai-moderation-in-user-research</guid>
-      <pubDate>Mon, 16 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Optimal Workshop 发布文章，解释用户研究中的 AI 访谈员与 AI 主持这两个概念。</description>
-      <category>Optimal Workshop Blog</category>
-      <category>methods</category>
-    </item>
-    <item>
-      <title>Jakob Nielsen UX Roundup：420 项研究显示人机团队未带来协同增益</title>
-      <link>https://jakobnielsenphd.substack.com/p/ux-roundup-20261116</link>
-      <guid isPermaLink="true">https://jakobnielsenphd.substack.com/p/ux-roundup-20261116</guid>
-      <pubDate>Mon, 16 Nov 2026 12:21:32 GMT</pubDate>
-      <description>Jakob Nielsen 在最新一期 UX Roundup 中解读 AutoAnalysis 对 420 项研究的元分析，认为人机协作未产生协同增益。该分析由哈佛商学院 Michelle Vaccaro 与 MIT 合著者完成，合并 1,955 个效应量，其中仅 171 个同时单独测量了 AI；AI 在这一对一对决中胜出 68%，人机团队平均不敌表现更强的单独一方。研究中 AI agents 筛选 15,495 条记录、审阅 2,403 篇论文后筛出 420 项合格研究，结果在 auto-analysis.dev 按月更新。</description>
-      <category>Jakob Nielsen on UX</category>
-      <category>opinion</category>
     </item>
   </channel>
 </rss>

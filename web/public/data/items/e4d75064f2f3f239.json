@@ -1,0 +1,24 @@
+{
+  "id": "e4d75064f2f3f239",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.39256v1",
+  "title": "自动化评估中使用基于LLM的角色设定指南：27个以人为中心数据集的启示",
+  "titleZh": "LLM角色设定用于自动化评估：基于27个以人为中心数据集提出11条设计指南",
+  "summaryZh": "一项研究分析27个以人为中心的开放数据集，考察LLM角色画像在自动化评估中何时有效，并据此提出11条设计指南。研究发现角色设定有助于发现用户特有问题，但会增加误报；个体历史评分能提高预测准确度却不改善条目排序，多角色重复提问的额外预测价值有限。",
+  "reason": "对27个以人为中心数据集的分析指出LLM角色设定在自动化评估中的有效边界与误报代价，并提出11条设计指南。",
+  "category": "research",
+  "tags": [
+    "论文/研究"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-12-22T16:00:00+00:00",
+  "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "same",
+  "related": []
+}
