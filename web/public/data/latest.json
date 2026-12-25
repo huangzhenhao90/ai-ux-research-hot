@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:30:13.039738+00:00",
+  "generatedAt": "2026-12-25T21:08:50.069308+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
@@ -115,62 +115,6 @@
           "itemType": "method_or_template",
           "publishedAt": "2026-12-24T05:06:11+00:00",
           "discoveredAt": "2026-12-24T05:51:20.066381+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "count": 2,
-      "items": [
-        {
-          "id": "e4d75064f2f3f239",
-          "sourceId": "ur-ai-papers",
-          "sourceName": "arXiv",
-          "venue": "arXiv",
-          "tier": "T2",
-          "url": "https://arxiv.org/abs/2612.39256v1",
-          "title": "自动化评估中使用基于LLM的角色设定指南：27个以人为中心数据集的启示",
-          "titleZh": "LLM角色设定用于自动化评估：基于27个以人为中心数据集提出11条设计指南",
-          "summaryZh": "一项研究分析27个以人为中心的开放数据集，考察LLM角色画像在自动化评估中何时有效，并据此提出11条设计指南。研究发现角色设定有助于发现用户特有问题，但会增加误报；个体历史评分能提高预测准确度却不改善条目排序，多角色重复提问的额外预测价值有限。",
-          "reason": "对27个以人为中心数据集的分析指出LLM角色设定在自动化评估中的有效边界与误报代价，并提出11条设计指南。",
-          "category": "research",
-          "tags": [
-            "论文/研究"
-          ],
-          "entities": [],
-          "itemType": "research_paper",
-          "publishedAt": "2026-12-22T16:00:00+00:00",
-          "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "same"
-        },
-        {
-          "id": "6468e8ca3b07762d",
-          "sourceId": "listen-labs",
-          "sourceName": "Listen Labs",
-          "venue": null,
-          "tier": "T1",
-          "url": "https://listenlabs.com/articles/ai-platforms-training-customer-data/",
-          "title": "Which AI Platforms Don’t Train on Your Data?",
-          "titleZh": "哪些 AI 平台不用客户数据训练模型：OpenAI、Anthropic、Google 与 Perplexity 条款对照",
-          "summaryZh": "Listen Labs 撰文对比 OpenAI、Anthropic、Google 与 Perplexity 的客户数据使用条款，指出消费与免费层级常默认把内容用于训练，商业、企业与 API 层级一般排除训练。文章指出，即便供应商承诺不训练，数据仍可能被留存、用于模型改进、人工审阅或安全监控，需要逐项确认。文中提到 Anthropic 于 2026 年 6 月生效的 covered-model policy 要求对 Mythos-class 模型与 Claude Opus 5.6 保留提示词与输出 30 天，并附上一份供应商数据条款核验清单。",
-          "reason": "原文把免训练承诺拆成训练、模型改进、留存与人工审阅四项逐一核对，并给出可迁移的供应商核验清单。",
-          "category": "methods",
-          "tags": [
-            "方法/实践",
-            "研究伦理",
-            "AI 访谈"
-          ],
-          "entities": [
-            "listen-labs"
-          ],
-          "itemType": "tutorial_explainer",
-          "publishedAt": "2026-12-23T05:11:55+00:00",
-          "discoveredAt": "2026-12-23T11:13:40.733457+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"
