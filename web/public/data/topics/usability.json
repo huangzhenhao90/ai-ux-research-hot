@@ -3,7 +3,7 @@
   "name": "可用性测试",
   "group": "field",
   "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-  "count": 45,
+  "count": 46,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -240,6 +240,33 @@
       "publishedAt": "2026-10-25T12:31:45+00:00",
       "discoveredAt": "2026-10-25T15:41:00.844252+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "b2adb58478508068",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/write-usability-test-tasks/",
+      "title": "How to Write Usability Test Tasks That Work",
+      "titleZh": "如何编写有效的可用性测试任务",
+      "summaryZh": "Listen Labs 的指南给出撰写有效可用性测试任务的五条原则，强调任务应聚焦结果、保持中性措辞并要求可观察行动。文中建议用情境、触发条件和结果构建测试场景，并在测试前定义成功、部分成功与失败三类判定标准。文章还说明在人工主持、无主持和 AI 主持形式下应调整提示的详细程度，并介绍 Tasks 题型、Visual Insights 与 Auto-QA 等支持功能。",
+      "reason": "文章把可用性测试任务拆成目标、场景、成功标准与不同主持形式的措辞差异，可作为设计测试脚本时的对照清单。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-26T05:00:34+00:00",
+      "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },

@@ -3,8 +3,36 @@
   "name": "Qualtrics",
   "group": "company",
   "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-  "count": 58,
+  "count": 59,
   "items": [
+    {
+      "id": "3655afd28a67ed34",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-brand-tracking-survey-length/",
+      "title": "How Long Should a Brand Tracking Survey Be?",
+      "titleZh": "Listen Labs 如何把品牌追踪问卷控制在 10–15 题、15 分钟以内",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 在文中建议，品牌追踪问卷控制在约 10 分钟、10–15 题，并以 15 分钟为硬上限。他主张把认知、考虑、偏好、购买意向、忠诚度与品牌感知固定为核心题，把当年活动与新进竞品等问题放进问卷末尾的轮换模块，并引用 Galesic 与 Bosnjak 2009 年发表于 Public Opinion Quarterly 的实验，说明受访者疲劳会扭曲跨波次的趋势。文中还介绍 Pulse 以开放式对话补充诊断信息，可与 Qualtrics 和 Decipher 集成，按周、月或季度运行。",
+      "reason": "文章给出品牌追踪问卷的题量与时长上限，并附疲劳研究依据和固定核心加轮换模块的做法，可作为设计跨波次追踪的参考。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-26T05:01:15+00:00",
+      "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": "different"
+    },
     {
       "id": "513d0bb28edb882c",
       "sourceId": "listen-labs",

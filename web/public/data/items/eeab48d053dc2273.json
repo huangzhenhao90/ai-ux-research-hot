@@ -1,0 +1,28 @@
+{
+  "id": "eeab48d053dc2273",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/brand-awareness-metrics-signal-decline/",
+  "title": "Brand Awareness Metrics: How to Diagnose a Decline",
+  "titleZh": "Listen Labs Pulse：品牌认知度指标如何诊断下滑",
+  "summaryZh": "Listen Labs Pulse 用同一波次的开放式访谈解释品牌认知度 KPI 的变化，帮助判断下滑原因。它把无提示回忆、搜索份额、考虑度等先行指标与买家解释并列，并用四类指标组合区分遗忘与相关性下降。Pulse 支持每周、每月或每季度追踪，可与 Qualtrics、Decipher 集成，也可作为主系统使用。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究",
+    "问卷/定量"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-26T05:00:43+00:00",
+  "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

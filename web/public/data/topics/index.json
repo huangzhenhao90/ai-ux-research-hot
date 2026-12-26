@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:53:47.906875+00:00",
+  "generatedAt": "2026-12-26T14:43:44.829504+00:00",
   "groups": [
     {
       "key": "company",
@@ -23,7 +23,7 @@
       "name": "Qualtrics",
       "group": "company",
       "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-      "count": 58
+      "count": 59
     },
     {
       "slug": "dovetail",
@@ -79,7 +79,7 @@
       "name": "Listen Labs",
       "group": "company",
       "definition": "Listen Labs 的 AI 主持访谈产品与研究能力更新。",
-      "count": 313
+      "count": 318
     },
     {
       "slug": "dscout",
@@ -93,7 +93,7 @@
       "name": "AI 访谈",
       "group": "field",
       "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-      "count": 193
+      "count": 194
     },
     {
       "slug": "synthetic-users",
@@ -107,7 +107,7 @@
       "name": "问卷与定量",
       "group": "field",
       "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-      "count": 180
+      "count": 184
     },
     {
       "slug": "qual-analysis",
@@ -128,7 +128,7 @@
       "name": "可用性测试",
       "group": "field",
       "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-      "count": 45
+      "count": 46
     },
     {
       "slug": "research-ops",
@@ -163,7 +163,7 @@
       "name": "方法",
       "group": "genre",
       "definition": "能照着做的研究流程、模板与质检办法。",
-      "count": 307
+      "count": 312
     },
     {
       "slug": "prompts",

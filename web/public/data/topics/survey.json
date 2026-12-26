@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 180,
+  "count": 184,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -368,6 +368,33 @@
       "relation": "different"
     },
     {
+      "id": "b885b388db2feb04",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/troubleshoot-brand-tracking-data-quality/",
+      "title": "How to Diagnose Brand Tracking Data Quality Problems",
+      "titleZh": "Listen Labs 分享品牌追踪数据质量诊断指南",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 分享品牌追踪数据质量诊断指南，按异常指标排查样本、问卷、加权与数字埋点原因。指南提出同波次竞品变化、细分人群模式以及加权与未加权结果是否一致三项检查，并引用 Meaningful 的 2026 指南估算每波 200 名受访者时 50% 附近分数需 9.8 个百分点变化、1,000 名时需 4.4 个百分点的 95% 置信门槛。文中还介绍 Listen Labs Pulse 在多波次中保持核心问题不变，并可通过 Qualtrics 和 Decipher 集成沿用既有 KPI。",
+      "reason": "文章把品牌追踪的异常指标对应到样本、问卷、加权和数字埋点等原因，并给出区分品牌变化与测量误差的排查顺序。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-26T05:01:07+00:00",
+      "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "1b2c654978a75552",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -468,6 +495,33 @@
       "publishedAt": "2026-11-25T16:00:00+00:00",
       "discoveredAt": "2026-11-30T20:53:49.388037+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "20b4e327284e1651",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/tracker-shift-real-vs-noise/",
+      "title": "How to Tell If a Tracker Shift Is Real or Just Noise",
+      "titleZh": "Listen Labs 给出五步检查法判断追踪指标变化是真实还是噪音",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 提出五步检查流程，用于判断追踪研究中的指标波动是抽样噪音还是真实变化。流程按顺序检查样本量与子组人数、波次之间的置信区间差异、多波持续性、方法论与样本构成、外部证据，每一步都设有停止规则，并把结论分为可能噪音、潜在变化、可能真实变化和确认的底层变化四档。文中给出参照，每波 1,000 名受访者时，接近 50% 的比例在波次间变化的 95% 误差约为 4.4 个百分点；子组少于 50 人时即判为可能噪音。",
+      "reason": "原文给出按顺序执行并各设停止规则的五道检查，可用于研判品牌追踪与产品数据中的指标波动是否值得行动。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "method_or_template",
+      "publishedAt": "2026-12-26T05:01:23+00:00",
+      "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },
@@ -867,6 +921,34 @@
       "publishedAt": "2026-11-13T05:00:23+00:00",
       "discoveredAt": "2026-11-13T11:55:09.288756+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "3655afd28a67ed34",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-brand-tracking-survey-length/",
+      "title": "How Long Should a Brand Tracking Survey Be?",
+      "titleZh": "Listen Labs 如何把品牌追踪问卷控制在 10–15 题、15 分钟以内",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 在文中建议，品牌追踪问卷控制在约 10 分钟、10–15 题，并以 15 分钟为硬上限。他主张把认知、考虑、偏好、购买意向、忠诚度与品牌感知固定为核心题，把当年活动与新进竞品等问题放进问卷末尾的轮换模块，并引用 Galesic 与 Bosnjak 2009 年发表于 Public Opinion Quarterly 的实验，说明受访者疲劳会扭曲跨波次的趋势。文中还介绍 Pulse 以开放式对话补充诊断信息，可与 Qualtrics 和 Decipher 集成，按周、月或季度运行。",
+      "reason": "文章给出品牌追踪问卷的题量与时长上限，并附疲劳研究依据和固定核心加轮换模块的做法，可作为设计跨波次追踪的参考。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-26T05:01:15+00:00",
+      "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "different"
     },
@@ -2516,6 +2598,33 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:03:27+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "eeab48d053dc2273",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-awareness-metrics-signal-decline/",
+      "title": "Brand Awareness Metrics: How to Diagnose a Decline",
+      "titleZh": "Listen Labs Pulse：品牌认知度指标如何诊断下滑",
+      "summaryZh": "Listen Labs Pulse 用同一波次的开放式访谈解释品牌认知度 KPI 的变化，帮助判断下滑原因。它把无提示回忆、搜索份额、考虑度等先行指标与买家解释并列，并用四类指标组合区分遗忘与相关性下降。Pulse 支持每周、每月或每季度追踪，可与 Qualtrics、Decipher 集成，也可作为主系统使用。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-26T05:00:43+00:00",
+      "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

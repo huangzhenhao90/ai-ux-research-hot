@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:53:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:43:44 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 分享品牌追踪数据质量诊断指南</title>
+      <link>https://listenlabs.com/articles/troubleshoot-brand-tracking-data-quality/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/troubleshoot-brand-tracking-data-quality/</guid>
+      <pubDate>Sat, 26 Dec 2026 05:01:07 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 分享品牌追踪数据质量诊断指南，按异常指标排查样本、问卷、加权与数字埋点原因。指南提出同波次竞品变化、细分人群模式以及加权与未加权结果是否一致三项检查，并引用 Meaningful 的 2026 指南估算每波 200 名受访者时 50% 附近分数需 9.8 个百分点变化、1,000 名时需 4.4 个百分点的 95% 置信门槛。文中还介绍 Listen Labs Pulse 在多波次中保持核心问题不变，并可通过 Qualtrics 和 Decipher 集成沿用既有 KPI。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>如何为 AI 主持的可用性测试撰写任务题</title>
       <link>https://listenlabs.com/articles/ai-moderated-usability-task-questions/</link>
@@ -448,15 +457,6 @@
       <description>Ipsos 宣布，已就旗下一个内部信息系统遭入侵一事提交投诉，投诉于 11 月 11 日（周三）提出。该消息以 Ipsos 新闻稿形式发布，原文未披露入侵细节、影响范围或投诉受理方。</description>
       <category>Ipsos</category>
       <category>industry</category>
-    </item>
-    <item>
-      <title>Listen Labs 分享移动应用用户测试六步流程</title>
-      <link>https://listenlabs.com/articles/user-testing-mobile-apps-playbook/</link>
-      <guid isPermaLink="true">https://listenlabs.com/articles/user-testing-mobile-apps-playbook/</guid>
-      <pubDate>Tue, 17 Nov 2026 05:07:03 GMT</pubDate>
-      <description>Listen Labs 在博客中给出移动应用用户测试的六步流程，强调按设备与 OS 分组招募并让任务贴合真实手势。文中建议每个平台各招募 5 到 6 人，首轮移动测试通常需要 10 到 12 人，并用 iOS 或 Android 原生录屏同步行为与口述数据。文章还称 Listen Labs 的 AI 主持访谈可在 iOS 上直接录屏，并从 50M+ 验证样本库、45+ 个国家和 120+ 种语言招募，24 小时内交付分析。</description>
-      <category>Listen Labs</category>
-      <category>methods</category>
     </item>
   </channel>
 </rss>
