@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:07:44.479484+00:00",
+  "generatedAt": "2026-12-27T20:26:07.677626+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
@@ -61,66 +61,6 @@
           "itemType": "tutorial_explainer",
           "publishedAt": "2026-12-26T05:01:07+00:00",
           "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "count": 2,
-      "items": [
-        {
-          "id": "a51fa3fbca22e45b",
-          "sourceId": "listen-labs",
-          "sourceName": "Listen Labs",
-          "venue": null,
-          "tier": "T1",
-          "url": "https://listenlabs.com/articles/ai-moderated-usability-task-questions/",
-          "title": "How to Write Task Questions for AI-Moderated Usability Tests",
-          "titleZh": "如何为 AI 主持的可用性测试撰写任务题",
-          "summaryZh": "Listen Labs 增长负责人 Anish Rao 给出为 AI 主持可用性测试撰写任务题的框架，要求任务只陈述用户在现实中会有的目标，不点出按钮、菜单或操作路径。每个任务需配一个可观察的成功信号，并在任务结束后立即用 7 点量表收集 SEQ，原文称均值高于 5.5 算良好、低于 4.5 提示存在问题。文章还列出泄露 UI 路径、打包多个目标、缺少成功信号和使用内部术语四类常见错误，并引用 Jeff Sauro 对 1,189 个任务的分析，平均完成率为 78%。",
-          "reason": "原文给出可复用的任务题写法框架与正反例，并交代 AI 主持访谈中的追问规则和 SEQ 的评分阈值，可用于对照修改脚本。",
-          "category": "methods",
-          "tags": [
-            "方法/实践",
-            "可用性测试",
-            "AI 访谈"
-          ],
-          "entities": [
-            "listen-labs"
-          ],
-          "itemType": "tutorial_explainer",
-          "publishedAt": "2026-12-25T05:15:58+00:00",
-          "discoveredAt": "2026-12-25T15:30:13.039738+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        },
-        {
-          "id": "d17b7228a05bc253",
-          "sourceId": "dynata",
-          "sourceName": "Dynata",
-          "venue": null,
-          "tier": "T1",
-          "url": "https://www.dynata.com/why-dynata/resources/blog/how-to-choose-a-research-platform-12-criteria/",
-          "title": "How to Choose a Research Platform: 12 Criteria",
-          "titleZh": "如何选择研究平台：12 条评估标准",
-          "summaryZh": "给出选择研究平台的 12 条评估标准，建议先判断研究适合自服务、托管服务还是样本市场模式，再用同一套标准对候选平台逐项打分。文章提出向每个平台发送相同的问题进行比对，并强调数据质量需要重点核查。其引用 2020 年 Pew Research Center 的研究，指出广泛使用的 opt-in 样本来源中约有 4% 到 7% 的虚假受访者",
-          "reason": "同一套 12 条标准可用于横向比对候选平台，其中数据质量一项还附有 2020 年 Pew 研究给出的虚假受访者比例。",
-          "category": "methods",
-          "tags": [
-            "方法/实践",
-            "市场研究",
-            "招募/样本"
-          ],
-          "entities": [
-            "dynata"
-          ],
-          "itemType": "tutorial_explainer",
-          "publishedAt": "2026-12-24T16:13:34+00:00",
-          "discoveredAt": "2026-12-24T21:04:54.556636+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"
