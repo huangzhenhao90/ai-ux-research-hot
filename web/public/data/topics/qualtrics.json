@@ -3,7 +3,7 @@
   "name": "Qualtrics",
   "group": "company",
   "definition": "Qualtrics 的 XM 平台与 XM Institute 研究，以及体验管理产品的 AI 能力更新。",
-  "count": 59,
+  "count": 60,
   "items": [
     {
       "id": "3655afd28a67ed34",
@@ -949,6 +949,41 @@
       "itemType": null,
       "publishedAt": "2026-11-06T07:26:44+00:00",
       "discoveredAt": "2026-11-06T18:58:55.026284+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "db677045e346a7d2",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-customer-research-platform/",
+      "title": "The Best AI Customer Research Platforms in 2026",
+      "titleZh": "2026 年最佳 AI 客户研究平台盘点：Listen Labs 称可将研究周期压缩至 24 小时内",
+      "summaryZh": "Listen Labs 在自家发布的 2026 年最佳 AI 客户研究平台盘点中位列第一，称其平台可把研究周期从 4-6 周缩短到 24 小时内。平台覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言，把 AI 主持访谈与 NPS、MaxDiff 等定量题型放在同一项研究中。文中引用 Pew Research Center 2026 年研究，称合成受访者与真人样本的回答平均相差 12 个百分点。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "qualtrics",
+        "surveymonkey",
+        "usertesting",
+        "maze",
+        "sprig",
+        "user-interviews"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:04:09+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

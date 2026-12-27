@@ -1,0 +1,28 @@
+{
+  "id": "42676073872d658d",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/reduce-qualitative-research-timeline/",
+  "title": "How to Shorten Your Qualitative Research Timeline",
+  "titleZh": "Listen Labs 如何缩短定性研究周期",
+  "summaryZh": "Listen Labs 把招募、AI 主持访谈、分析与报告整合到同一平台，可将定性研究周期从 4-8 周压缩到 24 小时内。其 50M+ 验证受访者网络覆盖 45+ 国家与 120+ 语言，Audience Plans 在排期前校验样本可行性。Research Agent 自动生成主题、画像与统计检验，Quality Guard 实时监测作弊与低质量作答。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "定性分析",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-27T05:04:50+00:00",
+  "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

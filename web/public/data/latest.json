@@ -1,8 +1,39 @@
 {
-  "generatedAt": "2026-12-27T04:41:52.565300+00:00",
+  "generatedAt": "2026-12-27T15:07:44.479484+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
+    {
+      "date": "2026-12-27",
+      "count": 1,
+      "items": [
+        {
+          "id": "acd3f610f783db61",
+          "sourceId": "uxdesign-cc",
+          "sourceName": "UX Collective",
+          "venue": null,
+          "tier": "T2",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+          "title": "The danger of delegating UX research synthesis to AI",
+          "titleZh": "把 UX 研究综合交给 AI 的风险",
+          "summaryZh": "一位 UX 从业者撰文分析，即使 AI 生成的定性综合每条陈述都属实，仍可能因证据选取不完整和语境压缩而整体误导产品团队。文章以某大型国际快消品牌的 12 人访谈为例，说明把相似表述聚成同一主题会掩盖用户未使用 App 的四类不同原因。文中引用 Nielsen Norman Group 把 AI 辅助编码视为初步分析步骤的建议，并提及 PYX Labs 的 PYX-Voice 基准中 7 个前沿模型的综合任务通过率为 14% 至 57%。",
+          "reason": "文章用快消品牌访谈案例拆解 AI 综合在证据选取与语境压缩上的两种失真路径，可用来检视团队的定性综合流程。",
+          "category": "opinion",
+          "tags": [
+            "观点/讨论",
+            "定性分析",
+            "NN/g"
+          ],
+          "entities": [],
+          "itemType": "opinion_analysis",
+          "publishedAt": "2026-12-27T14:03:39+00:00",
+          "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "count": 1,

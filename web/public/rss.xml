@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:41:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:07:44 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>把 UX 研究综合交给 AI 的风险</title>
+      <link>https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4</link>
+      <guid isPermaLink="true">https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4</guid>
+      <pubDate>Sun, 27 Dec 2026 14:03:39 GMT</pubDate>
+      <description>一位 UX 从业者撰文分析，即使 AI 生成的定性综合每条陈述都属实，仍可能因证据选取不完整和语境压缩而整体误导产品团队。文章以某大型国际快消品牌的 12 人访谈为例，说明把相似表述聚成同一主题会掩盖用户未使用 App 的四类不同原因。文中引用 Nielsen Norman Group 把 AI 辅助编码视为初步分析步骤的建议，并提及 PYX Labs 的 PYX-Voice 基准中 7 个前沿模型的综合任务通过率为 14% 至 57%。</description>
+      <category>UX Collective</category>
+      <category>opinion</category>
+    </item>
     <item>
       <title>Listen Labs 分享品牌追踪数据质量诊断指南</title>
       <link>https://listenlabs.com/articles/troubleshoot-brand-tracking-data-quality/</link>
@@ -448,15 +457,6 @@
       <description>MeasuringU 用 20 名参与者做随机对照实验，人类主持访谈平均检出 35% 的甄别问卷事实，AI 主持访谈为 21%，16 个百分点的差距统计显著（t(17.1)=3.51，p = .003）。平均每场人类会话检出 4.5 条事实，AI 会话 2.6 条，10 场 AI 会话中只有 1 场超过人类平均水平。AI 主持由 Gemini 3 Flash 与两位 MeasuringU 研究员的写实虚拟形象和声音构成，双方使用同一份五个提示词的讨论指南，且都不知道甄别问卷内容。</description>
       <category>MeasuringU（Jeff Sauro）</category>
       <category>research</category>
-    </item>
-    <item>
-      <title>Ipsos 就内部信息系统遭入侵提交投诉</title>
-      <link>https://www.ipsos.com/en/ipsos-announced-it-filed-complaint-regarding-breach-one-its-internal-systems</link>
-      <guid isPermaLink="true">https://www.ipsos.com/en/ipsos-announced-it-filed-complaint-regarding-breach-one-its-internal-systems</guid>
-      <pubDate>Tue, 17 Nov 2026 09:52:09 GMT</pubDate>
-      <description>Ipsos 宣布，已就旗下一个内部信息系统遭入侵一事提交投诉，投诉于 11 月 11 日（周三）提出。该消息以 Ipsos 新闻稿形式发布，原文未披露入侵细节、影响范围或投诉受理方。</description>
-      <category>Ipsos</category>
-      <category>industry</category>
     </item>
   </channel>
 </rss>

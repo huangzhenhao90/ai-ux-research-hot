@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 194,
+  "count": 197,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -2253,6 +2253,38 @@
       "relation": null
     },
     {
+      "id": "caee430384c5b635",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-remote-product-testing-platforms/",
+      "title": "The Best Remote Product Testing Platforms for 2026",
+      "titleZh": "Listen Labs 盘点 2026 年最佳远程产品测试平台",
+      "summaryZh": "Listen Labs 将自身列为 2026 年最佳远程产品测试平台首位，主打 AI 主持访谈、5000 万+ 经核验受访者和 24 小时内交付。该平台覆盖研究设计、招募筛选、质量控制与自动报告，支持 120+ 语言；榜单还纳入 UserTesting、Userlytics、Maze、Userfeel、Lyssna 和 dscout。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "AI 访谈",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "maze",
+        "dscout"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:04:58+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "4d0e5fc9634a854a",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3743,6 +3775,41 @@
       "itemType": null,
       "publishedAt": "2026-11-06T07:26:44+00:00",
       "discoveredAt": "2026-11-06T18:58:55.026284+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "db677045e346a7d2",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-customer-research-platform/",
+      "title": "The Best AI Customer Research Platforms in 2026",
+      "titleZh": "2026 年最佳 AI 客户研究平台盘点：Listen Labs 称可将研究周期压缩至 24 小时内",
+      "summaryZh": "Listen Labs 在自家发布的 2026 年最佳 AI 客户研究平台盘点中位列第一，称其平台可把研究周期从 4-6 周缩短到 24 小时内。平台覆盖 50M+ 验证受访者、45+ 国家和 120+ 语言，把 AI 主持访谈与 NPS、MaxDiff 等定量题型放在同一项研究中。文中引用 Pew Research Center 2026 年研究，称合成受访者与真人样本的回答平均相差 12 个百分点。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "qualtrics",
+        "surveymonkey",
+        "usertesting",
+        "maze",
+        "sprig",
+        "user-interviews"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:04:09+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -5382,6 +5449,36 @@
       "itemType": null,
       "publishedAt": "2026-11-11T05:04:04+00:00",
       "discoveredAt": "2026-11-11T15:54:36.387675+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "3c9e15c19d9bc2d6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-tools-product-managers/",
+      "title": "Best AI Research Tools for Product Managers in 2027",
+      "titleZh": "2027 年产品经理最佳 AI 研究工具",
+      "summaryZh": "面向 2027 年产品经理的 AI 研究工具指南将 Listen Labs 列为覆盖研究全流程的端到端平台。该平台从 50M+ 验证受访者、45+ 国家和 120+ 语言中招募，覆盖 AI 辅助研究设计、AI 主持访谈、自动化分析及 Research Library 自然语言查询。传统定性研究需 4–6 周，Listen Labs 可将周期缩短至 24 小时内。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "合成用户",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "maze"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:04:18+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

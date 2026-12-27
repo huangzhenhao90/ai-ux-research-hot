@@ -1,0 +1,33 @@
+{
+  "id": "caee430384c5b635",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-remote-product-testing-platforms/",
+  "title": "The Best Remote Product Testing Platforms for 2026",
+  "titleZh": "Listen Labs 盘点 2026 年最佳远程产品测试平台",
+  "summaryZh": "Listen Labs 将自身列为 2026 年最佳远程产品测试平台首位，主打 AI 主持访谈、5000 万+ 经核验受访者和 24 小时内交付。该平台覆盖研究设计、招募筛选、质量控制与自动报告，支持 120+ 语言；榜单还纳入 UserTesting、Userlytics、Maze、Userfeel、Lyssna 和 dscout。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "可用性测试",
+    "AI 访谈",
+    "UserTesting",
+    "Maze"
+  ],
+  "entities": [
+    "listen-labs",
+    "usertesting",
+    "maze",
+    "dscout"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-27T05:04:58+00:00",
+  "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -3,7 +3,7 @@
   "name": "定性分析",
   "group": "field",
   "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-  "count": 188,
+  "count": 191,
   "items": [
     {
       "id": "17aa5dce6e93a86c",
@@ -160,6 +160,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "followup"
+    },
+    {
+      "id": "acd3f610f783db61",
+      "sourceId": "uxdesign-cc",
+      "sourceName": "UX Collective",
+      "venue": null,
+      "tier": "T2",
+      "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+      "title": "The danger of delegating UX research synthesis to AI",
+      "titleZh": "把 UX 研究综合交给 AI 的风险",
+      "summaryZh": "一位 UX 从业者撰文分析，即使 AI 生成的定性综合每条陈述都属实，仍可能因证据选取不完整和语境压缩而整体误导产品团队。文章以某大型国际快消品牌的 12 人访谈为例，说明把相似表述聚成同一主题会掩盖用户未使用 App 的四类不同原因。文中引用 Nielsen Norman Group 把 AI 辅助编码视为初步分析步骤的建议，并提及 PYX Labs 的 PYX-Voice 基准中 7 个前沿模型的综合任务通过率为 14% 至 57%。",
+      "reason": "文章用快消品牌访谈案例拆解 AI 综合在证据选取与语境压缩上的两种失真路径，可用来检视团队的定性综合流程。",
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "定性分析",
+        "NN/g"
+      ],
+      "entities": [],
+      "itemType": "opinion_analysis",
+      "publishedAt": "2026-12-27T14:03:39+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "ea93290a084b8a06",
@@ -1959,6 +1984,34 @@
       "relation": null
     },
     {
+      "id": "811cfe06ea78bd78",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-brand-tracking-reporting-practices/",
+      "title": "Brand Tracking Reports: Best Practices That Drive Decisions",
+      "titleZh": "Listen Labs：驱动决策的品牌追踪报告最佳实践",
+      "summaryZh": "Listen Labs 总结品牌追踪报告最佳实践，主张在同一波次里把量化 KPI 与开放式对话结合，同步解释指标为何变动。指南给出显著性门槛：每波 1,000 名受访者时，50% 附近的分数需变动约 4.4 个百分点，200 名则需约 9.8 个百分点。Listen Labs Pulse 可与 Qualtrics、Decipher 集成，并把开放回答归为主题再量化；Infotools Harmoni 起价 $2,100/用户/年。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:05:04+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "b54b81f812ca0cce",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -2851,6 +2904,33 @@
       "itemType": null,
       "publishedAt": "2026-02-12T09:40:49+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "42676073872d658d",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/reduce-qualitative-research-timeline/",
+      "title": "How to Shorten Your Qualitative Research Timeline",
+      "titleZh": "Listen Labs 如何缩短定性研究周期",
+      "summaryZh": "Listen Labs 把招募、AI 主持访谈、分析与报告整合到同一平台，可将定性研究周期从 4-8 周压缩到 24 小时内。其 50M+ 验证受访者网络覆盖 45+ 国家与 120+ 语言，Audience Plans 在排期前校验样本可行性。Research Agent 自动生成主题、画像与统计检验，Quality Guard 实时监测作弊与低质量作答。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:04:50+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

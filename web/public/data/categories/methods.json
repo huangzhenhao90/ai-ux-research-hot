@@ -3,7 +3,7 @@
   "label": "方法",
   "section": "方法与实践",
   "commentary": true,
-  "count": 309,
+  "count": 313,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -3691,6 +3691,34 @@
       "relation": null
     },
     {
+      "id": "811cfe06ea78bd78",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-brand-tracking-reporting-practices/",
+      "title": "Brand Tracking Reports: Best Practices That Drive Decisions",
+      "titleZh": "Listen Labs：驱动决策的品牌追踪报告最佳实践",
+      "summaryZh": "Listen Labs 总结品牌追踪报告最佳实践，主张在同一波次里把量化 KPI 与开放式对话结合，同步解释指标为何变动。指南给出显著性门槛：每波 1,000 名受访者时，50% 附近的分数需变动约 4.4 个百分点，200 名则需约 9.8 个百分点。Listen Labs Pulse 可与 Qualtrics、Decipher 集成，并把开放回答归为主题再量化；Infotools Harmoni 起价 $2,100/用户/年。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:05:04+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "b54b81f812ca0cce",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -4688,6 +4716,38 @@
       "relation": null
     },
     {
+      "id": "caee430384c5b635",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-remote-product-testing-platforms/",
+      "title": "The Best Remote Product Testing Platforms for 2026",
+      "titleZh": "Listen Labs 盘点 2026 年最佳远程产品测试平台",
+      "summaryZh": "Listen Labs 将自身列为 2026 年最佳远程产品测试平台首位，主打 AI 主持访谈、5000 万+ 经核验受访者和 24 小时内交付。该平台覆盖研究设计、招募筛选、质量控制与自动报告，支持 120+ 语言；榜单还纳入 UserTesting、Userlytics、Maze、Userfeel、Lyssna 和 dscout。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试",
+        "AI 访谈",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "usertesting",
+        "maze",
+        "dscout"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:04:58+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "d55bf58905e6861c",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -5219,6 +5279,33 @@
       "itemType": null,
       "publishedAt": "2026-11-13T05:06:58+00:00",
       "discoveredAt": "2026-11-13T11:55:09.288756+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "42676073872d658d",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/reduce-qualitative-research-timeline/",
+      "title": "How to Shorten Your Qualitative Research Timeline",
+      "titleZh": "Listen Labs 如何缩短定性研究周期",
+      "summaryZh": "Listen Labs 把招募、AI 主持访谈、分析与报告整合到同一平台，可将定性研究周期从 4-8 周压缩到 24 小时内。其 50M+ 验证受访者网络覆盖 45+ 国家与 120+ 语言，Audience Plans 在排期前校验样本可行性。Research Agent 自动生成主题、画像与统计检验，Quality Guard 实时监测作弊与低质量作答。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:04:50+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -8275,6 +8362,36 @@
       "itemType": null,
       "publishedAt": "2026-03-20T00:00:00+00:00",
       "discoveredAt": "2026-10-22T04:46:35.751493+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "3c9e15c19d9bc2d6",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-tools-product-managers/",
+      "title": "Best AI Research Tools for Product Managers in 2027",
+      "titleZh": "2027 年产品经理最佳 AI 研究工具",
+      "summaryZh": "面向 2027 年产品经理的 AI 研究工具指南将 Listen Labs 列为覆盖研究全流程的端到端平台。该平台从 50M+ 验证受访者、45+ 国家和 120+ 语言中招募，覆盖 AI 辅助研究设计、AI 主持访谈、自动化分析及 Research Library 自然语言查询。传统定性研究需 4–6 周，Listen Labs 可将周期缩短至 24 小时内。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "合成用户",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "dovetail",
+        "maze"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-27T05:04:18+00:00",
+      "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
