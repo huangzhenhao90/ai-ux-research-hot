@@ -1,8 +1,40 @@
 {
-  "generatedAt": "2026-12-28T05:06:18.538290+00:00",
+  "generatedAt": "2026-12-28T18:40:24.411337+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
+    {
+      "date": "2026-12-28",
+      "count": 1,
+      "items": [
+        {
+          "id": "b1019ccbf0bb53cf",
+          "sourceId": "listen-labs",
+          "sourceName": "Listen Labs",
+          "venue": null,
+          "tier": "T1",
+          "url": "https://listenlabs.com/articles/brand-tracking-awareness-plateau-problems/",
+          "title": "What a Brand Awareness Plateau Really Means",
+          "titleZh": "Listen Labs 解读品牌追踪中知名度平台期的成因与排查顺序",
+          "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文解读品牌追踪中知名度曲线走平的成因，将其分为辅助认知的真实上限、抽样噪声与追踪设计不一致三种。文章以每波 1,000 名受访者、比例接近 50% 为例，指出 95% 置信区间误差约 ±3.1 点，不足约 4 点的变动通常落在抽样噪声内，并引用 Hanover Research 2026 年 12 月对 500 名企业领导人的调查称，96% 表示其项目产出的报告多于可行动的洞察。Listen Labs Pulse 把开放式对话并入同一波次，用于追查分数变动背后的原因。",
+          "reason": "文章把知名度平台期拆成市场天花板、抽样噪声与追踪设计漂移三种成因，并给出逐项排查顺序，可迁移到品牌追踪的波动判断。",
+          "category": "methods",
+          "tags": [
+            "方法/实践",
+            "市场研究"
+          ],
+          "entities": [
+            "listen-labs"
+          ],
+          "itemType": "tutorial_explainer",
+          "publishedAt": "2026-12-28T05:06:02+00:00",
+          "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "count": 1,
@@ -28,39 +60,6 @@
           "itemType": "opinion_analysis",
           "publishedAt": "2026-12-27T14:03:39+00:00",
           "discoveredAt": "2026-12-27T15:07:44.479484+00:00",
-          "status": "selected",
-          "dupOf": null,
-          "relation": "different"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "count": 1,
-      "items": [
-        {
-          "id": "b885b388db2feb04",
-          "sourceId": "listen-labs",
-          "sourceName": "Listen Labs",
-          "venue": null,
-          "tier": "T1",
-          "url": "https://listenlabs.com/articles/troubleshoot-brand-tracking-data-quality/",
-          "title": "How to Diagnose Brand Tracking Data Quality Problems",
-          "titleZh": "Listen Labs 分享品牌追踪数据质量诊断指南",
-          "summaryZh": "Listen Labs 增长负责人 Anish Rao 分享品牌追踪数据质量诊断指南，按异常指标排查样本、问卷、加权与数字埋点原因。指南提出同波次竞品变化、细分人群模式以及加权与未加权结果是否一致三项检查，并引用 Meaningful 的 2026 指南估算每波 200 名受访者时 50% 附近分数需 9.8 个百分点变化、1,000 名时需 4.4 个百分点的 95% 置信门槛。文中还介绍 Listen Labs Pulse 在多波次中保持核心问题不变，并可通过 Qualtrics 和 Decipher 集成沿用既有 KPI。",
-          "reason": "文章把品牌追踪的异常指标对应到样本、问卷、加权和数字埋点等原因，并给出区分品牌变化与测量误差的排查顺序。",
-          "category": "methods",
-          "tags": [
-            "方法/实践",
-            "问卷/定量",
-            "市场研究"
-          ],
-          "entities": [
-            "listen-labs"
-          ],
-          "itemType": "tutorial_explainer",
-          "publishedAt": "2026-12-26T05:01:07+00:00",
-          "discoveredAt": "2026-12-26T14:43:44.829504+00:00",
           "status": "selected",
           "dupOf": null,
           "relation": "different"

@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-28T05:06:18.538290+00:00",
+  "generatedAt": "2026-12-28T18:40:24.411337+00:00",
   "categories": [
     {
       "key": "tools",
       "label": "工具",
       "section": "工具发布/更新",
       "commentary": false,
-      "count": 45
+      "count": 46
     },
     {
       "key": "methods",
       "label": "方法",
       "section": "方法与实践",
       "commentary": true,
-      "count": 313
+      "count": 317
     },
     {
       "key": "research",
       "label": "论文",
       "section": "研究与证据",
       "commentary": false,
-      "count": 157
+      "count": 159
     },
     {
       "key": "industry",

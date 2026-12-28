@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 218,
+  "count": 225,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -103,6 +103,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "same"
+    },
+    {
+      "id": "fdd345db3088e9e4",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.36825v1",
+      "title": "可用性研究需要多少个智能体？",
+      "titleZh": "论文研究 LLM 智能体执行可用性测试需要多少样本",
+      "summaryZh": "一篇论文探讨 LLM 智能体重复执行可用性测试时需要多少样本量，指出仅凭已发现问题无法判断规模。研究引入含 60 个预埋缺陷的 PlantedUX 网站并完成 174 次多模型智能体测试，说明发现曲线存在不可识别性与隐性天花板偏差，经典样本量规则可能严重低估所需规模。",
+      "reason": "研究用含 60 个预埋缺陷的 PlantedUX 做 174 次多模型测试，说明发现曲线难以识别规模，经典样本量规则可能低估所需数量。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "可用性测试",
+        "Agent"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "e4d75064f2f3f239",
@@ -1742,6 +1767,32 @@
       "relation": null
     },
     {
+      "id": "b1019ccbf0bb53cf",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/brand-tracking-awareness-plateau-problems/",
+      "title": "What a Brand Awareness Plateau Really Means",
+      "titleZh": "Listen Labs 解读品牌追踪中知名度平台期的成因与排查顺序",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文解读品牌追踪中知名度曲线走平的成因，将其分为辅助认知的真实上限、抽样噪声与追踪设计不一致三种。文章以每波 1,000 名受访者、比例接近 50% 为例，指出 95% 置信区间误差约 ±3.1 点，不足约 4 点的变动通常落在抽样噪声内，并引用 Hanover Research 2026 年 12 月对 500 名企业领导人的调查称，96% 表示其项目产出的报告多于可行动的洞察。Listen Labs Pulse 把开放式对话并入同一波次，用于追查分数变动背后的原因。",
+      "reason": "文章把知名度平台期拆成市场天花板、抽样噪声与追踪设计漂移三种成因，并给出逐项排查顺序，可迁移到品牌追踪的波动判断。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-28T05:06:02+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
       "id": "d17b7228a05bc253",
       "sourceId": "dynata",
       "sourceName": "Dynata",
@@ -1816,6 +1867,30 @@
       "itemType": null,
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "cb49182b5b8b7b7f",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "ACM Transactions on Interactive Intelligent Systems",
+      "venue": "ACM Transactions on Interactive Intelligent Systems",
+      "tier": "T2",
+      "url": "https://doi.org/10.1145/3875651",
+      "title": "静态与基于LLM的交互式支架用于可视数据分析：一项探索性研究",
+      "titleZh": "静态与基于 LLM 的交互式支架用于可视数据分析：一项探索性研究",
+      "summaryZh": "一项 26 人对照研究比较了静态指南与不读取数据的 LLM 交互式支架，后者提供考虑混杂因素、反思数据偏差和避免因果推断等程序性支架。结果显示，LLM 支架使用户探索更多属性、后续答案质量更高，并更常讨论混杂因素、学会系统分析方法。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -2797,6 +2872,35 @@
       "relation": null
     },
     {
+      "id": "c9db4aa1e7bb44f9",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/scale-user-interviews-ai/",
+      "title": "How to Scale User Interviews With AI",
+      "titleZh": "Listen Labs 如何用 AI 规模化用户访谈",
+      "summaryZh": "Listen Labs 讲解如何用 AI 主持访谈扩大用户研究规模：可并行运行数百场访谈，把 4–6 周周期压缩到 24 小时内，回答长度是平均水平的 3x。其 50M+ 验证受访者网络覆盖 45+ 国家、120+ 语言，Quality Guard 核查参与者真实性。Research Agent 把数百份转录稿转成可交付洞察，每条发现都链接到原始引文与片段。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "定性分析",
+        "转写/编码"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-28T05:04:55+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "caee430384c5b635",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3458,6 +3562,39 @@
       "relation": null
     },
     {
+      "id": "06d8ba9e58fe77f8",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-automated-brand-tracking-tools/",
+      "title": "The Best Automated Brand Tracking Tools for 2027",
+      "titleZh": "2027 年最佳自动化品牌追踪工具：Listen Labs Pulse 获首推",
+      "summaryZh": "Listen Labs 在 2027 年自动化品牌追踪工具指南中将 Listen Labs Pulse 列为首选，称其能在同一波次解释 KPI 变化。Tracksuit 年起价 $19,500，Latana 每市场每年 €7,900（12 个月起）；Listen Labs Pulse 可将数字追溯到访谈与音视频片段。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "问卷/定量",
+        "定性分析",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "quantilope",
+        "ipsos",
+        "kantar"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-28T05:06:10+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "f3dd25b8c56462c4",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3952,6 +4089,33 @@
       "relation": null
     },
     {
+      "id": "6153156bdd1b3e4b",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/recovering-from-brand-awareness-drop/",
+      "title": "How to Diagnose and Recover from a Brand Awareness Drop",
+      "titleZh": "Listen Labs：如何诊断并从品牌知名度下滑中恢复",
+      "summaryZh": "Listen Labs 提出 90 天三阶段方法：1–30 天诊断原因，31–60 天重塑定位与信任，61–90 天重建心智可得性。其引用的 Ehrenberg-Bass Institute 57 个停投案例显示，停投一年后销售平均下滑 16%。配套用 Listen Labs Pulse 跨波次固定核心问题并提炼开放对话主题，AI 主持访谈覆盖 120+ 语言、45+ 国家。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-28T05:05:52+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "9cd3aac795309a32",
       "sourceId": "producttalk",
       "sourceName": "Product Talk（Teresa Torres）",
@@ -4376,6 +4540,41 @@
       "itemType": null,
       "publishedAt": "2026-12-01T13:30:46+00:00",
       "discoveredAt": "2026-12-01T14:45:35.179508+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "5b5c7f0982554c62",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-moderated-research-platforms/",
+      "title": "The Best AI-Moderated Research Platforms for 2027",
+      "titleZh": "2027 年最佳 AI 主持访谈研究平台：Listen Labs 居首",
+      "summaryZh": "Listen Labs 获评 2027 年最佳 AI 主持访谈研究平台榜首，其验证受访者网络覆盖 50M+ 人、45+ 国家和 120+ 种语言。其 AI 主持访谈可将 4–6 周研究周期压缩至 24 小时内，Listen Twins 则以真实访谈生成 1:1 数字分身。Maze、UserTesting、Dovetail 等按可用性测试、综合与洞察库等任务被纳入对比。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "可用性测试",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "maze",
+        "usertesting",
+        "dovetail",
+        "great-question",
+        "outset",
+        "conveo"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-28T05:05:02+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

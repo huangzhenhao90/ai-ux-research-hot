@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:06:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:40:24 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 解读品牌追踪中知名度平台期的成因与排查顺序</title>
+      <link>https://listenlabs.com/articles/brand-tracking-awareness-plateau-problems/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/brand-tracking-awareness-plateau-problems/</guid>
+      <pubDate>Mon, 28 Dec 2026 05:06:02 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 撰文解读品牌追踪中知名度曲线走平的成因，将其分为辅助认知的真实上限、抽样噪声与追踪设计不一致三种。文章以每波 1,000 名受访者、比例接近 50% 为例，指出 95% 置信区间误差约 ±3.1 点，不足约 4 点的变动通常落在抽样噪声内，并引用 Hanover Research 2026 年 12 月对 500 名企业领导人的调查称，96% 表示其项目产出的报告多于可行动的洞察。Listen Labs Pulse 把开放式对话并入同一波次，用于追查分数变动背后的原因。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>把 UX 研究综合交给 AI 的风险</title>
       <link>https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4</link>
@@ -88,6 +97,15 @@
       <description>Listen Labs 讲解在同一项研究中把 choice-based conjoint 与 AI 主持访谈结合的做法：先让受访者完成不被打断的选择任务，用来估计属性重要性、水平偏好和价格溢价；再由 AI 主持人在选择结束后追问受访者刚刚做出的取舍。文章建议把追问放在最后一个选择任务之后、用于校验的 holdout 任务上，或放在受访者反复选择 None of these 之后，并把所选套餐的品牌、价格和功能复制到提示词中，以降低中途打断和事后改写已记录选择带来的效用偏差。文中称，截至 2026 年 9 月，Conveo 与 Listen Labs 是在 AI 主持访谈研究中提供 conjoint 或 MaxDiff 研究类型的平台，其中 Listen Labs 把 conjoint 与追问放在同一研究中，由 Research Agent 一并分析数据。</description>
       <category>Listen Labs</category>
       <category>methods</category>
+    </item>
+    <item>
+      <title>论文研究 LLM 智能体执行可用性测试需要多少样本</title>
+      <link>https://arxiv.org/abs/2612.36825v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.36825v1</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一篇论文探讨 LLM 智能体重复执行可用性测试时需要多少样本量，指出仅凭已发现问题无法判断规模。研究引入含 60 个预埋缺陷的 PlantedUX 网站并完成 174 次多模型智能体测试，说明发现曲线存在不可识别性与隐性天花板偏差，经典样本量规则可能严重低估所需规模。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
+      <category>research</category>
     </item>
     <item>
       <title>Jakob Nielsen UX Roundup：Anthropic 研究显示 AI 使用时长与幸福感无关，问卷措辞会翻转结论</title>
@@ -439,24 +457,6 @@
       <description>Listen Labs 增长负责人 Anish Rao 撰文介绍一套有限预算下的初创公司客户研究流程，主张先写清要做的决策，再匹配成本最低的可信方法，并预先设定停止标准。文章列出 US Census Business Builder、BLS、SBA、Google Trends、Keyword Planner 和 Meta Ad Library 等免费来源，用于市场规模测算、竞品定位和需求信号，称竞品拆解可在一下午完成，自建方案现实总预算约 $0–$100。文章也指出 DIY 方法在样本质量、主持深度和欺诈风险上有上限，并推广 Listen Labs 的 50M+ 已验证受访者网络、45+ 国家和 24 小时交付能力。</description>
       <category>Listen Labs</category>
       <category>methods</category>
-    </item>
-    <item>
-      <title>AI 语音访谈研究：丰富自述数据把 AI 模拟准确率从 60.4% 提升至 72.8%</title>
-      <link>https://arxiv.org/abs/2411.10109</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2411.10109</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:00 GMT</pubDate>
-      <description>研究团队开发 AI 语音访谈工具，按 American Voices Project 流程对 1,052 名美国成年人进行两小时访谈，并让其完成问卷与行为实验，比较不同提示方式的模拟准确率。在 GSS 条目上，仅用人口统计学提示的模拟准确率为 60.4%，用访谈或问卷分别达 69.4% 和 69.3%，两者结合为 72.8%，参与者两周重测一致性为 79.5%。结合访谈与问卷的模拟把八项样本层面统计失真缺口中位数缩小 53.5%，在目标问题上用其他参与者自述微调的开放权重模型达 75.2% 并缩小 69.3%，但两类模型都未减少经济博弈中的超理性。</description>
-      <category>arXiv cs.HC</category>
-      <category>research</category>
-    </item>
-    <item>
-      <title>MeasuringU 研究：AI 与人类主持访谈能否挖出相同的事实</title>
-      <link>https://measuringu.com/do-ai-and-human-moderators-uncover-the-same-facts/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=do-ai-and-human-moderators-uncover-the-same-facts</link>
-      <guid isPermaLink="true">https://measuringu.com/do-ai-and-human-moderators-uncover-the-same-facts/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=do-ai-and-human-moderators-uncover-the-same-facts</guid>
-      <pubDate>Tue, 17 Nov 2026 23:46:31 GMT</pubDate>
-      <description>MeasuringU 用 20 名参与者做随机对照实验，人类主持访谈平均检出 35% 的甄别问卷事实，AI 主持访谈为 21%，16 个百分点的差距统计显著（t(17.1)=3.51，p = .003）。平均每场人类会话检出 4.5 条事实，AI 会话 2.6 条，10 场 AI 会话中只有 1 场超过人类平均水平。AI 主持由 Gemini 3 Flash 与两位 MeasuringU 研究员的写实虚拟形象和声音构成，双方使用同一份五个提示词的讨论指南，且都不知道甄别问卷内容。</description>
-      <category>MeasuringU（Jeff Sauro）</category>
-      <category>research</category>
     </item>
   </channel>
 </rss>

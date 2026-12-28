@@ -3,7 +3,7 @@
   "label": "工具",
   "section": "工具发布/更新",
   "commentary": false,
-  "count": 45,
+  "count": 46,
   "items": [
     {
       "id": "a5f46290272974dd",
@@ -965,6 +965,41 @@
       "itemType": null,
       "publishedAt": "2026-12-10T17:27:53+00:00",
       "discoveredAt": "2026-12-11T09:59:54.128479+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "5b5c7f0982554c62",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-moderated-research-platforms/",
+      "title": "The Best AI-Moderated Research Platforms for 2027",
+      "titleZh": "2027 年最佳 AI 主持访谈研究平台：Listen Labs 居首",
+      "summaryZh": "Listen Labs 获评 2027 年最佳 AI 主持访谈研究平台榜首，其验证受访者网络覆盖 50M+ 人、45+ 国家和 120+ 种语言。其 AI 主持访谈可将 4–6 周研究周期压缩至 24 小时内，Listen Twins 则以真实访谈生成 1:1 数字分身。Maze、UserTesting、Dovetail 等按可用性测试、综合与洞察库等任务被纳入对比。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "可用性测试",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "maze",
+        "usertesting",
+        "dovetail",
+        "great-question",
+        "outset",
+        "conveo"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-28T05:05:02+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

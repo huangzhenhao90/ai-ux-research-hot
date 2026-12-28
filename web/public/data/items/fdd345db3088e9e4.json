@@ -1,0 +1,26 @@
+{
+  "id": "fdd345db3088e9e4",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.36825v1",
+  "title": "可用性研究需要多少个智能体？",
+  "titleZh": "论文研究 LLM 智能体执行可用性测试需要多少样本",
+  "summaryZh": "一篇论文探讨 LLM 智能体重复执行可用性测试时需要多少样本量，指出仅凭已发现问题无法判断规模。研究引入含 60 个预埋缺陷的 PlantedUX 网站并完成 174 次多模型智能体测试，说明发现曲线存在不可识别性与隐性天花板偏差，经典样本量规则可能严重低估所需规模。",
+  "reason": "研究用含 60 个预埋缺陷的 PlantedUX 做 174 次多模型测试，说明发现曲线难以识别规模，经典样本量规则可能低估所需数量。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "可用性测试",
+    "Agent"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-12-21T16:00:00+00:00",
+  "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

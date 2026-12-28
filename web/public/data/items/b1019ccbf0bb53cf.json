@@ -1,0 +1,27 @@
+{
+  "id": "b1019ccbf0bb53cf",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/brand-tracking-awareness-plateau-problems/",
+  "title": "What a Brand Awareness Plateau Really Means",
+  "titleZh": "Listen Labs 解读品牌追踪中知名度平台期的成因与排查顺序",
+  "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文解读品牌追踪中知名度曲线走平的成因，将其分为辅助认知的真实上限、抽样噪声与追踪设计不一致三种。文章以每波 1,000 名受访者、比例接近 50% 为例，指出 95% 置信区间误差约 ±3.1 点，不足约 4 点的变动通常落在抽样噪声内，并引用 Hanover Research 2026 年 12 月对 500 名企业领导人的调查称，96% 表示其项目产出的报告多于可行动的洞察。Listen Labs Pulse 把开放式对话并入同一波次，用于追查分数变动背后的原因。",
+  "reason": "文章把知名度平台期拆成市场天花板、抽样噪声与追踪设计漂移三种成因，并给出逐项排查顺序，可迁移到品牌追踪的波动判断。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-28T05:06:02+00:00",
+  "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

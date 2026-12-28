@@ -15,6 +15,7 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 
 ## 最新精选
 
+- [Listen Labs 解读品牌追踪中知名度平台期的成因与排查顺序](https://listenlabs.com/articles/brand-tracking-awareness-plateau-problems/)：Listen Labs 增长负责人 Anish Rao 撰文解读品牌追踪中知名度曲线走平的成因，将其分为辅助认知的真实上限、抽样噪声与追踪设计不一致三种。文章以每波 1,000 名受访者、比例接近 50% 为例，指出 95% 置信区间误差…（Listen Labs，2026-12-28）
 - [把 UX 研究综合交给 AI 的风险](https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4)：一位 UX 从业者撰文分析，即使 AI 生成的定性综合每条陈述都属实，仍可能因证据选取不完整和语境压缩而整体误导产品团队。文章以某大型国际快消品牌的 12 人访谈为例，说明把相似表述聚成同一主题会掩盖用户未使用 App 的四类不同原因。文…（UX Collective，2026-12-27）
 - [Listen Labs 分享品牌追踪数据质量诊断指南](https://listenlabs.com/articles/troubleshoot-brand-tracking-data-quality/)：Listen Labs 增长负责人 Anish Rao 分享品牌追踪数据质量诊断指南，按异常指标排查样本、问卷、加权与数字埋点原因。指南提出同波次竞品变化、细分人群模式以及加权与未加权结果是否一致三项检查，并引用 Meaningful 的…（Listen Labs，2026-12-26）
 - [如何为 AI 主持的可用性测试撰写任务题](https://listenlabs.com/articles/ai-moderated-usability-task-questions/)：Listen Labs 增长负责人 Anish Rao 给出为 AI 主持可用性测试撰写任务题的框架，要求任务只陈述用户在现实中会有的目标，不点出按钮、菜单或操作路径。每个任务需配一个可观察的成功信号，并在任务结束后立即用 7 点量表收集…（Listen Labs，2026-12-25）
@@ -24,6 +25,7 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [哪些 AI 平台不用客户数据训练模型：OpenAI、Anthropic、Google 与 Perplexity 条款对照](https://listenlabs.com/articles/ai-platforms-training-customer-data/)：Listen Labs 撰文对比 OpenAI、Anthropic、Google 与 Perplexity 的客户数据使用条款，指出消费与免费层级常默认把内容用于训练，商业、企业与 API 层级一般排除训练。文章指出，即便供应商承诺不训练…（Listen Labs，2026-12-23）
 - [LLM角色设定用于自动化评估：基于27个以人为中心数据集提出11条设计指南](https://arxiv.org/abs/2612.39256v1)：一项研究分析27个以人为中心的开放数据集，考察LLM角色画像在自动化评估中何时有效，并据此提出11条设计指南。研究发现角色设定有助于发现用户特有问题，但会增加误报；个体历史评分能提高预测准确度却不改善条目排序，多角色重复提问的额外预测价值…（ur-ai-papers（用户与交互 AI 论文库），2026-12-23）
 - [Listen Labs 如何把 choice-based conjoint 与 AI 追问结合](https://listenlabs.com/articles/conjoint-ai-follow-up-questions/)：Listen Labs 讲解在同一项研究中把 choice-based conjoint 与 AI 主持访谈结合的做法：先让受访者完成不被打断的选择任务，用来估计属性重要性、水平偏好和价格溢价；再由 AI 主持人在选择结束后追问受访者刚刚…（Listen Labs，2026-12-22）
+- [论文研究 LLM 智能体执行可用性测试需要多少样本](https://arxiv.org/abs/2612.36825v1)：一篇论文探讨 LLM 智能体重复执行可用性测试时需要多少样本量，指出仅凭已发现问题无法判断规模。研究引入含 60 个预埋缺陷的 PlantedUX 网站并完成 174 次多模型智能体测试，说明发现曲线存在不可识别性与隐性天花板偏差，经典样…（ur-ai-papers（用户与交互 AI 论文库），2026-12-22）
 - [Jakob Nielsen UX Roundup：Anthropic 研究显示 AI 使用时长与幸福感无关，问卷措辞会翻转结论](https://jakobnielsenphd.substack.com/p/ux-roundup-20261218)：Jakob Nielsen 的 UX Roundup 汇总 Anthropic 对 2,192 名 Claude 用户的调查，发现 AI 使用时长与四项福祉得分几乎没有关联，而使用的意图性相关最强（自我认知 r=0.36、人际关系 r=0…（Jakob Nielsen on UX，2026-12-18）
 - [作者为耶鲁研讨会搭建 Signal Archive，以四条规则约束 AI 归档发言](https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29?source=rss----138adf9c44c---4)：作者为 2026 年 10 月 29 至 31 日在耶鲁举办的 World-Ecologies in Formation（J. Irwin Miller Symposium）搭建了名为 Signal Archive 的 AI 归档系统，并…（UX Collective，2026-12-16）
 - [AAPOR 呼吁 USPS 重新考虑可能削弱调查研究的拟议变更](https://aapor.org/announcements/aapor-urges-usps-to-reconsider-proposed-changes-that-could-undermine-survey-research/)：美国民意研究协会（AAPOR）呼吁美国邮政（USPS）重新考虑可能削弱调查研究的拟议变更。该协会就邮政服务调整对调查研究的影响公开表态。（AAPOR（美国民意研究协会），2026-12-16）
@@ -43,7 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [设计师如何将以人为本的方法带入 AI 评测](https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4)：作者主张设计师应参与 AI 评测标准的制定，而不是在标准确定后才被拉进流程。文中给出三个切入点，即撰写评测标准、审查测试集、对失败排序，并以 Figma 的 Make 为例说明设计与产品人员参与评测，用约 1,000 个示例和 1 至 4…（UX Collective，2026-12-08）
 - [如何把机器学习用于定性研究，Listen Labs 给出方法分工与复核建议](https://listenlabs.com/articles/machine-learning-qualitative-research/)：Listen Labs 发布指南，说明机器学习可用于定性研究的设计、转写、初始编码与主题发现，解释与反思仍由研究者负责。文中引用 2026 年 JAMIA Open 的一项研究，称多步 LLM 辅助主题分析框架对人工参照标准达到 100%…（Listen Labs，2026-12-05）
 - [发布 UX 研究方法速查表，对应产品开发四个阶段](https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication)：的 UX 研究方法速查表把研究方法与配套活动对应到 Discover、Explore、Test、Listen 四个产品开发阶段。文章说明这些方法与活动并非某一阶段专属，同一方法可用于多个阶段，速查表标注的是它最可能发挥作用的环节，并回应了…（Nielsen Norman Group，2026-12-04）
-- [研究探测LLM对895名调查受访者的表征，人格文本提示优于人口属性](https://arxiv.org/abs/2612.09065v1)：一项研究比较了用人口属性与社交媒体叙事人格提示LLM来模拟895名调查受访者时的内部表征，发现人格文本对意识形态和投票选择的利用显著优于人口属性。模型答案可由隐藏状态部分解码，人口属性带来的增益甚微，但年龄与性别仍可被推断。（ur-ai-papers（用户与交互 AI 论文库），2026-12-05）
-- [作者回访 AI 用户发现使用量上升但信任下降，讨论出错后的责任归属](https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4)：作者在 2025 年与 2026 年底分别访谈 AI 用户，发现使用量上升的同时信任下降，关注点从 AI 是否准确转向出错后由谁负责。文中引用 University of Melbourne 与 KPMG 的研究称，66% 的受访者经常使…（UX Collective，2026-12-03）
 
-（更多 119 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 121 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

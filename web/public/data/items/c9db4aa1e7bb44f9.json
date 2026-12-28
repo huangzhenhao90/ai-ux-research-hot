@@ -1,0 +1,30 @@
+{
+  "id": "c9db4aa1e7bb44f9",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/scale-user-interviews-ai/",
+  "title": "How to Scale User Interviews With AI",
+  "titleZh": "Listen Labs 如何用 AI 规模化用户访谈",
+  "summaryZh": "Listen Labs 讲解如何用 AI 主持访谈扩大用户研究规模：可并行运行数百场访谈，把 4–6 周周期压缩到 24 小时内，回答长度是平均水平的 3x。其 50M+ 验证受访者网络覆盖 45+ 国家、120+ 语言，Quality Guard 核查参与者真实性。Research Agent 把数百份转录稿转成可交付洞察，每条发现都链接到原始引文与片段。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "AI 访谈",
+    "招募/样本",
+    "定性分析",
+    "转写/编码"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-28T05:04:55+00:00",
+  "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

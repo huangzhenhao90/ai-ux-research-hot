@@ -1,0 +1,25 @@
+{
+  "id": "cb49182b5b8b7b7f",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "ACM Transactions on Interactive Intelligent Systems",
+  "venue": "ACM Transactions on Interactive Intelligent Systems",
+  "tier": "T2",
+  "url": "https://doi.org/10.1145/3875651",
+  "title": "静态与基于LLM的交互式支架用于可视数据分析：一项探索性研究",
+  "titleZh": "静态与基于 LLM 的交互式支架用于可视数据分析：一项探索性研究",
+  "summaryZh": "一项 26 人对照研究比较了静态指南与不读取数据的 LLM 交互式支架，后者提供考虑混杂因素、反思数据偏差和避免因果推断等程序性支架。结果显示，LLM 支架使用户探索更多属性、后续答案质量更高，并更常讨论混杂因素、学会系统分析方法。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "学术 HCI"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-21T16:00:00+00:00",
+  "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

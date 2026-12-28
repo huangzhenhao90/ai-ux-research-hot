@@ -3,7 +3,7 @@
   "label": "论文",
   "section": "研究与证据",
   "commentary": false,
-  "count": 157,
+  "count": 159,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -205,6 +205,31 @@
       "itemType": "research_paper",
       "publishedAt": "2026-11-06T16:00:00+00:00",
       "discoveredAt": "2026-11-10T12:14:19.339820+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "fdd345db3088e9e4",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.36825v1",
+      "title": "可用性研究需要多少个智能体？",
+      "titleZh": "论文研究 LLM 智能体执行可用性测试需要多少样本",
+      "summaryZh": "一篇论文探讨 LLM 智能体重复执行可用性测试时需要多少样本量，指出仅凭已发现问题无法判断规模。研究引入含 60 个预埋缺陷的 PlantedUX 网站并完成 174 次多模型智能体测试，说明发现曲线存在不可识别性与隐性天花板偏差，经典样本量规则可能严重低估所需规模。",
+      "reason": "研究用含 60 个预埋缺陷的 PlantedUX 做 174 次多模型测试，说明发现曲线难以识别规模，经典样本量规则可能低估所需数量。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "可用性测试",
+        "Agent"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -2140,6 +2165,30 @@
       "itemType": null,
       "publishedAt": "2026-12-22T05:00:00+00:00",
       "discoveredAt": "2026-12-23T00:12:07.257996+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "cb49182b5b8b7b7f",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "ACM Transactions on Interactive Intelligent Systems",
+      "venue": "ACM Transactions on Interactive Intelligent Systems",
+      "tier": "T2",
+      "url": "https://doi.org/10.1145/3875651",
+      "title": "静态与基于LLM的交互式支架用于可视数据分析：一项探索性研究",
+      "titleZh": "静态与基于 LLM 的交互式支架用于可视数据分析：一项探索性研究",
+      "summaryZh": "一项 26 人对照研究比较了静态指南与不读取数据的 LLM 交互式支架，后者提供考虑混杂因素、反思数据偏差和避免因果推断等程序性支架。结果显示，LLM 支架使用户探索更多属性、后续答案质量更高，并更常讨论混杂因素、学会系统分析方法。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 197,
+  "count": 200,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -2253,6 +2253,35 @@
       "relation": null
     },
     {
+      "id": "c9db4aa1e7bb44f9",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/scale-user-interviews-ai/",
+      "title": "How to Scale User Interviews With AI",
+      "titleZh": "Listen Labs 如何用 AI 规模化用户访谈",
+      "summaryZh": "Listen Labs 讲解如何用 AI 主持访谈扩大用户研究规模：可并行运行数百场访谈，把 4–6 周周期压缩到 24 小时内，回答长度是平均水平的 3x。其 50M+ 验证受访者网络覆盖 45+ 国家、120+ 语言，Quality Guard 核查参与者真实性。Research Agent 把数百份转录稿转成可交付洞察，每条发现都链接到原始引文与片段。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "招募/样本",
+        "定性分析",
+        "转写/编码"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-28T05:04:55+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "caee430384c5b635",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -3346,6 +3375,33 @@
       "relation": null
     },
     {
+      "id": "6153156bdd1b3e4b",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/recovering-from-brand-awareness-drop/",
+      "title": "How to Diagnose and Recover from a Brand Awareness Drop",
+      "titleZh": "Listen Labs：如何诊断并从品牌知名度下滑中恢复",
+      "summaryZh": "Listen Labs 提出 90 天三阶段方法：1–30 天诊断原因，31–60 天重塑定位与信任，61–90 天重建心智可得性。其引用的 Ehrenberg-Bass Institute 57 个停投案例显示，停投一年后销售平均下滑 16%。配套用 Listen Labs Pulse 跨波次固定核心问题并提炼开放对话主题，AI 主持访谈覆盖 120+ 语言、45+ 国家。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "市场研究",
+        "AI 访谈"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-28T05:05:52+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "e6726e31ce1ebf6b",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -4174,6 +4230,41 @@
       "itemType": null,
       "publishedAt": "2026-10-24T05:04:50+00:00",
       "discoveredAt": "2026-10-24T15:31:22.793456+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "5b5c7f0982554c62",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-moderated-research-platforms/",
+      "title": "The Best AI-Moderated Research Platforms for 2027",
+      "titleZh": "2027 年最佳 AI 主持访谈研究平台：Listen Labs 居首",
+      "summaryZh": "Listen Labs 获评 2027 年最佳 AI 主持访谈研究平台榜首，其验证受访者网络覆盖 50M+ 人、45+ 国家和 120+ 种语言。其 AI 主持访谈可将 4–6 周研究周期压缩至 24 小时内，Listen Twins 则以真实访谈生成 1:1 数字分身。Maze、UserTesting、Dovetail 等按可用性测试、综合与洞察库等任务被纳入对比。",
+      "reason": null,
+      "category": "tools",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "可用性测试",
+        "洞察库/ResearchOps"
+      ],
+      "entities": [
+        "listen-labs",
+        "maze",
+        "usertesting",
+        "dovetail",
+        "great-question",
+        "outset",
+        "conveo"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-28T05:05:02+00:00",
+      "discoveredAt": "2026-12-28T18:40:24.411337+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
