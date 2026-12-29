@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:03:13.336005+00:00",
+  "generatedAt": "2026-12-29T22:01:54.232532+00:00",
   "groups": [
     {
       "key": "company",
@@ -156,7 +156,7 @@
       "name": "论文",
       "group": "genre",
       "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-      "count": 155
+      "count": 156
     },
     {
       "slug": "methods",

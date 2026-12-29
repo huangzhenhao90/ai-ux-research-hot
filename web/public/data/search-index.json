@@ -1,5 +1,5 @@
 {
-  "count": 768,
+  "count": 769,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -10584,6 +10584,21 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/bringing-shadow-ai-out-of-the-shadows/",
       "publishedAt": "2026-10-29T12:00:00+00:00"
+    },
+    {
+      "id": "2c87978a36919a32",
+      "title": "Editorial: Introducing the New Research Notes Section",
+      "titleZh": "《International Journal of Market Research》社论：推出 Research Notes 新栏目",
+      "summaryZh": "《International Journal of Market Research》在第 69 卷第 1 期发表社论，介绍新设的 Research Notes 栏目。该社论刊于第 3-11 页，出版时间为 2027 年 1 月。",
+      "tags": [
+        "观点/讨论",
+        "论文/研究"
+      ],
+      "entities": [],
+      "category": "opinion",
+      "sourceName": "International Journal of Market Research",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/14707853261520184?ai=2b4&mi=ehikzz&af=R",
+      "publishedAt": "2026-12-29T05:50:26+00:00"
     },
     {
       "id": "31ffaf69e4db548e",
