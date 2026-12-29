@@ -3,7 +3,7 @@
   "name": "可用性测试",
   "group": "field",
   "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-  "count": 49,
+  "count": 51,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -955,6 +955,32 @@
       "relation": null
     },
     {
+      "id": "a54174aceae8955f",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/test-user-flows-multiple-tabs/",
+      "title": "How to Test Multiple Browser Tabs: A Complete Guide",
+      "titleZh": "如何测试多个浏览器标签页：Listen Labs 完整指南",
+      "summaryZh": "Listen Labs 的完整指南讲解如何测试多浏览器标签页用户流程：Tasks 题型在切换标签时保持浮动窗口可见，Visual Insights 记录带时间戳的屏幕行为。指南建议同用户共用一个浏览器 context、多用户隔离 context；Playwright 原生支持，Cypress 需 @cypress/puppeteer 插件且限 Chromium 系浏览器。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-29T05:06:45+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "ab575948fdc4d9bf",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1278,6 +1304,33 @@
       "itemType": null,
       "publishedAt": "2026-11-30T00:00:00+00:00",
       "discoveredAt": "2026-11-30T20:53:49.388037+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "746f229d954cbe81",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/product-testing-recruitment-challenges/",
+      "title": "Product Testing Recruitment: Challenges and AI Solutions",
+      "titleZh": "Listen Labs 解析产品测试招募挑战与 AI 解决方案",
+      "summaryZh": "Listen Labs 针对产品测试招募中的欺诈、难触达样本与失约问题，给出 Quality Guard 与 Audience Plans 两项 AI 解决方案。其 50M+ 验证网络覆盖 45+ 国家和 120+ 语言，参与者每月最多参与三项研究。AI 主持访谈可同时运行数百场，将研究周期从 4–6 周压缩至 24 小时内。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "可用性测试"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-29T05:06:38+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

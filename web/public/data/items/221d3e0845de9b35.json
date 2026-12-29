@@ -1,0 +1,28 @@
+{
+  "id": "221d3e0845de9b35",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/market-research-screener-questions/",
+  "title": "Market Research Screener Questions: Examples & Templates",
+  "titleZh": "Listen Labs 详解市场研究甄别问卷示例与模板",
+  "summaryZh": "Listen Labs 整理了一份市场研究甄别问卷指南，列出人口统计、品类购买、决策角色等六类题目示例与排除规则。指南建议甄别题通常不超过四五道，并通过干扰项、行为提问和 None of these 选项降低猜答，可疑的开放式回答转人工复核。Listen Labs 还说明其平台每月最多允许受访者参与三项研究，并由 Quality Guard 按行为与意图数据匹配受访者。",
+  "reason": "指南把市场研究甄别题拆成六类场景，给出排除规则、干扰项设计、题量与提问顺序，研究团队可据此改写现有招募问卷。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "招募/样本",
+    "问卷/定量"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "tutorial_explainer",
+  "publishedAt": "2026-12-29T05:06:16+00:00",
+  "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
+  "status": "selected",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

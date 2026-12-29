@@ -3,7 +3,7 @@
   "name": "定性分析",
   "group": "field",
   "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-  "count": 193,
+  "count": 194,
   "items": [
     {
       "id": "17aa5dce6e93a86c",
@@ -3806,6 +3806,34 @@
       "itemType": null,
       "publishedAt": "2025-07-16T16:36:00+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f54dbf646fbfdd38",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/qualitative-research-in-ux/",
+      "title": "Qualitative UX Research: Methods, Analysis & Best Practices",
+      "titleZh": "Listen Labs：定性 UX 研究方法、分析与最佳实践",
+      "summaryZh": "Listen Labs 梳理定性 UX 研究方法、分析与最佳实践，覆盖从发现、概念测试到上线后的方法选择。Listen Labs 的 Research Agent 可将访谈数据转化为主题、图表和精彩集锦，一键交付物不到一分钟即可就绪。MeasuringU 分析发现平均未出席率约 8%，研究者需多招募约 19% 的参与者。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-29T05:06:27+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

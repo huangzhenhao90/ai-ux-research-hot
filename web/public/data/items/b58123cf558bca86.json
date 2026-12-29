@@ -1,0 +1,29 @@
+{
+  "id": "b58123cf558bca86",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/best-ai-research-assistants-2027/",
+  "title": "Best AI Research Assistants for Customer Insight in 2027",
+  "titleZh": "2027 年客户洞察最佳 AI 研究助手：Listen Labs 为何领先",
+  "summaryZh": "Listen Labs 在 2027 年客户洞察 AI 研究助手盘点中获评最佳，平台整合招募、AI 主持访谈、分析与报告。它从 50M+ 验证受访者网络和 45+ 国家招募，支持 120+ 语言，并称可在 24 小时内交付分析与报告。Elicit、Consensus 等学术文献工具不招募受访者，ChatGPT、Google Gemini 等通用助手缺少真人访谈能力。",
+  "reason": null,
+  "category": "opinion",
+  "tags": [
+    "观点/讨论",
+    "AI 访谈",
+    "合成用户",
+    "市场研究"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-29T05:06:09+00:00",
+  "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

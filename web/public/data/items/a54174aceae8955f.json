@@ -1,0 +1,27 @@
+{
+  "id": "a54174aceae8955f",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/test-user-flows-multiple-tabs/",
+  "title": "How to Test Multiple Browser Tabs: A Complete Guide",
+  "titleZh": "如何测试多个浏览器标签页：Listen Labs 完整指南",
+  "summaryZh": "Listen Labs 的完整指南讲解如何测试多浏览器标签页用户流程：Tasks 题型在切换标签时保持浮动窗口可见，Visual Insights 记录带时间戳的屏幕行为。指南建议同用户共用一个浏览器 context、多用户隔离 context；Playwright 原生支持，Cypress 需 @cypress/puppeteer 插件且限 Chromium 系浏览器。",
+  "reason": null,
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "可用性测试"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": null,
+  "publishedAt": "2026-12-29T05:06:45+00:00",
+  "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

@@ -1,5 +1,5 @@
 {
-  "count": 763,
+  "count": 768,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1780,6 +1780,24 @@
       "sourceName": "Listen Labs",
       "url": "https://listenlabs.com/articles/ai-digital-twin-case-studies/",
       "publishedAt": "2026-11-05T05:09:03+00:00"
+    },
+    {
+      "id": "221d3e0845de9b35",
+      "title": "Market Research Screener Questions: Examples & Templates",
+      "titleZh": "Listen Labs 详解市场研究甄别问卷示例与模板",
+      "summaryZh": "Listen Labs 整理了一份市场研究甄别问卷指南，列出人口统计、品类购买、决策角色等六类题目示例与排除规则。指南建议甄别题通常不超过四五道，并通过干扰项、行为提问和 None of these 选项降低猜答，可疑的开放式回答转人工复核。Listen Labs 还说明其平台每月最多允许受访者参与三项研究，并由 Quality Guard 按行为与意图数据匹配受访者。",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/market-research-screener-questions/",
+      "publishedAt": "2026-12-29T05:06:16+00:00"
     },
     {
       "id": "acc411c1672044ac",
@@ -7828,6 +7846,23 @@
       "publishedAt": "2025-02-25T11:29:07+00:00"
     },
     {
+      "id": "a54174aceae8955f",
+      "title": "How to Test Multiple Browser Tabs: A Complete Guide",
+      "titleZh": "如何测试多个浏览器标签页：Listen Labs 完整指南",
+      "summaryZh": "Listen Labs 的完整指南讲解如何测试多浏览器标签页用户流程：Tasks 题型在切换标签时保持浮动窗口可见，Visual Insights 记录带时间戳的屏幕行为。指南建议同用户共用一个浏览器 context、多用户隔离 context；Playwright 原生支持，Cypress 需 @cypress/puppeteer 插件且限 Chromium 系浏览器。",
+      "tags": [
+        "方法/实践",
+        "可用性测试"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/test-user-flows-multiple-tabs/",
+      "publishedAt": "2026-12-29T05:06:45+00:00"
+    },
+    {
       "id": "f293966fae3fa76c",
       "title": "Quirkos Unwrapped 2026: Highlighting amazing research by Quirkos users",
       "titleZh": "Quirkos Unwrapped 2026：盘点 Quirkos 用户的定性研究",
@@ -9029,6 +9064,25 @@
       "sourceName": "Quirkos",
       "url": "https://www.quirkos.com/blog/post/queer-theory-and-qualitative-methods-an-unlikely-marriage/",
       "publishedAt": "2025-07-16T16:36:00+00:00"
+    },
+    {
+      "id": "f54dbf646fbfdd38",
+      "title": "Qualitative UX Research: Methods, Analysis & Best Practices",
+      "titleZh": "Listen Labs：定性 UX 研究方法、分析与最佳实践",
+      "summaryZh": "Listen Labs 梳理定性 UX 研究方法、分析与最佳实践，覆盖从发现、概念测试到上线后的方法选择。Listen Labs 的 Research Agent 可将访谈数据转化为主题、图表和精彩集锦，一键交付物不到一分钟即可就绪。MeasuringU 分析发现平均未出席率约 8%，研究者需多招募约 19% 的参与者。",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/qualitative-research-in-ux/",
+      "publishedAt": "2026-12-29T05:06:27+00:00"
     },
     {
       "id": "6153156bdd1b3e4b",
@@ -11055,6 +11109,24 @@
       "publishedAt": "2026-10-22T05:00:45+00:00"
     },
     {
+      "id": "746f229d954cbe81",
+      "title": "Product Testing Recruitment: Challenges and AI Solutions",
+      "titleZh": "Listen Labs 解析产品测试招募挑战与 AI 解决方案",
+      "summaryZh": "Listen Labs 针对产品测试招募中的欺诈、难触达样本与失约问题，给出 Quality Guard 与 Audience Plans 两项 AI 解决方案。其 50M+ 验证网络覆盖 45+ 国家和 120+ 语言，参与者每月最多参与三项研究。AI 主持访谈可同时运行数百场，将研究周期从 4–6 周压缩至 24 小时内。",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "可用性测试"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/product-testing-recruitment-challenges/",
+      "publishedAt": "2026-12-29T05:06:38+00:00"
+    },
+    {
       "id": "87f835027a0e1b15",
       "title": "The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence",
       "titleZh": "可穿戴设备作为 N-of-1 试验的一部分：测量误差、反馈与智能体 AI 的作用",
@@ -11227,6 +11299,25 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "b58123cf558bca86",
+      "title": "Best AI Research Assistants for Customer Insight in 2027",
+      "titleZh": "2027 年客户洞察最佳 AI 研究助手：Listen Labs 为何领先",
+      "summaryZh": "Listen Labs 在 2027 年客户洞察 AI 研究助手盘点中获评最佳，平台整合招募、AI 主持访谈、分析与报告。它从 50M+ 验证受访者网络和 45+ 国家招募，支持 120+ 语言，并称可在 24 小时内交付分析与报告。Elicit、Consensus 等学术文献工具不招募受访者，ChatGPT、Google Gemini 等通用助手缺少真人访谈能力。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-ai-research-assistants-2027/",
+      "publishedAt": "2026-12-29T05:06:09+00:00"
     },
     {
       "id": "bebeb88578b0dc9c",

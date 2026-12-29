@@ -3,7 +3,7 @@
   "name": "方法",
   "group": "genre",
   "definition": "能照着做的研究流程、模板与质检办法。",
-  "count": 320,
+  "count": 324,
   "items": [
     {
       "id": "efc712223f56320e",
@@ -877,6 +877,33 @@
       "itemType": "tutorial_explainer",
       "publishedAt": "2026-11-05T05:09:03+00:00",
       "discoveredAt": "2026-11-05T11:56:25.802047+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
+    {
+      "id": "221d3e0845de9b35",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/market-research-screener-questions/",
+      "title": "Market Research Screener Questions: Examples & Templates",
+      "titleZh": "Listen Labs 详解市场研究甄别问卷示例与模板",
+      "summaryZh": "Listen Labs 整理了一份市场研究甄别问卷指南，列出人口统计、品类购买、决策角色等六类题目示例与排除规则。指南建议甄别题通常不超过四五道，并通过干扰项、行为提问和 None of these 选项降低猜答，可疑的开放式回答转人工复核。Listen Labs 还说明其平台每月最多允许受访者参与三项研究，并由 Quality Guard 按行为与意图数据匹配受访者。",
+      "reason": "指南把市场研究甄别题拆成六类场景，给出排除规则、干扰项设计、题量与提问顺序，研究团队可据此改写现有招募问卷。",
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "问卷/定量"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": "tutorial_explainer",
+      "publishedAt": "2026-12-29T05:06:16+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
       "status": "selected",
       "dupOf": null,
       "relation": "different"
@@ -5774,6 +5801,32 @@
       "relation": null
     },
     {
+      "id": "a54174aceae8955f",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/test-user-flows-multiple-tabs/",
+      "title": "How to Test Multiple Browser Tabs: A Complete Guide",
+      "titleZh": "如何测试多个浏览器标签页：Listen Labs 完整指南",
+      "summaryZh": "Listen Labs 的完整指南讲解如何测试多浏览器标签页用户流程：Tasks 题型在切换标签时保持浮动窗口可见，Visual Insights 记录带时间戳的屏幕行为。指南建议同用户共用一个浏览器 context、多用户隔离 context；Playwright 原生支持，Cypress 需 @cypress/puppeteer 插件且限 Chromium 系浏览器。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "可用性测试"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-29T05:06:45+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "6b5661c61e9cdbf7",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -6682,6 +6735,34 @@
       "itemType": null,
       "publishedAt": "2025-07-16T16:36:00+00:00",
       "discoveredAt": "2026-10-22T03:45:39.057677+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "f54dbf646fbfdd38",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/qualitative-research-in-ux/",
+      "title": "Qualitative UX Research: Methods, Analysis & Best Practices",
+      "titleZh": "Listen Labs：定性 UX 研究方法、分析与最佳实践",
+      "summaryZh": "Listen Labs 梳理定性 UX 研究方法、分析与最佳实践，覆盖从发现、概念测试到上线后的方法选择。Listen Labs 的 Research Agent 可将访谈数据转化为主题、图表和精彩集锦，一键交付物不到一分钟即可就绪。MeasuringU 分析发现平均未出席率约 8%，研究者需多招募约 19% 的参与者。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-29T05:06:27+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -7983,6 +8064,33 @@
       "itemType": null,
       "publishedAt": "2026-11-18T05:09:20+00:00",
       "discoveredAt": "2026-11-18T16:59:22.262524+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "746f229d954cbe81",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/product-testing-recruitment-challenges/",
+      "title": "Product Testing Recruitment: Challenges and AI Solutions",
+      "titleZh": "Listen Labs 解析产品测试招募挑战与 AI 解决方案",
+      "summaryZh": "Listen Labs 针对产品测试招募中的欺诈、难触达样本与失约问题，给出 Quality Guard 与 Audience Plans 两项 AI 解决方案。其 50M+ 验证网络覆盖 45+ 国家和 120+ 语言，参与者每月最多参与三项研究。AI 主持访谈可同时运行数百场，将研究周期从 4–6 周压缩至 24 小时内。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "招募/样本",
+        "可用性测试"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-29T05:06:38+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

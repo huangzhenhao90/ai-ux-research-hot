@@ -3,7 +3,7 @@
   "name": "AI 访谈",
   "group": "field",
   "definition": "AI 主持或辅助访谈的实践、工具与效度证据。",
-  "count": 200,
+  "count": 202,
   "items": [
     {
       "id": "fb5f5b4c25f7223f",
@@ -3375,6 +3375,34 @@
       "relation": null
     },
     {
+      "id": "f54dbf646fbfdd38",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/qualitative-research-in-ux/",
+      "title": "Qualitative UX Research: Methods, Analysis & Best Practices",
+      "titleZh": "Listen Labs：定性 UX 研究方法、分析与最佳实践",
+      "summaryZh": "Listen Labs 梳理定性 UX 研究方法、分析与最佳实践，覆盖从发现、概念测试到上线后的方法选择。Listen Labs 的 Research Agent 可将访谈数据转化为主题、图表和精彩集锦，一键交付物不到一分钟即可就绪。MeasuringU 分析发现平均未出席率约 8%，研究者需多招募约 19% 的参与者。",
+      "reason": null,
+      "category": "methods",
+      "tags": [
+        "方法/实践",
+        "AI 访谈",
+        "定性分析",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-29T05:06:27+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "6153156bdd1b3e4b",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -4882,6 +4910,34 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "b58123cf558bca86",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-ai-research-assistants-2027/",
+      "title": "Best AI Research Assistants for Customer Insight in 2027",
+      "titleZh": "2027 年客户洞察最佳 AI 研究助手：Listen Labs 为何领先",
+      "summaryZh": "Listen Labs 在 2027 年客户洞察 AI 研究助手盘点中获评最佳，平台整合招募、AI 主持访谈、分析与报告。它从 50M+ 验证受访者网络和 45+ 国家招募，支持 120+ 语言，并称可在 24 小时内交付分析与报告。Elicit、Consensus 等学术文献工具不招募受访者，ChatGPT、Google Gemini 等通用助手缺少真人访谈能力。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-29T05:06:09+00:00",
+      "discoveredAt": "2026-12-29T12:03:13.336005+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
