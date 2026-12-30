@@ -1,5 +1,5 @@
 {
-  "count": 769,
+  "count": 774,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -2023,6 +2023,29 @@
       "publishedAt": "2026-10-01T16:00:00+00:00"
     },
     {
+      "id": "b4b1140eb329e9f2",
+      "title": "Brand Tracking Normative Data: How to Use It Right",
+      "titleZh": "Listen Labs 撰文讲解品牌追踪常模数据的正确使用方法",
+      "summaryZh": "Listen Labs 增长负责人 Anish Rao 撰文说明品牌追踪常模数据的用法，指出外部常模只有在问卷措辞、反应量表和受众甄别都匹配时才能套用到自家追踪项目。文中给出波动判别所需的统计门槛，50% 左右的分数在 n=500 时单波误差约 ±4.4 个百分点，3 个百分点的变化需每波约 2,100 名受访者才能以 95% 置信度识别。文章还区分描述人群水平的绝对品牌健康常模与衡量广告效果的增量常模，并提到 Listen Labs Pulse 可与 Qualtrics、Decipher 集成。",
+      "tags": [
+        "方法/实践",
+        "问卷/定量",
+        "市场研究",
+        "Qualtrics"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "ipsos",
+        "kantar",
+        "quantilope"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/brand-tracking-normative-data/",
+      "publishedAt": "2026-12-30T05:12:48+00:00"
+    },
+    {
       "id": "ec78ced89be9436c",
       "title": "Automating a Content-Analysis Codebook for Bodily Exposure in Brand Imagery: Post-Grouped Splits, Codebook-Aligned Person Gating, and Held-Out-Brand Evaluation",
       "titleZh": "品牌图像身体暴露内容分析编码本的自动化：按帖子分组划分、与编码本对齐的人物门控与留出品牌评估",
@@ -2640,6 +2663,23 @@
       "sourceName": "arXiv",
       "url": "https://arxiv.org/abs/2610.30568v1",
       "publishedAt": "2026-10-21T16:00:00+00:00"
+    },
+    {
+      "id": "f61e177b1ac44c2a",
+      "title": "Study Enrollment Feasibility: A Recruitment Planning Guide",
+      "titleZh": "Listen Labs 发布研究招募可行性规划指南，演示如何反推所需的甄别开始量",
+      "summaryZh": "Listen Labs 发布一份研究招募可行性规划指南，主张在承诺预算前用漏斗回溯测算每周所需的甄别开始量。指南示例以 200 份完成访谈、15% 保留缓冲、20% 同意率和 30% 甄别通过率倒推，算出 6 周内每周约需 653 份甄别开始量。文中引用已发表数据显示，99 项 Phase 1 试验中 47.9% 的筛查未通过资格、仅 44.7% 的同意者最终入组；Listen Labs 的 Audience Plans 招募检查与 Quality Guard 可在预算投入前报告样本库规模、甄别通过数与填充预测。",
+      "tags": [
+        "方法/实践",
+        "招募/样本"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "methods",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/will-your-research-study-fill/",
+      "publishedAt": "2026-12-30T05:06:55+00:00"
     },
     {
       "id": "75ac84060de36720",
@@ -7414,6 +7454,30 @@
       "publishedAt": "2026-02-12T09:40:49+00:00"
     },
     {
+      "id": "b6d1ce81c8702408",
+      "title": "The Best Product Testing Tools for 2027",
+      "titleZh": "2027 年最佳产品测试工具：Listen Labs、Maze、UserTesting 等对比",
+      "summaryZh": "Listen Labs 的 2027 年产品测试工具盘点将自身列为端到端首选，并与 Maze、UserTesting、Lyssna、Lookback、Dovetail 等平台对比。其 AI 主持访谈称可在 24 小时内交付结果，已开展超过 100 万场访谈。Maze 免费版每月限 1 项研究、样本库积分每个 $5 且 12 个月过期，UserTesting 第三方报告中位年度合同为 $41,200。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "可用性测试",
+        "Dovetail",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "maze",
+        "usertesting",
+        "dovetail"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/best-product-testing-tools/",
+      "publishedAt": "2026-12-30T05:11:35+00:00"
+    },
+    {
       "id": "42676073872d658d",
       "title": "How to Shorten Your Qualitative Research Timeline",
       "titleZh": "Listen Labs 如何缩短定性研究周期",
@@ -8290,6 +8354,25 @@
       "sourceName": "Dovetail Blog",
       "url": "https://dovetail.com/blog/power-product-strategy-with-customer-intelligence-pms-guide/",
       "publishedAt": "2025-10-08T13:04:00+00:00"
+    },
+    {
+      "id": "be263feae89efbf1",
+      "title": "AI Research Assistant Pricing: What You Need to Know",
+      "titleZh": "AI 研究助手定价：Listen Labs、ChatGPT Plus 等成本拆解",
+      "summaryZh": "Listen Labs 的 AI 研究助手采用平台订阅加参与者 credits 计价，不公开价目表，需通过销售沟通报价。其 Viewer 角色允许只查看结果的利益相关方免费浏览发现，因此增加读者不产生额外席位成本。相比之下，ChatGPT Plus 等 $20/月通用助手只覆盖写作与文献检索，招募、主持访谈与报告需另行预算。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/ai-research-assistant-pricing/",
+      "publishedAt": "2026-12-30T05:07:02+00:00"
     },
     {
       "id": "06d8ba9e58fe77f8",
@@ -11314,6 +11397,27 @@
       "sourceName": "Human-Computer Interaction",
       "url": "https://www.tandfonline.com/doi/full/10.1080/07370024.2024.2392494?af=R",
       "publishedAt": "2024-10-04T05:36:52+00:00"
+    },
+    {
+      "id": "01073ad7876a2da3",
+      "title": "The Best Enterprise Voice of Customer Platforms",
+      "titleZh": "Listen Labs 盘点最佳企业级 VoC 平台：AI 主持访谈对比 Qualtrics XM、Medallia、Gainsight",
+      "summaryZh": "Listen Labs 发布企业级 VoC 平台选购指南，将 AI 主持访谈列为首选类别，并与 Qualtrics XM、Medallia、Gainsight 对比。其 AI 主持访谈称可在 24 小时内出结果，覆盖 45+ 国家、120+ 语言和 50M+ 受访者，Listen Labs Pulse 可与 Qualtrics、Decipher 集成以保留 NPS/CSAT 指标。文中引用一项超过 400 项研究的综述称，用户陈述的意向仅能解释约 28% 的实际行为。",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia"
+      ],
+      "category": "opinion",
+      "sourceName": "Listen Labs",
+      "url": "https://listenlabs.com/articles/enterprise-voice-of-customer-platforms/",
+      "publishedAt": "2026-12-30T05:12:41+00:00"
     },
     {
       "id": "b58123cf558bca86",

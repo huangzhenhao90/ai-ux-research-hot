@@ -3,7 +3,7 @@
   "name": "Medallia",
   "group": "company",
   "definition": "Medallia 的体验与反馈分析产品更新。",
-  "count": 13,
+  "count": 14,
   "items": [
     {
       "id": "22164f1907bfe9e3",
@@ -150,6 +150,36 @@
       "itemType": null,
       "publishedAt": "2026-12-03T18:12:23+00:00",
       "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "01073ad7876a2da3",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/enterprise-voice-of-customer-platforms/",
+      "title": "The Best Enterprise Voice of Customer Platforms",
+      "titleZh": "Listen Labs 盘点最佳企业级 VoC 平台：AI 主持访谈对比 Qualtrics XM、Medallia、Gainsight",
+      "summaryZh": "Listen Labs 发布企业级 VoC 平台选购指南，将 AI 主持访谈列为首选类别，并与 Qualtrics XM、Medallia、Gainsight 对比。其 AI 主持访谈称可在 24 小时内出结果，覆盖 45+ 国家、120+ 语言和 50M+ 受访者，Listen Labs Pulse 可与 Qualtrics、Decipher 集成以保留 NPS/CSAT 指标。文中引用一项超过 400 项研究的综述称，用户陈述的意向仅能解释约 28% 的实际行为。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-30T05:12:41+00:00",
+      "discoveredAt": "2026-12-30T05:19:06.379999+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

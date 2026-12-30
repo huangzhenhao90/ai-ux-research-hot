@@ -5,9 +5,18 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:01:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:19:06 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
+    <item>
+      <title>Listen Labs 撰文讲解品牌追踪常模数据的正确使用方法</title>
+      <link>https://listenlabs.com/articles/brand-tracking-normative-data/</link>
+      <guid isPermaLink="true">https://listenlabs.com/articles/brand-tracking-normative-data/</guid>
+      <pubDate>Wed, 30 Dec 2026 05:12:48 GMT</pubDate>
+      <description>Listen Labs 增长负责人 Anish Rao 撰文说明品牌追踪常模数据的用法，指出外部常模只有在问卷措辞、反应量表和受众甄别都匹配时才能套用到自家追踪项目。文中给出波动判别所需的统计门槛，50% 左右的分数在 n=500 时单波误差约 ±4.4 个百分点，3 个百分点的变化需每波约 2,100 名受访者才能以 95% 置信度识别。文章还区分描述人群水平的绝对品牌健康常模与衡量广告效果的增量常模，并提到 Listen Labs Pulse 可与 Qualtrics、Decipher 集成。</description>
+      <category>Listen Labs</category>
+      <category>methods</category>
+    </item>
     <item>
       <title>Listen Labs 详解市场研究甄别问卷示例与模板</title>
       <link>https://listenlabs.com/articles/market-research-screener-questions/</link>
@@ -447,15 +456,6 @@
       <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
       <description>一项研究以欧洲社会调查画像构建1.4万个LLM合成受访者回答态度题，发现其回答更贴近画像条件均值，却难以追踪真实个体。画像属性所解释的方差远高于人类，个体维度也更少，重复生成仍难补足残余差异，作者据此认为人格提示会造成过度决定并削弱个体真实性。</description>
       <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
-    </item>
-    <item>
-      <title>研究提出 Chiron 基础模型，测量并预测人类行为</title>
-      <link>https://arxiv.org/abs/2611.24830</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.24830</guid>
-      <pubDate>Thu, 19 Nov 2026 05:00:00 GMT</pubDate>
-      <description>研究团队提出 Chiron 基础模型，通过对 LLM 联合微调来表征心理构念、预测个体行为并对齐群体响应分布。训练与评估数据覆盖 36 个行为领域、78 个社会科学实验，含 288,307 条个人记录、1,411,750 条原子行为决策和 99,953 份心理测量评估，涉及 109 个心理构念。作者报告其个体行为预测较前沿 LLM 最高相对提升 28.4%，在社会科学实验仿真中的效应量估计误差降低 82.2%–94.3%。</description>
-      <category>arXiv cs.HC</category>
       <category>research</category>
     </item>
   </channel>

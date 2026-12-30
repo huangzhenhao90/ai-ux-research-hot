@@ -1,0 +1,27 @@
+{
+  "id": "f61e177b1ac44c2a",
+  "sourceId": "listen-labs",
+  "sourceName": "Listen Labs",
+  "venue": null,
+  "tier": "T1",
+  "url": "https://listenlabs.com/articles/will-your-research-study-fill/",
+  "title": "Study Enrollment Feasibility: A Recruitment Planning Guide",
+  "titleZh": "Listen Labs 发布研究招募可行性规划指南，演示如何反推所需的甄别开始量",
+  "summaryZh": "Listen Labs 发布一份研究招募可行性规划指南，主张在承诺预算前用漏斗回溯测算每周所需的甄别开始量。指南示例以 200 份完成访谈、15% 保留缓冲、20% 同意率和 30% 甄别通过率倒推，算出 6 周内每周约需 653 份甄别开始量。文中引用已发表数据显示，99 项 Phase 1 试验中 47.9% 的筛查未通过资格、仅 44.7% 的同意者最终入组；Listen Labs 的 Audience Plans 招募检查与 Quality Guard 可在预算投入前报告样本库规模、甄别通过数与填充预测。",
+  "reason": "指南用漏斗回溯把目标样本换算成每周所需的甄别开始量，并给出公开文献的流失率区间，可用于上线前评估招募可行性。",
+  "category": "methods",
+  "tags": [
+    "方法/实践",
+    "招募/样本"
+  ],
+  "entities": [
+    "listen-labs"
+  ],
+  "itemType": "method_or_template",
+  "publishedAt": "2026-12-30T05:06:55+00:00",
+  "discoveredAt": "2026-12-30T05:19:06.379999+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "different",
+  "related": []
+}

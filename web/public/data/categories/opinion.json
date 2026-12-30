@@ -3,7 +3,7 @@
   "label": "观点",
   "section": "观点与讨论",
   "commentary": true,
-  "count": 170,
+  "count": 173,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -1396,6 +1396,39 @@
       "relation": null
     },
     {
+      "id": "b6d1ce81c8702408",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-product-testing-tools/",
+      "title": "The Best Product Testing Tools for 2027",
+      "titleZh": "2027 年最佳产品测试工具：Listen Labs、Maze、UserTesting 等对比",
+      "summaryZh": "Listen Labs 的 2027 年产品测试工具盘点将自身列为端到端首选，并与 Maze、UserTesting、Lyssna、Lookback、Dovetail 等平台对比。其 AI 主持访谈称可在 24 小时内交付结果，已开展超过 100 万场访谈。Maze 免费版每月限 1 项研究、样本库积分每个 $5 且 12 个月过期，UserTesting 第三方报告中位年度合同为 $41,200。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "可用性测试",
+        "Dovetail",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "maze",
+        "usertesting",
+        "dovetail"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-30T05:11:35+00:00",
+      "discoveredAt": "2026-12-30T05:19:06.379999+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "b2f7fad1d995bf1a",
       "sourceId": "listen-labs",
       "sourceName": "Listen Labs",
@@ -1701,6 +1734,34 @@
       "itemType": null,
       "publishedAt": "2026-06-09T23:00:00+00:00",
       "discoveredAt": "2026-10-22T04:17:43.233437+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "be263feae89efbf1",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/ai-research-assistant-pricing/",
+      "title": "AI Research Assistant Pricing: What You Need to Know",
+      "titleZh": "AI 研究助手定价：Listen Labs、ChatGPT Plus 等成本拆解",
+      "summaryZh": "Listen Labs 的 AI 研究助手采用平台订阅加参与者 credits 计价，不公开价目表，需通过销售沟通报价。其 Viewer 角色允许只查看结果的利益相关方免费浏览发现，因此增加读者不产生额外席位成本。相比之下，ChatGPT Plus 等 $20/月通用助手只覆盖写作与文献检索，招募、主持访谈与报告需另行预算。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "招募/样本",
+        "市场研究"
+      ],
+      "entities": [
+        "listen-labs"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-30T05:07:02+00:00",
+      "discoveredAt": "2026-12-30T05:19:06.379999+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
@@ -3354,6 +3415,36 @@
       "itemType": null,
       "publishedAt": "2026-11-09T05:05:01+00:00",
       "discoveredAt": "2026-11-10T02:35:05.243115+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "01073ad7876a2da3",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/enterprise-voice-of-customer-platforms/",
+      "title": "The Best Enterprise Voice of Customer Platforms",
+      "titleZh": "Listen Labs 盘点最佳企业级 VoC 平台：AI 主持访谈对比 Qualtrics XM、Medallia、Gainsight",
+      "summaryZh": "Listen Labs 发布企业级 VoC 平台选购指南，将 AI 主持访谈列为首选类别，并与 Qualtrics XM、Medallia、Gainsight 对比。其 AI 主持访谈称可在 24 小时内出结果，覆盖 45+ 国家、120+ 语言和 50M+ 受访者，Listen Labs Pulse 可与 Qualtrics、Decipher 集成以保留 NPS/CSAT 指标。文中引用一项超过 400 项研究的综述称，用户陈述的意向仅能解释约 28% 的实际行为。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "合成用户",
+        "定性分析"
+      ],
+      "entities": [
+        "listen-labs",
+        "qualtrics",
+        "medallia"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-30T05:12:41+00:00",
+      "discoveredAt": "2026-12-30T05:19:06.379999+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

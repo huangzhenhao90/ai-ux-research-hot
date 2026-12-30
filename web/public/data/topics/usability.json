@@ -3,7 +3,7 @@
   "name": "可用性测试",
   "group": "field",
   "definition": "AI 参与的可用性测试设计、执行与结果分析。",
-  "count": 51,
+  "count": 52,
   "items": [
     {
       "id": "f6814bcb7610bc7b",
@@ -926,6 +926,39 @@
       "itemType": null,
       "publishedAt": "2026-11-20T18:00:00+00:00",
       "discoveredAt": "2026-11-21T01:08:12.511089+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "b6d1ce81c8702408",
+      "sourceId": "listen-labs",
+      "sourceName": "Listen Labs",
+      "venue": null,
+      "tier": "T1",
+      "url": "https://listenlabs.com/articles/best-product-testing-tools/",
+      "title": "The Best Product Testing Tools for 2027",
+      "titleZh": "2027 年最佳产品测试工具：Listen Labs、Maze、UserTesting 等对比",
+      "summaryZh": "Listen Labs 的 2027 年产品测试工具盘点将自身列为端到端首选，并与 Maze、UserTesting、Lyssna、Lookback、Dovetail 等平台对比。其 AI 主持访谈称可在 24 小时内交付结果，已开展超过 100 万场访谈。Maze 免费版每月限 1 项研究、样本库积分每个 $5 且 12 个月过期，UserTesting 第三方报告中位年度合同为 $41,200。",
+      "reason": null,
+      "category": "opinion",
+      "tags": [
+        "观点/讨论",
+        "AI 访谈",
+        "可用性测试",
+        "Dovetail",
+        "UserTesting",
+        "Maze"
+      ],
+      "entities": [
+        "listen-labs",
+        "maze",
+        "usertesting",
+        "dovetail"
+      ],
+      "itemType": null,
+      "publishedAt": "2026-12-30T05:11:35+00:00",
+      "discoveredAt": "2026-12-30T05:19:06.379999+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null
