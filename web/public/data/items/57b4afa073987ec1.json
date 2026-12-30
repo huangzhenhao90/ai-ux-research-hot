@@ -1,0 +1,26 @@
+{
+  "id": "57b4afa073987ec1",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.45938v1",
+  "title": "用户模拟中的封闭世界谬误：仅基于 Chat 的评估遗漏了什么",
+  "titleZh": "用户模拟中的封闭世界谬误：仅基于 Chat 的评估遗漏了什么",
+  "summaryZh": "研究将真实用户面板的助手对话与网页行为关联，发现 41% 的对话结束后用户仍就同一任务继续搜索。两个 LLM 模拟器超过 90% 的情况下会继续搜索，但其预测表现逊于基线。研究还发现引入个人历史后模型表现最好，并提出一份超越聊天的验证清单。",
+  "reason": "研究把用户对话与网页行为关联起来，检查纯聊天评估会漏掉什么，为合成用户的验证流程提供可迁移的检查思路。",
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "合成用户",
+    "行为数据"
+  ],
+  "entities": [],
+  "itemType": "research_paper",
+  "publishedAt": "2026-12-28T16:00:00+00:00",
+  "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": "same",
+  "related": []
+}

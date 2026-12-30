@@ -3,7 +3,7 @@
   "name": "定性分析",
   "group": "field",
   "definition": "AI 辅助的定性编码、主题分析、亲和图与转写工具。",
-  "count": 195,
+  "count": 196,
   "items": [
     {
       "id": "17aa5dce6e93a86c",
@@ -2035,6 +2035,31 @@
       "itemType": null,
       "publishedAt": "2026-12-13T05:02:51+00:00",
       "discoveredAt": "2026-12-13T12:00:39.523205+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "7c926c9f7d2d74f3",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.42395v1",
+      "title": "InkPulse：从情境化观察到人机协同写作的可扩展分析",
+      "titleZh": "InkPulse：从情境化观察到人机协同写作的可扩展分析",
+      "summaryZh": "InkPulse 把具体写作会话中的观察转成可检查、修改和复用的交互模式规范，并支持跨会话与数据集检索。其检索精度高于纯 LLM 搜索；八名研究者均能完成模式操作并发现多样模式。精度检索与偶然探索之间仍存在张力。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "定性分析",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-24T16:00:00+00:00",
+      "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

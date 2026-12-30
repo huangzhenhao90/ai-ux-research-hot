@@ -3,7 +3,7 @@
   "name": "问卷与定量",
   "group": "field",
   "definition": "AI 辅助问卷设计、投放、清洗与定量分析。",
-  "count": 188,
+  "count": 190,
   "items": [
     {
       "id": "89444ee16d42e6a8",
@@ -29,6 +29,31 @@
       "status": "selected",
       "dupOf": null,
       "relation": "followup"
+    },
+    {
+      "id": "a16cb0baee9d067e",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.45751v1",
+      "title": "Silicon Sampling为何失效",
+      "titleZh": "硅基采样为何失效：LLM 人格模拟难以估计变量效应",
+      "summaryZh": "一项用10项调查和6个语言模型做的校验发现，通过人格化硅基受访者估计变量效应时，准确率甚至低于假定效应为零；直接询问效应则接近约200名真实受访者的结果。作者指出，人格提示只复现人口统计组的众数，抹去回答间的相关性，因此应询问统计量而非虚构个体。",
+      "reason": "对考虑用合成受访者做定量估计的研究者，这项对比给出了人格提示失效的机制解释与替代思路。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
     },
     {
       "id": "f6814bcb7610bc7b",
@@ -2346,6 +2371,30 @@
       "itemType": null,
       "publishedAt": "2026-12-13T16:00:00+00:00",
       "discoveredAt": "2026-12-16T15:08:02.524104+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "6cea4efcef1e5ecd",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.46770v1",
+      "title": "大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制",
+      "titleZh": "大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制",
+      "summaryZh": "一项研究比较了10个大语言模型在临床医生、公众与患者角色提示下，对疾病相似性、社会污名及患者疾病感知作出的判断。模型能较好捕捉疾病之间的临床关联和社会污名，但患者角色提示下，模型对个人控制和治疗控制的预测接近随机，未能忠实反映患者的主观体验。研究用患者感知问卷作为比较参照。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

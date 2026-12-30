@@ -3,8 +3,33 @@
   "name": "论文",
   "group": "genre",
   "definition": "有实验与数据的学术论文、技术报告与白皮书。",
-  "count": 156,
+  "count": 160,
   "items": [
+    {
+      "id": "a16cb0baee9d067e",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.45751v1",
+      "title": "Silicon Sampling为何失效",
+      "titleZh": "硅基采样为何失效：LLM 人格模拟难以估计变量效应",
+      "summaryZh": "一项用10项调查和6个语言模型做的校验发现，通过人格化硅基受访者估计变量效应时，准确率甚至低于假定效应为零；直接询问效应则接近约200名真实受访者的结果。作者指出，人格提示只复现人口统计组的众数，抹去回答间的相关性，因此应询问统计量而非虚构个体。",
+      "reason": "对考虑用合成受访者做定量估计的研究者，这项对比给出了人格提示失效的机制解释与替代思路。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
+      "status": "selected",
+      "dupOf": null,
+      "relation": "different"
+    },
     {
       "id": "fb5f5b4c25f7223f",
       "sourceId": "arxiv-cs-hc",
@@ -105,6 +130,31 @@
       "publishedAt": "2026-12-01T16:00:00+00:00",
       "discoveredAt": "2026-12-04T10:07:24.690113+00:00",
       "status": "selected",
+      "dupOf": null,
+      "relation": "same"
+    },
+    {
+      "id": "57b4afa073987ec1",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.45938v1",
+      "title": "用户模拟中的封闭世界谬误：仅基于 Chat 的评估遗漏了什么",
+      "titleZh": "用户模拟中的封闭世界谬误：仅基于 Chat 的评估遗漏了什么",
+      "summaryZh": "研究将真实用户面板的助手对话与网页行为关联，发现 41% 的对话结束后用户仍就同一任务继续搜索。两个 LLM 模拟器超过 90% 的情况下会继续搜索，但其预测表现逊于基线。研究还发现引入个人历史后模型表现最好，并提出一份超越聊天的验证清单。",
+      "reason": "研究把用户对话与网页行为关联起来，检查纯聊天评估会漏掉什么，为合成用户的验证流程提供可迁移的检查思路。",
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "合成用户",
+        "行为数据"
+      ],
+      "entities": [],
+      "itemType": "research_paper",
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
+      "status": "listed",
       "dupOf": null,
       "relation": "same"
     },
@@ -2491,6 +2541,30 @@
       "relation": null
     },
     {
+      "id": "6cea4efcef1e5ecd",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.46770v1",
+      "title": "大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制",
+      "titleZh": "大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制",
+      "summaryZh": "一项研究比较了10个大语言模型在临床医生、公众与患者角色提示下，对疾病相似性、社会污名及患者疾病感知作出的判断。模型能较好捕捉疾病之间的临床关联和社会污名，但患者角色提示下，模型对个人控制和治疗控制的预测接近随机，未能忠实反映患者的主观体验。研究用患者感知问卷作为比较参照。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "问卷/定量"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
       "id": "75f743fd63cba808",
       "sourceId": "frontiers-cs",
       "sourceName": "Frontiers in Computer Science",
@@ -2684,6 +2758,31 @@
       "itemType": null,
       "publishedAt": "2026-11-05T16:00:00+00:00",
       "discoveredAt": "2026-11-12T16:38:15.630649+00:00",
+      "status": "listed",
+      "dupOf": null,
+      "relation": null
+    },
+    {
+      "id": "7c926c9f7d2d74f3",
+      "sourceId": "ur-ai-papers",
+      "sourceName": "arXiv",
+      "venue": "arXiv",
+      "tier": "T2",
+      "url": "https://arxiv.org/abs/2612.42395v1",
+      "title": "InkPulse：从情境化观察到人机协同写作的可扩展分析",
+      "titleZh": "InkPulse：从情境化观察到人机协同写作的可扩展分析",
+      "summaryZh": "InkPulse 把具体写作会话中的观察转成可检查、修改和复用的交互模式规范，并支持跨会话与数据集检索。其检索精度高于纯 LLM 搜索；八名研究者均能完成模式操作并发现多样模式。精度检索与偶然探索之间仍存在张力。",
+      "reason": null,
+      "category": "research",
+      "tags": [
+        "论文/研究",
+        "定性分析",
+        "学术 HCI"
+      ],
+      "entities": [],
+      "itemType": null,
+      "publishedAt": "2026-12-24T16:00:00+00:00",
+      "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
       "status": "listed",
       "dupOf": null,
       "relation": null

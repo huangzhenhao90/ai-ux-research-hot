@@ -17,6 +17,7 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 
 - [Listen Labs 撰文讲解品牌追踪常模数据的正确使用方法](https://listenlabs.com/articles/brand-tracking-normative-data/)：Listen Labs 增长负责人 Anish Rao 撰文说明品牌追踪常模数据的用法，指出外部常模只有在问卷措辞、反应量表和受众甄别都匹配时才能套用到自家追踪项目。文中给出波动判别所需的统计门槛，50% 左右的分数在 n=500 时单波…（Listen Labs，2026-12-30）
 - [Listen Labs 详解市场研究甄别问卷示例与模板](https://listenlabs.com/articles/market-research-screener-questions/)：Listen Labs 整理了一份市场研究甄别问卷指南，列出人口统计、品类购买、决策角色等六类题目示例与排除规则。指南建议甄别题通常不超过四五道，并通过干扰项、行为提问和 None of these 选项降低猜答，可疑的开放式回答转人工复…（Listen Labs，2026-12-29）
+- [硅基采样为何失效：LLM 人格模拟难以估计变量效应](https://arxiv.org/abs/2612.45751v1)：一项用10项调查和6个语言模型做的校验发现，通过人格化硅基受访者估计变量效应时，准确率甚至低于假定效应为零；直接询问效应则接近约200名真实受访者的结果。作者指出，人格提示只复现人口统计组的众数，抹去回答间的相关性，因此应询问统计量而非虚…（ur-ai-papers（用户与交互 AI 论文库），2026-12-29）
 - [Listen Labs 解读品牌追踪中知名度平台期的成因与排查顺序](https://listenlabs.com/articles/brand-tracking-awareness-plateau-problems/)：Listen Labs 增长负责人 Anish Rao 撰文解读品牌追踪中知名度曲线走平的成因，将其分为辅助认知的真实上限、抽样噪声与追踪设计不一致三种。文章以每波 1,000 名受访者、比例接近 50% 为例，指出 95% 置信区间误差…（Listen Labs，2026-12-28）
 - [把 UX 研究综合交给 AI 的风险](https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4)：一位 UX 从业者撰文分析，即使 AI 生成的定性综合每条陈述都属实，仍可能因证据选取不完整和语境压缩而整体误导产品团队。文章以某大型国际快消品牌的 12 人访谈为例，说明把相似表述聚成同一主题会掩盖用户未使用 App 的四类不同原因。文…（UX Collective，2026-12-27）
 - [Listen Labs 分享品牌追踪数据质量诊断指南](https://listenlabs.com/articles/troubleshoot-brand-tracking-data-quality/)：Listen Labs 增长负责人 Anish Rao 分享品牌追踪数据质量诊断指南，按异常指标排查样本、问卷、加权与数字埋点原因。指南提出同波次竞品变化、细分人群模式以及加权与未加权结果是否一致三项检查，并引用 Meaningful 的…（Listen Labs，2026-12-26）
@@ -44,6 +45,5 @@ URHOT（AI 用研热点）每天从研究工具官网、用研社区、HCI 学�
 - [Listen Labs 解析品牌知名度指标停滞原因与排查方法](https://listenlabs.com/articles/why-brand-awareness-metrics-plateau/)：Listen Labs 的 Anish Rao 撰文解释品牌知名度指标为何会在多轮追踪中停滞，并给出按指标梯度、触达饱和、创意疲劳和测量偏差逐项排查的六步检查。文章以每波 300 次访谈为例说明单次结果误差约 ±5.7 个百分点、波间变化…（Listen Labs，2026-12-12）
 - [Listen Labs 解析品牌追踪与社媒聆听为何得出不同结论](https://listenlabs.com/articles/brand-tracking-ignores-social-signals/)：Listen Labs 增长负责人 Anish Rao 撰文分析品牌追踪与社媒聆听数据为何相互矛盾，并归纳出五项结构性原因。他指出社媒发帖者是自选少数人群、互动指标与品牌资产指标衡量的对象不同，还引用一项 2026 年针对 1,457 名…（Listen Labs，2026-12-10）
 - [Listen Labs 如何用 AI 扩展定性研究工作流](https://listenlabs.com/articles/scale-qualitative-research-with-ai/)：Listen Labs 增长负责人 Anish Rao 撰文介绍用 AI 扩展定性研究的四阶段流程，覆盖批量招募与 AI 主持访谈、编码、质检和人工终审。文章引用 2026 年 Behavior Research Methods 的教程，…（Listen Labs，2026-12-09）
-- [设计师如何将以人为本的方法带入 AI 评测](https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4)：作者主张设计师应参与 AI 评测标准的制定，而不是在标准确定后才被拉进流程。文中给出三个切入点，即撰写评测标准、审查测试集、对失败排序，并以 Figma 的 Make 为例说明设计与产品人员参与评测，用约 1,000 个示例和 1 至 4…（UX Collective，2026-12-08）
 
-（更多 123 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）
+（更多 124 条精选见 https://huangzhenhao90.github.io/ai-ux-research-hot/all/ 与 RSS。）

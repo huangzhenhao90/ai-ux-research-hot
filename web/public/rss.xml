@@ -5,7 +5,7 @@
     <link>https://huangzhenhao90.github.io/ai-ux-research-hot</link>
     <description>每天从研究工具官网、用研社区、HCI 学术与行业媒体收集 AI × 用户研究的动态，模型双评分筛出值得看的，按天排进精选。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:19:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:50:19 GMT</lastBuildDate>
     <atom:link href="https://huangzhenhao90.github.io/ai-ux-research-hot/rss.xml" rel="self" type="application/rss+xml"/>
     <generator>URHOT publish/rss_out.py</generator>
     <item>
@@ -25,6 +25,15 @@
       <description>Listen Labs 整理了一份市场研究甄别问卷指南，列出人口统计、品类购买、决策角色等六类题目示例与排除规则。指南建议甄别题通常不超过四五道，并通过干扰项、行为提问和 None of these 选项降低猜答，可疑的开放式回答转人工复核。Listen Labs 还说明其平台每月最多允许受访者参与三项研究，并由 Quality Guard 按行为与意图数据匹配受访者。</description>
       <category>Listen Labs</category>
       <category>methods</category>
+    </item>
+    <item>
+      <title>硅基采样为何失效：LLM 人格模拟难以估计变量效应</title>
+      <link>https://arxiv.org/abs/2612.45751v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.45751v1</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>一项用10项调查和6个语言模型做的校验发现，通过人格化硅基受访者估计变量效应时，准确率甚至低于假定效应为零；直接询问效应则接近约200名真实受访者的结果。作者指出，人格提示只复现人口统计组的众数，抹去回答间的相关性，因此应询问统计量而非虚构个体。</description>
+      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
+      <category>research</category>
     </item>
     <item>
       <title>Listen Labs 解读品牌追踪中知名度平台期的成因与排查顺序</title>
@@ -448,15 +457,6 @@
       <description>quantilope 宣布其 AI 研究伙伴 quinn 从辅助助手进化为全智能体引擎，用户只需给出业务目标，quinn 即可自主设计并搭建可直接投放的研究。文中列出自动配置的范围，包括受众甄别、复杂路由与逻辑自检、循环与分组管理、答案带入逻辑、品牌视觉嵌入和多国翻译设置。官方称客户任务完成时间已从一整个工作日缩短到几分钟，研究者仍可自行修改或要求 quinn 调整。</description>
       <category>quantilope</category>
       <category>tools</category>
-    </item>
-    <item>
-      <title>研究构建1.4万个LLM合成受访者，发现其更贴近画像均值而非真实个体</title>
-      <link>https://arxiv.org/abs/2611.27449v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.27449v1</guid>
-      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
-      <description>一项研究以欧洲社会调查画像构建1.4万个LLM合成受访者回答态度题，发现其回答更贴近画像条件均值，却难以追踪真实个体。画像属性所解释的方差远高于人类，个体维度也更少，重复生成仍难补足残余差异，作者据此认为人格提示会造成过度决定并削弱个体真实性。</description>
-      <category>ur-ai-papers（用户与交互 AI 论文库）</category>
-      <category>research</category>
     </item>
   </channel>
 </rss>

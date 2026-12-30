@@ -1,0 +1,25 @@
+{
+  "id": "6cea4efcef1e5ecd",
+  "sourceId": "ur-ai-papers",
+  "sourceName": "arXiv",
+  "venue": "arXiv",
+  "tier": "T2",
+  "url": "https://arxiv.org/abs/2612.46770v1",
+  "title": "大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制",
+  "titleZh": "大语言模型反映临床相关性与社会污名，而非患者感知的疾病控制",
+  "summaryZh": "一项研究比较了10个大语言模型在临床医生、公众与患者角色提示下，对疾病相似性、社会污名及患者疾病感知作出的判断。模型能较好捕捉疾病之间的临床关联和社会污名，但患者角色提示下，模型对个人控制和治疗控制的预测接近随机，未能忠实反映患者的主观体验。研究用患者感知问卷作为比较参照。",
+  "reason": null,
+  "category": "research",
+  "tags": [
+    "论文/研究",
+    "问卷/定量"
+  ],
+  "entities": [],
+  "itemType": null,
+  "publishedAt": "2026-12-28T16:00:00+00:00",
+  "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
+  "status": "listed",
+  "dupOf": null,
+  "relation": null,
+  "related": []
+}

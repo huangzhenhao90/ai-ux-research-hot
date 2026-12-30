@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:19:06.379999+00:00",
+  "generatedAt": "2026-12-30T15:50:19.399457+00:00",
   "windowDays": 3,
   "editionHour": 0,
   "days": [
@@ -43,8 +43,33 @@
     },
     {
       "date": "2026-12-29",
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "id": "a16cb0baee9d067e",
+          "sourceId": "ur-ai-papers",
+          "sourceName": "arXiv",
+          "venue": "arXiv",
+          "tier": "T2",
+          "url": "https://arxiv.org/abs/2612.45751v1",
+          "title": "Silicon Sampling为何失效",
+          "titleZh": "硅基采样为何失效：LLM 人格模拟难以估计变量效应",
+          "summaryZh": "一项用10项调查和6个语言模型做的校验发现，通过人格化硅基受访者估计变量效应时，准确率甚至低于假定效应为零；直接询问效应则接近约200名真实受访者的结果。作者指出，人格提示只复现人口统计组的众数，抹去回答间的相关性，因此应询问统计量而非虚构个体。",
+          "reason": "对考虑用合成受访者做定量估计的研究者，这项对比给出了人格提示失效的机制解释与替代思路。",
+          "category": "research",
+          "tags": [
+            "论文/研究",
+            "合成用户",
+            "问卷/定量"
+          ],
+          "entities": [],
+          "itemType": "research_paper",
+          "publishedAt": "2026-12-28T16:00:00+00:00",
+          "discoveredAt": "2026-12-30T15:50:19.399457+00:00",
+          "status": "selected",
+          "dupOf": null,
+          "relation": "different"
+        },
         {
           "id": "221d3e0845de9b35",
           "sourceId": "listen-labs",
